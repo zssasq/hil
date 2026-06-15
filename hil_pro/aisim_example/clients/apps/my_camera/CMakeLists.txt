@@ -1,0 +1,16 @@
+add_toolchain_client(
+        my_camera
+    SOURCES
+        my_camera.h
+        my_camera.cpp
+    LINK_LIBRARIES
+        taywee::args
+        tc_core::config
+        tc_core::configurator_application
+        tc_core::runner_application
+        aisim::client_sdk
+        toolchain_example::example_sensors_simple_camera_interface
+        toolchain_example::example_sensors_multi_message_camera_interface
+        toolchain_example::example_sensors_zero_copy_camera_interface
+        toolchain_example::example_sensors_async_camera_interface
+)

@@ -1,0 +1,346 @@
+{
+    "offset": {
+        "UDPEmState_t": {
+            "UDPEmState_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UDPEmState_t.StreamHeader.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UDPEmState_t.StreamHeader.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UDPEmState_t.StreamHeader.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UDPEmState_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UDPEmState_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UDPEmState_t.StreamHeader.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UDPEmState_t.StreamHeader.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UDPEmState_t.StreamHeader.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UDPEmState_t.StreamHeader.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "UDPEmState_t.StreamHeader.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "UDPEmState_t.StreamHeader.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "UDPEmState_t.StreamHeader.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "UDPEmState_t.emState.header.seq": [
+                28,
+                32,
+                "unsigned int"
+            ],
+            "UDPEmState_t.emState.header.resv": [
+                32,
+                33,
+                "unsigned char"
+            ],
+            "UDPEmState_t.emState.header.hour": [
+                33,
+                34,
+                "unsigned char"
+            ],
+            "UDPEmState_t.emState.header.min": [
+                34,
+                35,
+                "unsigned char"
+            ],
+            "UDPEmState_t.emState.header.sec": [
+                35,
+                36,
+                "unsigned char"
+            ],
+            "UDPEmState_t.emState.header.timeNanoSec": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UDPEmState_t.emState.emSwcState": [
+                40,
+                41,
+                "unsigned char"
+            ],
+            "UDPEmState_t.emState.pad1": [
+                41,
+                42,
+                "unsigned char"
+            ],
+            "UDPEmState_t.emState.pad2": [
+                42,
+                43,
+                "unsigned char"
+            ],
+            "UDPEmState_t.emState.pad3": [
+                43,
+                44,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "UDPEmState_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UDPEmState_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPEmState_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "emState": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPEmState_t.emState",
+                    "subnodes": {
+                        "header": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.emState.header",
+                            "subnodes": {
+                                "seq": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPEmState_t.emState.header.seq"
+                                },
+                                "resv": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPEmState_t.emState.header.resv"
+                                },
+                                "hour": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPEmState_t.emState.header.hour"
+                                },
+                                "min": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPEmState_t.emState.header.min"
+                                },
+                                "sec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPEmState_t.emState.header.sec"
+                                },
+                                "timeNanoSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPEmState_t.emState.header.timeNanoSec"
+                                }
+                            }
+                        },
+                        "emSwcState": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.emState.emSwcState"
+                        },
+                        "pad1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.emState.pad1"
+                        },
+                        "pad2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.emState.pad2"
+                        },
+                        "pad3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPEmState_t.emState.pad3"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}

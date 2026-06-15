@@ -1,0 +1,33 @@
+load("@aisim_sdk//:macros.bzl", "add_toolchain_plugin")
+load("//:variables.bzl", "TOOLCHAIN_VERSION")
+
+cc_library(
+    name="example_radar_raytracer_resources",
+    hdrs=glob(["shaders/**/*.h",
+        "shaders/**/*.inl"]),
+    includes=["shaders"],
+)
+
+add_toolchain_plugin(
+    name = "example_radar_raytracer",
+    srcs = glob(["src/*.cpp"]),
+    aisim_sdk_name = "@aisim_sdk",
+    local_defines = [
+        'EXAMPLE_TOOLCHAIN_NAME=\\\"toolchain_example\\\"',
+        'EXAMPLE_TOOLCHAIN_VERSION=\\\"' + TOOLCHAIN_VERSION + '\\\"',
+    ],
+    toolchain_version = TOOLCHAIN_VERSION,
+    # additional dependencies besides aisim SDK and include/interface headers
+    deps = [
+        "@aisim_sdk//:aisim_sdk_precompiled",
+        ":example_radar_raytracer_resources",
+    ],
+    data = [
+        "shaders/raytrace/minimal_radar/radar_rahit.glsl",
+        "shaders/raytrace/minimal_radar/radar_rgen.glsl",
+        "shaders/raytrace/minimal_radar/radar_rmiss.glsl",
+        "shaders/raytrace/minimal_radar/raycommon.glsl",
+    ],
+    linkopts=[],
+    copts=[],
+)

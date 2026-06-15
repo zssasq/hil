@@ -1,0 +1,79 @@
+[
+    {
+        "camera_idx": "0",
+        "camera_name": "center_camera_fov30",
+        "filepath": "sensors_record/camera/center_camera_fov30.hevc",
+        "timestamp": "sensors_record/camera/center_camera_fov30.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "2",
+        "camera_name": "center_camera_fov120",
+        "filepath": "sensors_record/camera/center_camera_fov120.hevc",
+        "timestamp": "sensors_record/camera/center_camera_fov120.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "3",
+        "camera_name": "rear_camera",
+        "filepath": "sensors_record/camera/rear_camera.hevc",
+        "timestamp": "sensors_record/camera/rear_camera.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "4",
+        "camera_name": "left_front_camera",
+        "filepath": "sensors_record/camera/left_front_camera.hevc",
+        "timestamp": "sensors_record/camera/left_front_camera.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "5",
+        "camera_name": "left_rear_camera",
+        "filepath": "sensors_record/camera/left_rear_camera.hevc",
+        "timestamp": "sensors_record/camera/left_rear_camera.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "6",
+        "camera_name": "right_front_camera",
+        "filepath": "sensors_record/camera/right_front_camera.hevc",
+        "timestamp": "sensors_record/camera/right_front_camera.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "7",
+        "camera_name": "right_rear_camera",
+        "filepath": "sensors_record/camera/right_rear_camera.hevc",
+        "timestamp": "sensors_record/camera/right_rear_camera.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "8",
+        "camera_name": "front_camera_fov195",
+        "filepath": "sensors_record/camera/front_camera_fov195.hevc",
+        "timestamp": "sensors_record/camera/front_camera_fov195.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "9",
+        "camera_name": "left_camera_fov195",
+        "filepath": "sensors_record/camera/left_camera_fov195.hevc",
+        "timestamp": "sensors_record/camera/left_camera_fov195.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "10",
+        "camera_name": "rear_camera_fov195",
+        "filepath": "sensors_record/camera/rear_camera_fov195.hevc",
+        "timestamp": "sensors_record/camera/rear_camera_fov195.txt",
+        "type": "VIDEO"
+    },
+    {
+        "camera_idx": "11",
+        "camera_name": "right_camera_fov195",
+        "filepath": "sensors_record/camera/right_camera_fov195.hevc",
+        "timestamp": "sensors_record/camera/right_camera_fov195.txt",
+        "type": "VIDEO"
+    }
+]

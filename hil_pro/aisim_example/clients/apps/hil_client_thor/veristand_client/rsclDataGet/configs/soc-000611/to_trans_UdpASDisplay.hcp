@@ -1,0 +1,1890 @@
+{
+    "offset": {
+        "UdpASDisplay": {
+            "UdpASDisplay.header.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UdpASDisplay.header.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UdpASDisplay.header.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UdpASDisplay.header.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UdpASDisplay.header.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UdpASDisplay.header.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UdpASDisplay.header.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UdpASDisplay.header.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UdpASDisplay.header.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UdpASDisplay.header.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "UdpASDisplay.header.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "UdpASDisplay.header.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "UdpASDisplay.header.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "UdpASDisplay.header.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.id": [
+                28,
+                32,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.type": [
+                32,
+                36,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.source": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.pos_x": [
+                40,
+                44,
+                "float"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.pos_y": [
+                44,
+                48,
+                "float"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.spd_x": [
+                48,
+                52,
+                "float"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.spd_y": [
+                52,
+                56,
+                "float"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.accel_x": [
+                56,
+                60,
+                "float"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.accel_y": [
+                60,
+                64,
+                "float"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.heading": [
+                64,
+                68,
+                "float"
+            ],
+            "UdpASDisplay.display.lgsf.target_lgsf.ttc": [
+                68,
+                72,
+                "float"
+            ],
+            "UdpASDisplay.display.lgsf.target_color": [
+                72,
+                73,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.lgsf.fcw_sts": [
+                73,
+                74,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.lgsf.aeb_sts": [
+                74,
+                75,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.lgsf.fcw_warn_dist": [
+                75,
+                76,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.lgsf.fcw_active_sts": [
+                76,
+                77,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.lgsf.aeb_active_sts": [
+                77,
+                78,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.lgsf.fcw_aeb_text_info": [
+                78,
+                79,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.lgsf.driving_sound_warn": [
+                79,
+                80,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.id": [
+                80,
+                84,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.type": [
+                84,
+                88,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.source": [
+                88,
+                92,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.pos_x": [
+                92,
+                96,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.pos_y": [
+                96,
+                100,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.spd_x": [
+                100,
+                104,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.spd_y": [
+                104,
+                108,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.accel_x": [
+                108,
+                112,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.accel_y": [
+                112,
+                116,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.heading": [
+                116,
+                120,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_rcta.ttc": [
+                120,
+                124,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.id": [
+                124,
+                128,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.type": [
+                128,
+                132,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.source": [
+                132,
+                136,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.pos_x": [
+                136,
+                140,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.pos_y": [
+                140,
+                144,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.spd_x": [
+                144,
+                148,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.spd_y": [
+                148,
+                152,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.accel_x": [
+                152,
+                156,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.accel_y": [
+                156,
+                160,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.heading": [
+                160,
+                164,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.target_fcta.ttc": [
+                164,
+                168,
+                "float"
+            ],
+            "UdpASDisplay.display.cta.rcta_sound": [
+                168,
+                169,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.cta.rcta_left_warn": [
+                169,
+                170,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.cta.rcta_right_warn": [
+                170,
+                171,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.cta.fcta_sound": [
+                171,
+                172,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.cta.fcta_left_warn": [
+                172,
+                173,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.cta.fcta_right_warn": [
+                173,
+                174,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.cta.rcta_working_status": [
+                174,
+                175,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.cta.fcta_working_status": [
+                175,
+                176,
+                "unsigned char"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.id": [
+                176,
+                180,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.type": [
+                180,
+                184,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.source": [
+                184,
+                188,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.pos_x": [
+                188,
+                192,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.pos_y": [
+                192,
+                196,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.spd_x": [
+                196,
+                200,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.spd_y": [
+                200,
+                204,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.accel_x": [
+                204,
+                208,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.accel_y": [
+                208,
+                212,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.heading": [
+                212,
+                216,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_bsd.ttc": [
+                216,
+                220,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.id": [
+                220,
+                224,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.type": [
+                224,
+                228,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.source": [
+                228,
+                232,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.pos_x": [
+                232,
+                236,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.pos_y": [
+                236,
+                240,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.spd_x": [
+                240,
+                244,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.spd_y": [
+                244,
+                248,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.accel_x": [
+                248,
+                252,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.accel_y": [
+                252,
+                256,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.heading": [
+                256,
+                260,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.target_lca.ttc": [
+                260,
+                264,
+                "float"
+            ],
+            "UdpASDisplay.display.bsd.switch_req": [
+                264,
+                268,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.bsd_warn_left": [
+                268,
+                272,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.bsd_warn_right": [
+                272,
+                276,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.bsc_sound": [
+                276,
+                280,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.lca_warn_left": [
+                280,
+                284,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.bsd.lca_warn_right": [
+                284,
+                288,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.id": [
+                288,
+                292,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.type": [
+                292,
+                296,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.source": [
+                296,
+                300,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.pos_x": [
+                300,
+                304,
+                "float"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.pos_y": [
+                304,
+                308,
+                "float"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.spd_x": [
+                308,
+                312,
+                "float"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.spd_y": [
+                312,
+                316,
+                "float"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.accel_x": [
+                316,
+                320,
+                "float"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.accel_y": [
+                320,
+                324,
+                "float"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.heading": [
+                324,
+                328,
+                "float"
+            ],
+            "UdpASDisplay.display.rcw.target_rcw.ttc": [
+                328,
+                332,
+                "float"
+            ],
+            "UdpASDisplay.display.rcw.rcw_switch_req": [
+                332,
+                336,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.rcw.rcw_working_status": [
+                336,
+                340,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.rcw.rcw_collision_warn": [
+                340,
+                344,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.dow.target_dow.id": [
+                344,
+                348,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.dow.target_dow.type": [
+                348,
+                352,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.dow.target_dow.source": [
+                352,
+                356,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.dow.target_dow.pos_x": [
+                356,
+                360,
+                "float"
+            ],
+            "UdpASDisplay.display.dow.target_dow.pos_y": [
+                360,
+                364,
+                "float"
+            ],
+            "UdpASDisplay.display.dow.target_dow.spd_x": [
+                364,
+                368,
+                "float"
+            ],
+            "UdpASDisplay.display.dow.target_dow.spd_y": [
+                368,
+                372,
+                "float"
+            ],
+            "UdpASDisplay.display.dow.target_dow.accel_x": [
+                372,
+                376,
+                "float"
+            ],
+            "UdpASDisplay.display.dow.target_dow.accel_y": [
+                376,
+                380,
+                "float"
+            ],
+            "UdpASDisplay.display.dow.target_dow.heading": [
+                380,
+                384,
+                "float"
+            ],
+            "UdpASDisplay.display.dow.target_dow.ttc": [
+                384,
+                388,
+                "float"
+            ],
+            "UdpASDisplay.display.dow.dow_switch_req": [
+                388,
+                392,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.dow.dow_left_warn": [
+                392,
+                396,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.dow.dow_right_warn": [
+                396,
+                400,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.resv1": [
+                400,
+                404,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.resv2": [
+                404,
+                408,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.resv3": [
+                408,
+                412,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.resv4": [
+                412,
+                416,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.resv5": [
+                416,
+                420,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.resv6": [
+                420,
+                424,
+                "unsigned int"
+            ],
+            "UdpASDisplay.display.resv7": [
+                424,
+                428,
+                "float"
+            ],
+            "UdpASDisplay.display.resv8": [
+                428,
+                432,
+                "float"
+            ],
+            "UdpASDisplay.display.resv9": [
+                432,
+                436,
+                "float"
+            ],
+            "UdpASDisplay.display.resv10": [
+                436,
+                440,
+                "float"
+            ],
+            "UdpASDisplay.display.resv11": [
+                440,
+                444,
+                "float"
+            ],
+            "UdpASDisplay.display.resv12": [
+                444,
+                448,
+                "float"
+            ],
+            "UdpASDisplay.display.resv13": [
+                448,
+                452,
+                "float"
+            ],
+            "UdpASDisplay.display.resv14": [
+                452,
+                456,
+                "float"
+            ],
+            "UdpASDisplay.display.resv15": [
+                456,
+                460,
+                "float"
+            ]
+        }
+    },
+    "c_struct": {
+        "UdpASDisplay": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UdpASDisplay",
+            "subnodes": {
+                "header": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UdpASDisplay.header",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.header.resv"
+                        }
+                    }
+                },
+                "display": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UdpASDisplay.display",
+                    "subnodes": {
+                        "lgsf": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.lgsf",
+                            "subnodes": {
+                                "target_lgsf": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.target_lgsf",
+                                    "subnodes": {
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.id"
+                                        },
+                                        "type": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.type"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.source"
+                                        },
+                                        "pos_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.pos_x"
+                                        },
+                                        "pos_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.pos_y"
+                                        },
+                                        "spd_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.spd_x"
+                                        },
+                                        "spd_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.spd_y"
+                                        },
+                                        "accel_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.accel_x"
+                                        },
+                                        "accel_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.accel_y"
+                                        },
+                                        "heading": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.heading"
+                                        },
+                                        "ttc": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.lgsf.target_lgsf.ttc"
+                                        }
+                                    }
+                                },
+                                "target_color": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.target_color"
+                                },
+                                "fcw_sts": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.fcw_sts"
+                                },
+                                "aeb_sts": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.aeb_sts"
+                                },
+                                "fcw_warn_dist": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.fcw_warn_dist"
+                                },
+                                "fcw_active_sts": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.fcw_active_sts"
+                                },
+                                "aeb_active_sts": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.aeb_active_sts"
+                                },
+                                "fcw_aeb_text_info": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.fcw_aeb_text_info"
+                                },
+                                "driving_sound_warn": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.lgsf.driving_sound_warn"
+                                }
+                            }
+                        },
+                        "cta": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.cta",
+                            "subnodes": {
+                                "target_rcta": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.target_rcta",
+                                    "subnodes": {
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.id"
+                                        },
+                                        "type": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.type"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.source"
+                                        },
+                                        "pos_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.pos_x"
+                                        },
+                                        "pos_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.pos_y"
+                                        },
+                                        "spd_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.spd_x"
+                                        },
+                                        "spd_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.spd_y"
+                                        },
+                                        "accel_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.accel_x"
+                                        },
+                                        "accel_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.accel_y"
+                                        },
+                                        "heading": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.heading"
+                                        },
+                                        "ttc": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_rcta.ttc"
+                                        }
+                                    }
+                                },
+                                "target_fcta": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.target_fcta",
+                                    "subnodes": {
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.id"
+                                        },
+                                        "type": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.type"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.source"
+                                        },
+                                        "pos_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.pos_x"
+                                        },
+                                        "pos_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.pos_y"
+                                        },
+                                        "spd_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.spd_x"
+                                        },
+                                        "spd_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.spd_y"
+                                        },
+                                        "accel_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.accel_x"
+                                        },
+                                        "accel_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.accel_y"
+                                        },
+                                        "heading": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.heading"
+                                        },
+                                        "ttc": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.cta.target_fcta.ttc"
+                                        }
+                                    }
+                                },
+                                "rcta_sound": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.rcta_sound"
+                                },
+                                "rcta_left_warn": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.rcta_left_warn"
+                                },
+                                "rcta_right_warn": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.rcta_right_warn"
+                                },
+                                "fcta_sound": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.fcta_sound"
+                                },
+                                "fcta_left_warn": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.fcta_left_warn"
+                                },
+                                "fcta_right_warn": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.fcta_right_warn"
+                                },
+                                "rcta_working_status": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.rcta_working_status"
+                                },
+                                "fcta_working_status": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.cta.fcta_working_status"
+                                }
+                            }
+                        },
+                        "bsd": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.bsd",
+                            "subnodes": {
+                                "target_bsd": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.bsd.target_bsd",
+                                    "subnodes": {
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.id"
+                                        },
+                                        "type": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.type"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.source"
+                                        },
+                                        "pos_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.pos_x"
+                                        },
+                                        "pos_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.pos_y"
+                                        },
+                                        "spd_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.spd_x"
+                                        },
+                                        "spd_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.spd_y"
+                                        },
+                                        "accel_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.accel_x"
+                                        },
+                                        "accel_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.accel_y"
+                                        },
+                                        "heading": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.heading"
+                                        },
+                                        "ttc": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_bsd.ttc"
+                                        }
+                                    }
+                                },
+                                "target_lca": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.bsd.target_lca",
+                                    "subnodes": {
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.id"
+                                        },
+                                        "type": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.type"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.source"
+                                        },
+                                        "pos_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.pos_x"
+                                        },
+                                        "pos_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.pos_y"
+                                        },
+                                        "spd_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.spd_x"
+                                        },
+                                        "spd_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.spd_y"
+                                        },
+                                        "accel_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.accel_x"
+                                        },
+                                        "accel_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.accel_y"
+                                        },
+                                        "heading": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.heading"
+                                        },
+                                        "ttc": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.bsd.target_lca.ttc"
+                                        }
+                                    }
+                                },
+                                "switch_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.bsd.switch_req"
+                                },
+                                "bsd_warn_left": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.bsd.bsd_warn_left"
+                                },
+                                "bsd_warn_right": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.bsd.bsd_warn_right"
+                                },
+                                "bsc_sound": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.bsd.bsc_sound"
+                                },
+                                "lca_warn_left": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.bsd.lca_warn_left"
+                                },
+                                "lca_warn_right": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.bsd.lca_warn_right"
+                                }
+                            }
+                        },
+                        "rcw": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.rcw",
+                            "subnodes": {
+                                "target_rcw": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.rcw.target_rcw",
+                                    "subnodes": {
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.id"
+                                        },
+                                        "type": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.type"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.source"
+                                        },
+                                        "pos_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.pos_x"
+                                        },
+                                        "pos_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.pos_y"
+                                        },
+                                        "spd_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.spd_x"
+                                        },
+                                        "spd_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.spd_y"
+                                        },
+                                        "accel_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.accel_x"
+                                        },
+                                        "accel_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.accel_y"
+                                        },
+                                        "heading": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.heading"
+                                        },
+                                        "ttc": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.rcw.target_rcw.ttc"
+                                        }
+                                    }
+                                },
+                                "rcw_switch_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.rcw.rcw_switch_req"
+                                },
+                                "rcw_working_status": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.rcw.rcw_working_status"
+                                },
+                                "rcw_collision_warn": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.rcw.rcw_collision_warn"
+                                }
+                            }
+                        },
+                        "dow": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.dow",
+                            "subnodes": {
+                                "target_dow": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.dow.target_dow",
+                                    "subnodes": {
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.id"
+                                        },
+                                        "type": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.type"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.source"
+                                        },
+                                        "pos_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.pos_x"
+                                        },
+                                        "pos_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.pos_y"
+                                        },
+                                        "spd_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.spd_x"
+                                        },
+                                        "spd_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.spd_y"
+                                        },
+                                        "accel_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.accel_x"
+                                        },
+                                        "accel_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.accel_y"
+                                        },
+                                        "heading": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.heading"
+                                        },
+                                        "ttc": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASDisplay.display.dow.target_dow.ttc"
+                                        }
+                                    }
+                                },
+                                "dow_switch_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.dow.dow_switch_req"
+                                },
+                                "dow_left_warn": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.dow.dow_left_warn"
+                                },
+                                "dow_right_warn": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASDisplay.display.dow.dow_right_warn"
+                                }
+                            }
+                        },
+                        "resv1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv1"
+                        },
+                        "resv2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv2"
+                        },
+                        "resv3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv3"
+                        },
+                        "resv4": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv4"
+                        },
+                        "resv5": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv5"
+                        },
+                        "resv6": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv6"
+                        },
+                        "resv7": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv7"
+                        },
+                        "resv8": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv8"
+                        },
+                        "resv9": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv9"
+                        },
+                        "resv10": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv10"
+                        },
+                        "resv11": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv11"
+                        },
+                        "resv12": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv12"
+                        },
+                        "resv13": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv13"
+                        },
+                        "resv14": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv14"
+                        },
+                        "resv15": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASDisplay.display.resv15"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 460,
+    "hcp_version": "00-06-11"
+}

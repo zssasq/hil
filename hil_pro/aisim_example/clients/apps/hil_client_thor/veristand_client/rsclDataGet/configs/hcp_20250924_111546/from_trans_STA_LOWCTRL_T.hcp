@@ -1,0 +1,389 @@
+{
+    "offset": {
+        "STA_LOWCTRL_T": {
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "STA_LOWCTRL_T.STA_Header_Udp_Msg.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.SysErrorSt": [
+                28,
+                29,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.DriverTakeOver": [
+                29,
+                30,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.EPSControlStatus": [
+                30,
+                31,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.ESCControlStatus": [
+                31,
+                32,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.ModeEnable": [
+                32,
+                33,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.SocCount": [
+                33,
+                34,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.GearReq_in": [
+                34,
+                35,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve1": [
+                35,
+                36,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve2": [
+                36,
+                37,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve3": [
+                37,
+                38,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve4": [
+                38,
+                39,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve5": [
+                39,
+                40,
+                "unsigned char"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.f32_reserve_1": [
+                40,
+                44,
+                "float"
+            ],
+            "STA_LOWCTRL_T.LowCtrl_Info.f32_reserve_2": [
+                44,
+                48,
+                "float"
+            ]
+        }
+    },
+    "c_struct": {
+        "STA_LOWCTRL_T": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "STA_LOWCTRL_T",
+            "subnodes": {
+                "STA_Header_Udp_Msg": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.STA_Header_Udp_Msg.resv"
+                        }
+                    }
+                },
+                "LowCtrl_Info": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_LOWCTRL_T.LowCtrl_Info",
+                    "subnodes": {
+                        "SysErrorSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.SysErrorSt"
+                        },
+                        "DriverTakeOver": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.DriverTakeOver"
+                        },
+                        "EPSControlStatus": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.EPSControlStatus"
+                        },
+                        "ESCControlStatus": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.ESCControlStatus"
+                        },
+                        "ModeEnable": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.ModeEnable"
+                        },
+                        "SocCount": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.SocCount"
+                        },
+                        "GearReq_in": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.GearReq_in"
+                        },
+                        "u8_reserve1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve1"
+                        },
+                        "u8_reserve2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve2"
+                        },
+                        "u8_reserve3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve3"
+                        },
+                        "u8_reserve4": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve4"
+                        },
+                        "u8_reserve5": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.u8_reserve5"
+                        },
+                        "f32_reserve_1": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.f32_reserve_1"
+                        },
+                        "f32_reserve_2": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_LOWCTRL_T.LowCtrl_Info.f32_reserve_2"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}

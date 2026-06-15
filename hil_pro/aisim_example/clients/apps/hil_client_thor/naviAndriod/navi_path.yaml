@@ -1,0 +1,75 @@
+routes:
+  changqingToll_hancai:
+    comment: "长青收费站：汉蔡高速"
+    destPoi:
+      poiId: "000001"
+      name: "长青收费站"
+      lon: 114.079843
+      lat: 30.565914
+    viaPois:
+      - poiId: "90001"
+        name: "长青收费站南"
+        lon: 114.113483
+        lat: 30.601317
+
+  changqingToll_exist_ramp:
+    comment: "长青收费站 下高速"
+    destPoi:
+      poiId: "000002"
+      name: "长青收费站"
+      lon: 114.107701
+      lat: 30.610289
+
+  city_chechengWestRoad_zhuanyangRoad:
+    comment: "车城西路：右转"
+    destPoi:
+      poiId: "000003"
+      name: "车城西路"
+      lon: 114.161747
+      lat: 30.486384
+    viaPois:
+      - poiId: "30001"
+        name: "车城西路：右转"
+        lon: 114.147681
+        lat: 30.493369
+      - poiId: "30002"
+        name: "车城西路：右转"
+        lon: 114.154306
+        lat: 30.491016
+  city_chechengWestRoad:
+    comment: "车城西路：直行"
+    destPoi:
+      poiId: "000004"
+      name: "车城西路"
+      lon: 114.165776
+      lat: 30.500529
+    viaPois:
+      - poiId: "40001"
+        name: "车城西路：直行"
+        lon: 114.148518
+        lat: 30.4944
+      - poiId: "40002"
+        name: "车城西路：直行"
+        lon: 114.153046
+        lat: 30.499678
+      - poiId: "40003"
+        name: "车城西路：直行"
+        lon: 114.160084
+        lat: 30.501583
+
+  city_zhuanyangRoad_chechengWestRoad :
+    comment: "沌阳大道左转"
+    destPoi:
+      poiId: "000005"
+      name: "车城西路"
+      lon: 114.142827
+      lat: 30.480407
+    viaPois:
+      - poiId: "50001"
+        name: "沌阳大道左转"
+        lon: 114.150106
+        lat: 30.493924
+      - poiId: "50002"
+        name: "沌阳大道左转"
+        lon: 114.144661
+        lat: 30.490036

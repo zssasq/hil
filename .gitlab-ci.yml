@@ -1,0 +1,84 @@
+stages:
+  - validate
+  - test
+
+
+.base_python_job:
+  image: python:3.8-ci
+  before_script:
+    - echo "$SSH_PRIVATE_KEY_B64" | base64 -d > ~/.ssh/id_rsa
+    - chmod 600 ~/.ssh/id_rsa
+    - ssh-keyscan gitlab.senseauto.com >> ~/.ssh/known_hosts
+    - cd hil_lite/sim_control
+
+
+sim_control_format_check:
+  extends: .base_python_job
+  stage: validate
+  script:
+    - poetry install
+    - poetry run black --check .
+
+  rules:
+    - changes:
+        - hil_lite/sim_control/**/*
+    - when: manual
+  allow_failure: true
+  when: always
+
+
+sim_control_flake8_lint:
+  extends: .base_python_job
+  stage: validate
+  script:
+    - poetry install
+    - poetry run flake8 .
+  rules:
+    - when: manual
+  allow_failure: true
+
+sim_control_tests:
+  extends: .base_python_job
+  stage: test
+  script:
+    - poetry install
+    - poetry run pytest tests -m "not local"
+  rules:
+    - when: on_success
+    # - if: '$CI_COMMIT_MESSAGE =~ /.*\[run-tests\].*/' 
+  needs:
+    - job: sim_control_format_check
+      artifacts: false  # 依赖 job1，但不需要 job1 的 artifacts
+  allow_failure: true
+  when: always
+
+
+senseauto_sim_format_check:
+  stage: validate
+  image: gcc:v9.4.0-ci-1.0.0
+  script:
+    - cd hil_lite/senseauto_sim
+    - find . -not -path '*/build/*' \( -name '*.cpp' -o -name '*.h' -o -name '*.cc' \) | xargs clang-format --dry-run --Werror
+    
+  rules:
+    - changes:
+        - hil_lite/senseauto_sim/**/*
+    - when: manual
+  allow_failure: true
+  when: always
+
+
+hil_pro_format_check:
+  stage: validate
+  image: gcc:v9.4.0-ci-1.0.0
+  script:
+    - cd hil_pro/aisim_example
+    - find tros_examples/image_msg_example -not -path '*/build/*' \( -name '*.cpp' -o -name '*.h' -o -name '*.cc' \) | xargs clang-format --dry-run --Werror
+    - find clients/apps/my_subscriber -not -path '*/imgui_extension/*' \( -name '*.cpp' -o -name '*.h' -o -name '*.cc' \) | xargs clang-format --dry-run --Werror
+  
+  rules:
+    - changes:
+        - hil_pro/aisim_example/**/*
+    - when: manual
+  allow_failure: true
+  when: always

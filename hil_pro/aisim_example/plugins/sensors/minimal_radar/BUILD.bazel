@@ -1,0 +1,19 @@
+load("@aisim_sdk//:macros.bzl", "add_toolchain_plugin")
+load("//:variables.bzl", "TOOLCHAIN_VERSION")
+
+add_toolchain_plugin(
+    name = "minimal_radar",
+    srcs = glob(["src/*.cpp"]),
+    aisim_sdk_name = "@aisim_sdk",
+    local_defines = [
+        'EXAMPLE_TOOLCHAIN_NAME=\\\"toolchain_example\\\"',
+        'EXAMPLE_TOOLCHAIN_VERSION=\\\"' + TOOLCHAIN_VERSION + '\\\"',
+    ],
+    toolchain_version = TOOLCHAIN_VERSION,
+    # additional dependencies besides aisim SDK and include/interface headers
+    deps = [
+        "//plugins/resources/example_radar_raytracer",
+    ],
+    linkopts=[],
+    copts=[],
+)

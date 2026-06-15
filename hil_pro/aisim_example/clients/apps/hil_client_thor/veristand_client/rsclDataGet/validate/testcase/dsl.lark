@@ -1,0 +1,109 @@
+?start: step | value | expect
+
+step : action when_clause? duration_clause?
+
+?action: assignment (ASSIGN_SEP assignment)*    -> step_action 
+
+ASSIGN_SEP: ";" | "&&"
+
+?assignment : NAME "=" value                    -> var_assign
+     | NAME "." NAME "=" value                  -> object_assign
+     | NAME ":" TOPIC_CMD ("=" value)?          -> alias_control
+     | NAME ":" FIELD_PATH "=" value            -> alias_assign
+     | TOPIC_NAME ":" TOPIC_CMD ("=" value)?    -> topic_control
+     | TOPIC_NAME ":" FIELD_PATH "=" value      -> topic_assign
+
+
+when_clause: "when" value
+duration_clause: "dur" duration
+?duration: SIGNED_NUMBER ("s")?                 -> dur_s
+     | SIGNED_NUMBER "m"                        -> dur_m
+     | SIGNED_NUMBER "ms"                       -> dur_ms
+     | "inf"                                    -> dur_inf
+
+     
+?value : logic_expr
+
+expect : value when_clause?
+
+// 支持布尔表达式组合
+?logic_expr: logic_expr "||" logic_term          -> or_op
+           | logic_term
+
+?logic_term: logic_not
+          | logic_term "&&" delta_expr           -> delta_op
+          | logic_term "&&" logic_not            -> and_op
+
+
+?delta_expr: "dt" ">" duration                   -> delta_t_op
+          | "df" ">"  logic_expr                 -> delta_f_op
+
+?logic_not: "!" logic_not                        -> not_op
+          | comparison
+
+// 比较表达式
+?comparison: arith_expr COMPARATOR arith_expr    -> compare
+           | arith_expr "~"  distribution        -> distribute
+           | arith_expr      distribution        -> distribute
+           | arith_expr
+
+// 数据分布判断
+?distribution: "change" "(" [dist_args] ")"        -> dist_change
+     | "i_line" "(" [dist_args] ")"                -> dist_i_line
+     | "l_line" "(" [dist_args] ")"                -> dist_l_line
+     | "m_line" "(" [dist_args] ")"                -> dist_m_line
+     | "u_line" "(" [dist_args] ")"                -> dist_u_line
+     | "v_line" "(" [dist_args] ")"                -> dist_v_line
+     | "sin_line" "(" [dist_args] ")"              -> dist_sin_line
+     | "sin_line" "(" [dist_args] ")"              -> dist_sin_line
+
+// 算术表达式
+?arith_expr: arith_expr "+" term                 -> add
+           | arith_expr "-" term                 -> sub
+           | term
+
+?term: term "*" atom_expr                        -> mul
+     | term "/" atom_expr                        -> div
+     | atom_expr
+
+?atom_expr: NAME "(" [arguments] ")"             -> func_call
+          | atom
+
+?atom: SIGNED_NUMBER
+       | ESCAPED_STRING                          -> string
+       | "none"                                  -> const_none
+       | "null"                                  -> const_none
+       | "true"                                  -> const_true
+       | "false"                                 -> const_false
+       | NAME                                    -> var
+       | NAME "." NAME                           -> object_value
+       | NAME ":" FIELD_PATH                     -> alias_value
+       | TOPIC_NAME ":" FIELD_PATH               -> topic_value
+       | "(" logic_expr ")"                      
+
+// 函数调用的参数
+arguments: argvalue ("," argvalue)*  ("," [ starargs | kwargs])?
+         | starargs
+         | kwargs
+
+// distribution 参数
+?dist_args: dist_arg ("," dist_arg)*
+?dist_arg: [logic_expr]
+
+starargs: stararg ("," stararg)* ("," argvalue)* ["," kwargs]
+stararg: "*" logic_expr
+kwargs: "**" logic_expr ("," argvalue)*
+?argvalue: NAME ("=" logic_expr)? | logic_expr
+
+// 终结符定义
+TOPIC_NAME: /\/[a-zA-Z0-9_]+(\/[a-zA-Z0-9_]+)+/
+TOPIC_CMD: "r" | "f" | "s" | "unset"
+FIELD_PATH: /[a-zA-Z]+(\.[a-zA-Z0-9_]+)+/
+COMPARATOR: "==" | "!=" | ">" | "<" | ">=" | "<=" "in"
+
+
+%import common.CNAME   -> NAME
+%import common.ESCAPED_STRING
+%import common.SIGNED_NUMBER
+%import common.WS
+%ignore WS

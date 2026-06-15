@@ -1,0 +1,254 @@
+{
+    "center_camera_fov30": {
+        "camera_idx": 0,
+        "camera_name": "center_camera_fov30",
+        "size": {
+            "width": 3840,
+            "height": 2160
+        },
+        "origin_size": {
+            "width": 1920,
+            "height": 1080
+        },
+        "fps": 20,
+        "location": {
+            "x": 1.9653,
+            "y": 0.0354,
+            "z": 1.2803
+        },
+        "rotation": {
+            "pitch": -0.01,
+            "yaw": -0.0627,
+            "roll": -0.468
+        },
+        "params": {
+            "fov": "30"
+        }
+    },
+    "center_camera_fov120": {
+        "camera_idx": 2,
+        "camera_name": "center_camera_fov120",
+        "size": {
+            "width": 3840,
+            "height": 2160
+        },
+        "origin_size": {
+            "width": 1920,
+            "height": 1080
+        },
+        "fps": 20,
+        "location": {
+            "x": 2.5,
+            "y": 0,
+            "z": 2
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": 0,
+            "roll": 0
+        },
+        "params": {
+            "fov": "120"
+        }
+    },
+    "rear_camera": {
+        "camera_idx": 3,
+        "camera_name": "rear_camera",
+        "size": {
+            "width": 1920,
+            "height": 1080
+        },
+        "origin_size": {
+            "width": 1920,
+            "height": 1080
+        },
+        "fps": 20,
+        "location": {
+            "x": -4,
+            "y": 0,
+            "z": 2
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": -180.0,
+            "roll": 0
+        },
+        "params": {
+            "fov": "80"
+        }
+    },
+    "left_front_camera": {
+        "camera_idx": 4,
+        "camera_name": "left_front_camera",
+        "size": {
+            "width": 3840,
+            "height": 2160
+        },
+        "fps": 20,
+        "location": {
+            "x": 3.5,
+            "y": -1,
+            "z": 1
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": 45,
+            "roll": 0
+        },
+        "params": {
+            "fov": "45"
+        }
+    },
+    "left_rear_camera": {
+        "camera_idx": 5,
+        "camera_name": "left_rear_camera",
+        "size": {
+            "width": 3840,
+            "height": 2160
+        },
+        "fps": 20,
+        "location": {
+            "x": -1,
+            "y": -1,
+            "z": 1
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": 135,
+            "roll": 0
+        },
+        "params": {
+            "fov": "45"
+        }
+    },
+    "right_front_camera": {
+        "camera_idx": 6,
+        "camera_name": "right_front_camera",
+        "size": {
+            "width": 3840,
+            "height": 2160
+        },
+        "fps": 20,
+        "location": {
+            "x": 3.5,
+            "y": 1,
+            "z": 1
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": -45,
+            "roll": 0
+        },
+        "params": {
+            "fov": "45"
+        }
+    },
+    "right_rear_camera": {
+        "camera_idx": 7,
+        "camera_name": "right_rear_camera",
+        "size": {
+            "width": 3840,
+            "height": 2160
+        },
+        "fps": 20,
+        "location": {
+            "x": -1,
+            "y": 1,
+            "z": 1
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": -135,
+            "roll": 0
+        },
+        "params": {}
+    },
+    "front_camera_fov195": {
+        "camera_idx": 8,
+        "camera_name": "front_camera_fov195",
+        "size": {
+            "width": 1280,
+            "height": 800
+        },
+        "fps": 30,
+        "location": {
+            "x": 3.5,
+            "y": 0,
+            "z": 1.5
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": 0,
+            "roll": 0
+        },
+        "params": {
+            "fov": "195"
+        }
+    },
+    "left_camera_fov195": {
+        "camera_idx": 9,
+        "camera_name": "left_camera_fov195",
+        "size": {
+            "width": 1280,
+            "height": 800
+        },
+        "fps": 30,
+        "location": {
+            "x": 2,
+            "y": -1.3,
+            "z": 1
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": -90,
+            "roll": 0
+        },
+        "params": {
+            "fov": "195"
+        }
+    },
+    "rear_camera_fov195": {
+        "camera_idx": 10,
+        "camera_name": "rear_camera_fov195",
+        "size": {
+            "width": 1280,
+            "height": 800
+        },
+        "fps": 30,
+        "location": {
+            "x": -1.5,
+            "y": 0,
+            "z": 1
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": 180,
+            "roll": 0
+        },
+        "params": {
+            "fov": "195"
+        }
+    },
+    "right_camera_fov195": {
+        "camera_idx": 11,
+        "camera_name": "right_camera_fov195",
+        "size": {
+            "width": 1280,
+            "height": 800
+        },
+        "fps": 30,
+        "location": {
+            "x": 2,
+            "y": 1.3,
+            "z": 1
+        },
+        "rotation": {
+            "pitch": 0,
+            "yaw": -45,
+            "roll": 0
+        },
+        "params": {
+            "fov": "195"
+        }
+    }
+}

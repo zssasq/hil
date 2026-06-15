@@ -1,0 +1,135 @@
+system_setting:
+  online: false
+  replay: true
+  camera_status: 'bypass'
+  data_machine: 'master'
+  sensor_benchmark: true
+node_setting:
+- rscl_polyfill_core_slave:
+    rscl_polyfill_core: "rscl_polyfill_core"
+    soc: "slave"
+- rscl_polyfill_core:
+    rscl_polyfill_core: "rscl_polyfill_core"
+    soc: "master"
+- rec_replayer:
+    rec_replayer: >
+        rec_replayer
+    soc: "master"
+- rec_replayer_slave:
+    rsclbag: >
+        rsclbag rec_replay
+    soc: "slave"
+# SENSOR
+- camera_bypass:
+    rscl_camera_bypass: "rscl_camera_bypass.dag"
+- camera:
+    rscl_camera: "rscl_camera.dag"
+    soc: "slave"
+- lidar:
+    rscl_lidar: "rscl_lidar.dag"
+    soc: "slave"
+# transmsg
+- transmsg:
+    rscl_transmsg: "rscl_trans2mcu.dag"
+    soc: "slave"
+# Pilot Parking switch state machine
+- rscl_msm:
+    rscl_msm: "rscl_msm.dag"
+    soc: "slave"
+
+# Driving
+- maplesslm:
+    pilot_maplesslm: "rscl_maplesslm_nop_sdmap.dag"
+    soc: "slave"
+- ehr:
+    rscl_ehr: "rscl_mix_ehr.dag"
+    soc: "slave"
+# - pilot_aggregator:
+#     pilot_aggregator: "pilot_aggregator.dag"
+#     soc: "slave"
+- pilot_fusion:
+    rscl_pilot_fusion: "fusion.dag"
+    soc: "slave"
+- pilot_object:
+    pilot_object: "pilot_perception_cuda.dag"
+    soc: "slave"
+- pilot_dlp:
+    pilot_dlp: "pilot_dlp.dag"
+    soc: "slave"
+- pilot_prediction:
+    rscl_pilot_prediction: "rscl_pilot_prediction.dag"
+    soc: "slave"
+- pilot_planning:
+    rscl_pilot_planning: "online_nop.dag"
+    soc: "slave"
+# - pilot_control:
+#     rscl_pilot_control: "rscl_pilot_control.dag"
+#     soc: "slave"
+#数据上云
+- dcl:
+    dcl: "dcl.dag -d kpi.dag"
+    soc: "slave"
+- datamining:
+    rscl_data_mining: "rscl_data_mining.dag"
+    soc: "slave"
+# Parking
+- parking_perception:
+    parking_perception: "parking_perception_cuda.dag"
+    soc: "slave"
+- avp_statemachine:
+    rscl_avp_statemachine: "rscl_avp_state_machine_no_fusion_requirment.dag"
+    soc: "slave"
+- avp_slam:
+    rscl_avp_slam: "rscl_smart_slam.dag"
+    soc: "slave"
+- avp_fusion_map:
+    rscl_avp_fusion_map: "rscl_avp_fusion_map.dag"
+    soc: "slave"
+- avp_planning:
+    rscl_avp_planning: "rscl_hpp_planning.dag"
+    soc: "slave"
+- avp_control:
+    rscl_avp_control: "rscl_control.dag"
+    soc: "slave"
+- avp_perception_uss:
+    rscl_avp_perception_uss: "rscl_perception_uss_cm_test.dag"
+    soc: "slave"
+- avp_pdc_meb:
+    rscl_avp_pdc_meb: "rscl_pdc_meb.dag"
+    soc: "slave"
+
+# system service
+- sys_param_server_s:
+    cfg: "rscl_param_server.dag"
+    soc: "slave"
+- sys_phm_server_s:
+    phm: "senseauto_phm_server.dag"
+    soc: "slave"
+- sys_state_manager_s:
+    ssm: "rscl_ssm.dag"
+    soc: "slave"
+- sys_diag_server_s:
+    diag: "rscl_diag.dag"
+    soc: "slave"
+- sys_update_manager_s:
+    um: "rscl_um.dag"
+    soc: "slave"
+- sys_crypto_server_s:
+    crypto: "rscl_crypto_server.dag"
+    soc: "slave"
+- sys_extwdg_slave_s:
+    extwdg: "rscl_extwdg_slave.dag"
+    soc: "slave"
+
+# monitor
+- monitor_new:
+    rscl_monitor_new: "rscl_monitor_new.dag"
+## Record the CPU&MEM loading of PC
+- monitor_profiler:
+    monitor_profiler: >
+        rscl_monitor_profiler -c /opt/senseauto_active/senseauto-monitor/etc/monitor_new.yaml
+    soc: "master"
+- monitor_profiler_slave:
+    monitor_profiler: >
+        rscl_monitor_profiler -c /opt/senseauto_active/senseauto-monitor/etc/monitor_new.yaml
+    soc: "slave"

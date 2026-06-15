@@ -1,0 +1,97 @@
+import time
+import logging
+from pathlib import Path
+import argparse
+
+from validate.core.utils import parse_args_with_extras
+from validate.core.task_scheduler import TaskScheduler
+from validate.core.task_session import TmuxSession, ProcessSession
+from validate.testcase.runtime_stub1 import condition_dt
+from validate.testcase.inject_client import InjectClient
+from validate.testcase.task_session import ReplaySession
+from validate.testcase.runtime import Runtime, TestcaseMeta, load_runtime_config
+
+TESTCASE_NAME = "{{ case_name }}"
+
+CONFIG_MAPPING = [
+    {% for item in conf_mapping %}
+    "{{ item }}",
+    {% endfor %}
+]
+CONFIG_SUBSCRIBE = [
+    {% for item in conf_subscribe %}
+    "{{ item }}",
+    {% endfor %}
+]
+
+DATA_REMOTE = "{{ scenario.dataurl }}"
+DATA_PATH = "{{scenario.local}}"
+
+class Testcase(Runtime):
+    def prepare(self):
+        inject_client = self.inject_client
+        while not {{ prepare }}:
+            time.sleep(0.01)
+        
+        self.t0 = time.time()
+        logging.info(f"Testcase start at {self.t0}")
+
+    def run_steps(self):
+        inject_client = self.inject_client
+        {% for reset_func, func_body in step_resets %}
+        {{ reset_func }}
+        {% for l in func_body %}
+            {{ l }}
+        {% endfor %}
+
+        {% endfor %}
+
+        {% for statements in step_before %}
+        {% for s_line in statements %}
+        {{ s_line }}
+        {% endfor %}
+        {% endfor %}
+        {% for step in steps %}
+        # step {{ loop.index }}
+        {% if 'when' in step %}
+        while not {{ step['when'] }}:
+            time.sleep(0.01)
+        {% endif %}
+        {% for cmd in step.action %}
+        {{ cmd }}
+        {% endfor %}
+        {% if 'dur' in step %}
+        self.task_scheduler.set_timeout(step_reset_{{loop.index}}, {{step.dur}})
+        {% endif %}
+
+        {% endfor %}
+    
+    def run_expects(self):
+        pass
+
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Testcase")
+    parser.add_argument("-c", "--conf_file", type=Path, help="config file")
+    args, extras = parse_args_with_extras(parser)
+
+    runtime_conf = load_runtime_config(args.conf_file or "config.yaml", **extras)
+    print(runtime_conf)
+
+    meta = TestcaseMeta(
+        name=TESTCASE_NAME,
+        author="{{ author }}",
+        data_url=DATA_REMOTE,
+        data_path=DATA_PATH,
+        subscribe_topics=CONFIG_SUBSCRIBE,
+        mapping_topics=CONFIG_MAPPING,
+        record_path=TESTCASE_NAME,
+    )
+
+    testcase = Testcase(meta=meta)
+    testcase.run()
+
+
+if __name__ == "__main__":
+    main()

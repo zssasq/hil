@@ -1,0 +1,15 @@
+SN: 07170a08001a4744
+frame_id: rear_main
+height: 1280
+width: 1920
+distortion_model: pinhole
+D: [-0.50175199999999998, 0.26988099999999998, 0.00040134399999999998, -9.3484800000000003e-05, -0.092075699999999996, 0, 0, 0]
+K: [1953.8699999999999, 0, 960.33799999999997, 0, 1953.02, 643.26700000000005, 0, 0, 1]
+K_ocam: None
+D_ocam: None
+D_inv_ocam: None
+facol_ocam: None
+cx_ocam: None
+cy_ocam: None
+maxReprojectionError: 0.0
+reprojectionErrorAverage: 0.0

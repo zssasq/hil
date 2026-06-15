@@ -1,0 +1,656 @@
+{
+    "offset": {
+        "STA_TRAJECTORY_UDP_T": {
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.s_error_m": [
+                28,
+                32,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.v_error_mps": [
+                32,
+                36,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.a_ref_mpss": [
+                36,
+                40,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.float_padding1": [
+                40,
+                44,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.float_padding2": [
+                44,
+                48,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.float_padding3": [
+                48,
+                52,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.float_padding4": [
+                52,
+                56,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.l_error_m": [
+                56,
+                60,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.heading_error": [
+                60,
+                64,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.curvature": [
+                64,
+                68,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.d_curvature": [
+                68,
+                72,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.pred_l_error_m": [
+                72,
+                76,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.pred_curvature": [
+                76,
+                80,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.float_padding1": [
+                80,
+                84,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.float_padding2": [
+                84,
+                88,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.float_padding3": [
+                88,
+                92,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.float_padding4": [
+                92,
+                96,
+                "float"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.matchedPointIndex": [
+                96,
+                100,
+                "signed int"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.latErrorPrewIndex": [
+                100,
+                104,
+                "signed int"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.curvPrewIndex": [
+                104,
+                108,
+                "signed int"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.gearEnum": [
+                108,
+                109,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.turnSignalEnum": [
+                109,
+                110,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.updatedByVehicleStatus": [
+                110,
+                111,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.trajectoryMode": [
+                111,
+                112,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.trajState": [
+                112,
+                113,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.TrjP_RLC": [
+                113,
+                114,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.TrjP_MajorVer": [
+                114,
+                115,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.TrjP_MinorVer": [
+                115,
+                116,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.uint8_padding1": [
+                116,
+                117,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.uint8_padding2": [
+                117,
+                118,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.uint8_padding3": [
+                118,
+                119,
+                "unsigned char"
+            ],
+            "STA_TRAJECTORY_UDP_T.From_Trajectory.uint8_padding4": [
+                119,
+                120,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "STA_TRAJECTORY_UDP_T": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "STA_TRAJECTORY_UDP_T",
+            "subnodes": {
+                "STA_Header_Upd_Msg": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.STA_Header_Upd_Msg.resv"
+                        }
+                    }
+                },
+                "From_Trajectory": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory",
+                    "subnodes": {
+                        "longCtrlInfo": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo",
+                            "subnodes": {
+                                "s_error_m": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.s_error_m"
+                                },
+                                "v_error_mps": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.v_error_mps"
+                                },
+                                "a_ref_mpss": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.a_ref_mpss"
+                                },
+                                "float_padding1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.float_padding1"
+                                },
+                                "float_padding2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.float_padding2"
+                                },
+                                "float_padding3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.float_padding3"
+                                },
+                                "float_padding4": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.longCtrlInfo.float_padding4"
+                                }
+                            }
+                        },
+                        "latCtrlInfo": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo",
+                            "subnodes": {
+                                "l_error_m": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.l_error_m"
+                                },
+                                "heading_error": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.heading_error"
+                                },
+                                "curvature": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.curvature"
+                                },
+                                "d_curvature": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.d_curvature"
+                                },
+                                "pred_l_error_m": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.pred_l_error_m"
+                                },
+                                "pred_curvature": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.pred_curvature"
+                                },
+                                "float_padding1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.float_padding1"
+                                },
+                                "float_padding2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.float_padding2"
+                                },
+                                "float_padding3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.float_padding3"
+                                },
+                                "float_padding4": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.float_padding4"
+                                },
+                                "matchedPointIndex": {
+                                    "type": "leaf",
+                                    "valuetype": "signed int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.matchedPointIndex"
+                                },
+                                "latErrorPrewIndex": {
+                                    "type": "leaf",
+                                    "valuetype": "signed int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.latErrorPrewIndex"
+                                },
+                                "curvPrewIndex": {
+                                    "type": "leaf",
+                                    "valuetype": "signed int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.latCtrlInfo.curvPrewIndex"
+                                }
+                            }
+                        },
+                        "gearEnum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.gearEnum"
+                        },
+                        "turnSignalEnum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.turnSignalEnum"
+                        },
+                        "updatedByVehicleStatus": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.updatedByVehicleStatus"
+                        },
+                        "trajectoryMode": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.trajectoryMode"
+                        },
+                        "trajState": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.trajState"
+                        },
+                        "TrjP_RLC": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.TrjP_RLC"
+                        },
+                        "TrjP_MajorVer": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.TrjP_MajorVer"
+                        },
+                        "TrjP_MinorVer": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.TrjP_MinorVer"
+                        },
+                        "uint8_padding1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.uint8_padding1"
+                        },
+                        "uint8_padding2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.uint8_padding2"
+                        },
+                        "uint8_padding3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.uint8_padding3"
+                        },
+                        "uint8_padding4": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_TRAJECTORY_UDP_T.From_Trajectory.uint8_padding4"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 120,
+    "hcp_version": "01-03-15"
+}

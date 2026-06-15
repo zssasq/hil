@@ -1,0 +1,24 @@
+SN: 07170a08001a4744
+date: 2024-11-25
+cal_method: factory
+child_frame_id: camera_rear_main
+rms_error: 0.0
+frame_id: vehicle_ground
+transform:
+  rotation:
+    w: -0.4926752463221742
+    x: 0.5007469976416604
+    y: 0.5118797045138636
+    z: -0.49447215707362935
+  translation:
+    x: -1.032758890702483
+    y: 0.016143861691000395
+    z: 0.7982189110747404
+Euler_angles:
+  pitch: 0.0
+  yaw: 0.0
+  roll: 0.0
+result_status: True
+calibration_result:
+  status_code: 0
+  failure_code: 0

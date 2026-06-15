@@ -1,0 +1,25 @@
+SN: 231014V01188
+date: 2024-11-25
+cal_method: factory
+child_frame_id: camera_fisheye_rear
+rms_error: 0.0
+frame_id: vehicle_ground
+transform:
+  rotation:
+    w: -0.43636302048919334
+    x: 0.5519383431581373
+    y: 0.5635650828155898
+    z: -0.43283458403003733
+  translation:
+    x: -1.0238382686322678
+    y: -0.033150164619664184
+    z: 0.7819569841910013
+Euler_angles:
+  pitch: 0.0
+  yaw: 0.0
+  roll: 0.0
+result_status: True
+calibration_result:
+  status_code: 0
+  failure_code: 0
+

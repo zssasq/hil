@@ -1,0 +1,3 @@
+senseauto-buildtools
+senseauto-msgs
+senseauto-framework-sdk

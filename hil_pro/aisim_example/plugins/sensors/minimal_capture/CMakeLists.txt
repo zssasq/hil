@@ -1,0 +1,12 @@
+add_toolchain_plugin(
+    minimal_capture
+    LIB_HEADERS
+        include/example/sensors/minimal_capture/minimal_capture.h
+    INTERFACE_HEADERS
+        interface/example/sensors/minimal_capture/interface/minimal_capture_messages.h
+        interface/example/sensors/minimal_capture/interface/minimal_capture_proxy.h
+    SOURCES
+        src/minimal_capture.cpp
+    TESTS
+        test/minimal_capture_test.cpp
+)

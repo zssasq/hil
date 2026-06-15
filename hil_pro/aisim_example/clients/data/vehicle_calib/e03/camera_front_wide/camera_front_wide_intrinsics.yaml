@@ -1,0 +1,15 @@
+SN: P010016023180000911
+frame_id: front_wide
+height: 2160
+width: 3840
+distortion_model: pinhole
+D: [1.72407301532568, 0.78950416430783599, 3.12577394187669e-05, -7.5830228500102802e-05, 0.042932128673894503, 2.083515871271, 1.32735196112889, 0.20745953878619]
+K: [1908.75274218497, 0, 1922.66921498331, 0, 1908.75274218497, 1082.4987871804601, 0, 0, 1]
+K_ocam: None
+D_ocam: None
+D_inv_ocam: None
+facol_ocam: None
+cx_ocam: None
+cy_ocam: None
+maxReprojectionError: 0.0
+reprojectionErrorAverage: 0.0

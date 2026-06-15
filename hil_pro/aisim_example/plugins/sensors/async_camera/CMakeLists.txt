@@ -1,0 +1,11 @@
+add_toolchain_plugin(
+    example_sensors_async_camera
+    INTERFACE_HEADERS
+        interface/example/sensors/async_camera/interface/async_camera_sensor_proxy.h
+        interface/example/sensors/async_camera/interface/async_camera_sensor_messages.h
+    LIB_HEADERS
+        include/example/sensors/async_camera/async_camera_sensor.h
+    SOURCES
+        src/async_camera_sensor.cpp
+        src/async_camera_sensor_factory.cpp
+    )

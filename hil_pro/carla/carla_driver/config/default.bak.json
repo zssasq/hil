@@ -1,0 +1,213 @@
+{
+  "canbus": {
+    "sensor_name": "canbus",
+    "driver_type": "CanFD",
+    "sensor_type": null,
+    "sender_type": "CANFDSender",
+    "param": {
+      "channel": "can0",
+      "baudrate": 0,
+      "data_size": 0
+    }
+  },
+  "top_center_lidar": {
+    "sensor_name": "top_center_lidar",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "front_lidar": {
+    "sensor_name": "front_lidar",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "UDPSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "right_lidar": {
+    "sensor_name": "right_lidar",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "UDPSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "left_lidar": {
+    "sensor_name": "left_lidar",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "UDPSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "rear_lidar": {
+    "sensor_name": "rear_lidar",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "front_radar_4d": {
+    "sensor_name": "front_radar_4d",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "front_radar": {
+    "sensor_name": "front_radar",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "rear_radar": {
+    "sensor_name": "rear_radar",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "front_left_radar": {
+    "sensor_name": "front_left_radar",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "front_right_radar": {
+    "sensor_name": "front_right_radar",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "rear_left_radar": {
+    "sensor_name": "rear_left_radar",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "rear_right_radar": {
+    "sensor_name": "rear_right_radar",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "ins": {
+    "sensor_name": "ins",
+    "driver_type": "IPC",
+    "sensor_type": null,
+    "sender_type": "IPCSender"
+  },
+  "center_camera_fov30": {
+    "sensor_name": "center_camera_fov30",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "center_camera_fov120": {
+    "sensor_name": "center_camera_fov120",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "rear_camera": {
+    "sensor_name": "rear_camera",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "left_front_camera": {
+    "sensor_name": "left_front_camera",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "left_rear_camera": {
+    "sensor_name": "left_rear_camera",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "right_front_camera": {
+    "sensor_name": "right_front_camera",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "left_camera_fov195": {
+    "sensor_name": "left_camera_fov195",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "right_camera_fov195": {
+    "sensor_name": "left_camera_fov195",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "front_camera_fov195": {
+    "sensor_name": "front_camera_fov195",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "rear_camera_fov195": {
+    "sensor_name": "rear_camera_fov195",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "right_rear_camera": {
+    "sensor_name": "right_rear_camera",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  }
+}

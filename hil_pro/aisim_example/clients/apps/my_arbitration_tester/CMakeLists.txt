@@ -1,0 +1,10 @@
+add_toolchain_client(
+        my_arbitration_tester
+    SOURCES
+        my_arbitration_tester.cpp
+        my_arbitration_tester.h
+    LINK_LIBRARIES
+        taywee::args
+        tc_core::client_sdk
+        toolchain_example::minimal_arbitration_interface
+)

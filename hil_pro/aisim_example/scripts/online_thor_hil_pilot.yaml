@@ -1,0 +1,209 @@
+system_setting:
+  online: true
+  replay: false
+  camera_status: "bypass"
+  data_machine: "master"
+  sensor_benchmark: true
+  rectify_mode: "raw_ldc_resize"
+  lidar_device_model: "atx"
+node_setting:
+  - rscl_polyfill_core_slave:
+      rscl_polyfill_core: "rscl_polyfill_core --enable_external_msg_forward --topic_config_file topic_config_bynav.yaml"
+      ##For DaoYuanNav ---- rscl_polyfill_core: "rscl_polyfill_core --enable_external_msg_forward"
+      #rscl_polyfill_core: "rscl_polyfill_core"
+      soc: "slave"
+      core_list: "4-14"
+  - rscl_polyfill_core:
+      rscl_polyfill_core: "rscl_polyfill_core"
+      soc: "master"
+  # SENSOR
+  # For DaoyuanNav, comment out "ins" node
+  - sensor_diag:
+      sensor_diag: "rscl_sensor_diag.dag"
+      soc: "master"
+      core_list: "4-14"
+#   - ins:
+#       rscl_ins: "rscl_ins.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+#       priority: "-11"
+  - canbus:
+      rscl_canbus: "rscl_canbus.dag"
+      soc: "slave"
+      core_list: "4-14"
+  - camera:
+      rscl_camera: "rscl_camera.dag"
+      soc: "slave"
+  - camera_bypass:
+      rscl_camera: "rscl_camera_bypass.dag"
+  - radar:
+      rscl_radar: "rscl_radar.dag"
+      soc: "slave"
+      core_list: "4-14"
+  # only for lidar gop
+#   - lidar_gt:
+#       rscl_lidar_gt: "rscl_lidar_gt.dag"
+#       soc: "master"
+#       core_list: "4-14"
+  - lidar:
+      rscl_lidar: "rscl_lidar.dag"
+      soc: "slave"
+      core_list: "4-14"
+
+  # transmsg
+  - transmsg:
+      rscl_transmsg: "rscl_trans2mcu.dag"
+      soc: "slave"
+      core_list: "4-14"
+
+  ## msm
+  - rscl_msm:
+      rscl_msm: "rscl_msm.dag"
+      soc: "slave"
+      core_list: "4-14"
+
+  # Driving
+  - maplesslm:
+      pilot_maplesslm: "rscl_maplesslm_nop_sdmap.dag"
+      soc: "slave"
+      core_list: "4-14"
+  - ehr:
+      rscl_ehr: "rscl_mix_ehr.dag"
+      soc: "slave"
+      core_list: "4-14"
+#   - pilot_aggregator:
+#       pilot_aggregator: "pilot_aggregator.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+  - pilot_fusion:
+      rscl_pilot_fusion: "fusion.dag"
+      soc: "slave"
+      core_list: "4-14"
+  - pilot_object:
+      pilot_object: "pilot_perception_cuda.dag"
+      soc: "slave"
+      core_list: "4-14"
+  - pilot_dlp:
+      pilot_dlp: "pilot_dlp.dag"
+      soc: "slave"
+      core_list: "4-14"
+  - pilot_prediction:
+      rscl_pilot_prediction: "rscl_pilot_prediction.dag"
+      soc: "slave"
+      core_list: "4-14"
+  - pilot_planning:
+      rscl_pilot_planning: "online_nop.dag"
+      soc: "slave"
+      core_list: "4-14"
+  # - pilot_control:
+  #     rscl_pilot_control: "rscl_pilot_control.dag"
+  #     soc: "slave"
+  - pilot_tap:
+      rscl_tap: "rscl_tap.dag"
+      soc: "slave"
+      core_list: "4-14"
+  - dcl:
+      dcl: "dcl.dag -d kpi.dag"
+      soc: "slave"
+  - datamining:
+      rscl_data_mining: "rscl_data_mining.dag"
+      soc: "slave"
+  # Parking
+#   - parking_perception:
+#       parking_perception: "parking_perception_cuda.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+#   - avp_statemachine:
+#       rscl_avp_statemachine: "rscl_avp_state_machine_no_fusion_requirment.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+#   - avp_slam:
+#       rscl_avp_slam: "rscl_smart_slam.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+#   - avp_fusion_map:
+#       rscl_avp_fusion_map: "rscl_avp_fusion_map.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+#   - avp_planning:
+#       rscl_avp_planning: "rscl_hpp_planning.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+#   - avp_control:
+#       rscl_avp_control: "rscl_control.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+#   - avp_perception_uss:
+#       rscl_avp_perception_uss: "rscl_perception_uss.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+#   - avp_pdc_meb:
+#       rscl_avp_pdc_meb: "rscl_pdc_meb.dag"
+#       soc: "slave"
+#       core_list: "4-14"
+
+  #  parking visaulizer
+#   - avp_sensor_visualizer:
+#       rscl_avp_sensor_visualizer: "rscl_avp_sensor_visualizer.dag"
+#   - avp_control_visualizer:
+#       rscl_avp_control_visualizer: "rscl_avp_control_visualizer.dag"
+#   - avp_perception_visualizer:
+#       rscl_avp_perception_camera_visualizer: "rscl_avp_perception_camera_visualizer.dag"
+#   - avp_planning_visualizer:
+#       rscl_avp_plannin_visualizer: "rscl_avp_planning_visualizer.dag"
+#   - avp_slam_visualizer:
+#       rscl_avp_slam_visualizer: "rscl_avp_slam_visualizer.dag"
+#   - avp_statemachine_visualizer:
+#       rscl_avp_state_machine_visualizer: "rscl_avp_state_machine_visualizer.dag"
+#   - avp_camera_visualizer:
+#       rscl_avp_camera_visualizer: "rscl_avp_camera_visualizer.dag"
+
+  # monitor
+  - monitor_new:
+      rscl_monitor_new: "rscl_monitor_new.dag"
+  ## Record the CPU&MEM loading of 90L
+  - monitor_profiler_90l:
+      monitor_profiler: >
+        rscl_monitor_profiler -c /opt/senseauto_active/senseauto-monitor/etc/monitor_new.yaml
+  ## Record the CPU&MEM loading of thor
+  - monitor_profiler:
+      monitor_profiler: >
+        rscl_monitor_profiler -c /opt/senseauto_active/senseauto-monitor/etc/monitor_new.yaml
+      soc: "slave"
+
+  ## Connect for pad sr apk
+  - android_bridge:
+      android_bridge: >
+        android_bridge
+      soc: "slave"
+  - common_bridge_server_sr:
+      common_bridge_server_sr: >
+        common_bridge_server --port 53000
+      soc: "slave"
+  - common_bridge_client_nav:
+      common_bridge_client_nav: >
+        common_bridge_client --port 51112 --included /sensor/ins_to_nav
+      soc: "slave"
+
+  # system service
+  - sys_param_server_s:
+      cfg: "rscl_param_server.dag"
+      soc: "slave"
+  - sys_phm_server_s:
+      phm: "senseauto_phm_server.dag"
+      soc: "slave"
+  - sys_state_manager_s:
+      ssm: "rscl_ssm.dag"
+      soc: "slave"
+  - sys_diag_server_s:
+      diag: "rscl_diag.dag"
+      soc: "slave"
+  - sys_update_manager_s:
+      um: "rscl_um.dag"
+      soc: "slave"
+  - sys_crypto_server_s:
+      crypto: "rscl_crypto_server.dag"
+      soc: "slave"
+  - sys_extwdg_slave_s:
+      extwdg: "rscl_extwdg_slave.dag"
+      soc: "slave"

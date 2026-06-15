@@ -1,0 +1,14 @@
+prefix=/home/sensetime/ws/dev/ffmpeg
+exec_prefix=${prefix}
+libdir=/home/sensetime/ws/dev/ffmpeg/lib
+includedir=/home/sensetime/ws/dev/ffmpeg/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 59.39.100
+Requires: 
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -lavutil 
+Libs.private: -pthread -lm -latomic -lX11 -ldl
+Cflags: -I${includedir}

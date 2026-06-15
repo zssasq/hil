@@ -1,0 +1,9 @@
+add_toolchain_client(
+        my_monitor
+    SOURCES
+        my_monitor.cpp
+    LINK_LIBRARIES
+        taywee::args
+        tc_core::monitor_application
+        toolchain_example::client_sdk
+)

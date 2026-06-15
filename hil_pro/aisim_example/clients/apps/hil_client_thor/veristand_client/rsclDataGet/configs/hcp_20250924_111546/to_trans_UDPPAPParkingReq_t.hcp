@@ -1,0 +1,346 @@
+{
+    "offset": {
+        "UDPPAPParkingReq_t": {
+            "UDPPAPParkingReq_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "UDPPAPParkingReq_t.StreamHeader.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.header.seq": [
+                28,
+                32,
+                "unsigned int"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.header.resv": [
+                32,
+                33,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.header.hour": [
+                33,
+                34,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.header.min": [
+                34,
+                35,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.header.sec": [
+                35,
+                36,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.header.timeNanoSec": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.parkingReq": [
+                40,
+                41,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.parkingStatus": [
+                41,
+                42,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.pad1": [
+                42,
+                43,
+                "unsigned char"
+            ],
+            "UDPPAPParkingReq_t.papParkingReq.pad2": [
+                43,
+                44,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "UDPPAPParkingReq_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UDPPAPParkingReq_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPPAPParkingReq_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "papParkingReq": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPPAPParkingReq_t.papParkingReq",
+                    "subnodes": {
+                        "header": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.papParkingReq.header",
+                            "subnodes": {
+                                "seq": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPPAPParkingReq_t.papParkingReq.header.seq"
+                                },
+                                "resv": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPPAPParkingReq_t.papParkingReq.header.resv"
+                                },
+                                "hour": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPPAPParkingReq_t.papParkingReq.header.hour"
+                                },
+                                "min": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPPAPParkingReq_t.papParkingReq.header.min"
+                                },
+                                "sec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPPAPParkingReq_t.papParkingReq.header.sec"
+                                },
+                                "timeNanoSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPPAPParkingReq_t.papParkingReq.header.timeNanoSec"
+                                }
+                            }
+                        },
+                        "parkingReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.papParkingReq.parkingReq"
+                        },
+                        "parkingStatus": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.papParkingReq.parkingStatus"
+                        },
+                        "pad1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.papParkingReq.pad1"
+                        },
+                        "pad2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPPAPParkingReq_t.papParkingReq.pad2"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}

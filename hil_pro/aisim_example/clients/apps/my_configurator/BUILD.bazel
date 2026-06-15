@@ -1,0 +1,25 @@
+load("@aisim_sdk//:macros.bzl", "add_toolchain_client")
+load("//:variables.bzl", "TOOLCHAIN_VERSION")
+
+add_toolchain_client(
+    name = "my_configurator",
+    srcs = ["my_configurator.cpp"],
+    aisim_sdk_name = "@aisim_sdk",
+    copts = ["-std=c++17"],
+    features = [
+        "supports_pic_feature",
+    ],
+    linkopts = [
+        "-lpthread",
+    ],
+    local_defines = [
+        'EXAMPLE_TOOLCHAIN_NAME=\\\"toolchain_example\\\"',
+        'EXAMPLE_TOOLCHAIN_VERSION=\\\"' + TOOLCHAIN_VERSION + '\\\"',
+    ],
+    # additional dependencies besides aisim client SDK
+    deps = [
+        "//plugins:interface_lib",
+        "@aisim_sdk//:tc_core_libs_configurator_application",
+        "@aisim_sdk//:tc_core_client_sdk",
+    ],
+)

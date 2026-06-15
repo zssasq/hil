@@ -1,0 +1,755 @@
+{
+    "offset": {
+        "UdpVehicleCmdParkApa_t": {
+            "UdpVehicleCmdParkApa_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkApa_t.StreamHeader.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_ParkMaxVel": [
+                28,
+                32,
+                "float"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Throttle_Cmd": [
+                32,
+                36,
+                "float"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Acc_Cmd": [
+                36,
+                40,
+                "float"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_SteeringCmd_Cmd": [
+                40,
+                44,
+                "float"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Brake_Cmd": [
+                44,
+                48,
+                "float"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_SteeringCmd_SteeringAngleSpd": [
+                48,
+                52,
+                "float"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_ParkStopDist": [
+                52,
+                54,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_EPB_Cmd": [
+                54,
+                55,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Gear_Cmd": [
+                55,
+                56,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_TurnRightLampReq": [
+                56,
+                57,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_TurnLeftLampReq": [
+                57,
+                58,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_HarzardLampReq": [
+                58,
+                59,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_NearLampReq": [
+                59,
+                60,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_ApaRearMirrorFoldReq": [
+                60,
+                61,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Throttle_CmdType": [
+                61,
+                62,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Acc_CmdType": [
+                62,
+                63,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_SteeringCmd_CmdType": [
+                63,
+                64,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Brake_CmdType": [
+                64,
+                65,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Brake_BrakeMode": [
+                65,
+                66,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_FuncType": [
+                66,
+                67,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_LongCtrlDecToStopReq": [
+                67,
+                68,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_LongCtrlDriveOff": [
+                68,
+                69,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_SystemSts": [
+                69,
+                70,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_ModeEnable": [
+                70,
+                71,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APA_OnOffDisp": [
+                71,
+                72,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPAFunModeReq": [
+                72,
+                73,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APA_TRActiveSt": [
+                73,
+                74,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APAVoiceModeSt": [
+                74,
+                75,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APASpeedModeSt": [
+                75,
+                76,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APASuggestSwSt": [
+                76,
+                77,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APAsetSwSt": [
+                77,
+                78,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APAStIconDisp": [
+                78,
+                79,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPAStIconDisp": [
+                79,
+                80,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.TRAStIconDisp": [
+                80,
+                81,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPASetSpeed": [
+                81,
+                82,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPASetSpdDisp": [
+                82,
+                83,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APA_AutoParkProcessRem": [
+                83,
+                84,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPATextRem": [
+                84,
+                85,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.APA_TRRem": [
+                85,
+                86,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.reserve0": [
+                86,
+                87,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkApa_t.vehicle_cmd.reserve1": [
+                87,
+                88,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "UdpVehicleCmdParkApa_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UdpVehicleCmdParkApa_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UdpVehicleCmdParkApa_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "vehicle_cmd": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UdpVehicleCmdParkApa_t.vehicle_cmd",
+                    "subnodes": {
+                        "Park_ParkMaxVel": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_ParkMaxVel"
+                        },
+                        "Park_Throttle_Cmd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Throttle_Cmd"
+                        },
+                        "Park_Acc_Cmd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Acc_Cmd"
+                        },
+                        "Park_SteeringCmd_Cmd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_SteeringCmd_Cmd"
+                        },
+                        "Park_Brake_Cmd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Brake_Cmd"
+                        },
+                        "Park_SteeringCmd_SteeringAngleSpd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_SteeringCmd_SteeringAngleSpd"
+                        },
+                        "Park_ParkStopDist": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_ParkStopDist"
+                        },
+                        "Park_EPB_Cmd": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_EPB_Cmd"
+                        },
+                        "Park_Gear_Cmd": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Gear_Cmd"
+                        },
+                        "Park_TurnRightLampReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_TurnRightLampReq"
+                        },
+                        "Park_TurnLeftLampReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_TurnLeftLampReq"
+                        },
+                        "Park_HarzardLampReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_HarzardLampReq"
+                        },
+                        "Park_NearLampReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_NearLampReq"
+                        },
+                        "Park_ApaRearMirrorFoldReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_ApaRearMirrorFoldReq"
+                        },
+                        "Park_Throttle_CmdType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Throttle_CmdType"
+                        },
+                        "Park_Acc_CmdType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Acc_CmdType"
+                        },
+                        "Park_SteeringCmd_CmdType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_SteeringCmd_CmdType"
+                        },
+                        "Park_Brake_CmdType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Brake_CmdType"
+                        },
+                        "Park_Brake_BrakeMode": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_Brake_BrakeMode"
+                        },
+                        "Park_FuncType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_FuncType"
+                        },
+                        "Park_LongCtrlDecToStopReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_LongCtrlDecToStopReq"
+                        },
+                        "Park_LongCtrlDriveOff": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_LongCtrlDriveOff"
+                        },
+                        "Park_SystemSts": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_SystemSts"
+                        },
+                        "Park_ModeEnable": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.Park_ModeEnable"
+                        },
+                        "APA_OnOffDisp": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APA_OnOffDisp"
+                        },
+                        "LAPAFunModeReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPAFunModeReq"
+                        },
+                        "APA_TRActiveSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APA_TRActiveSt"
+                        },
+                        "APAVoiceModeSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APAVoiceModeSt"
+                        },
+                        "APASpeedModeSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APASpeedModeSt"
+                        },
+                        "APASuggestSwSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APASuggestSwSt"
+                        },
+                        "APAsetSwSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APAsetSwSt"
+                        },
+                        "APAStIconDisp": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APAStIconDisp"
+                        },
+                        "LAPAStIconDisp": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPAStIconDisp"
+                        },
+                        "TRAStIconDisp": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.TRAStIconDisp"
+                        },
+                        "LAPASetSpeed": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPASetSpeed"
+                        },
+                        "LAPASetSpdDisp": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPASetSpdDisp"
+                        },
+                        "APA_AutoParkProcessRem": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APA_AutoParkProcessRem"
+                        },
+                        "LAPATextRem": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.LAPATextRem"
+                        },
+                        "APA_TRRem": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.APA_TRRem"
+                        },
+                        "reserve0": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.reserve0"
+                        },
+                        "reserve1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkApa_t.vehicle_cmd.reserve1"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 88,
+    "hcp_version": "00-05-f"
+}

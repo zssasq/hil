@@ -1,0 +1,3036 @@
+{
+    "offset": {
+        "UDPLaneStream_t": {
+            "UDPLaneStream_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.StreamHeader.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.StreamHeader.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.StreamHeader.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UDPLaneStream_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UDPLaneStream_t.StreamHeader.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UDPLaneStream_t.StreamHeader.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UDPLaneStream_t.StreamHeader.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UDPLaneStream_t.StreamHeader.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.StreamHeader.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.StreamHeader.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "UDPLaneStream_t.StreamHeader.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsErrorWords": [
+                28,
+                29,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsMajorVersion": [
+                29,
+                30,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsMinorVersion": [
+                30,
+                31,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.pad1": [
+                31,
+                32,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsTimeStampSec": [
+                32,
+                36,
+                "unsigned int"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsTimeStampNSec": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsRollingCounter": [
+                40,
+                41,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.pad2": [
+                41,
+                42,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.pad3": [
+                42,
+                43,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.pad4": [
+                43,
+                44,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineObjectsRollingCounter": [
+                44,
+                45,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad1": [
+                45,
+                46,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad2": [
+                46,
+                47,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad3": [
+                47,
+                48,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineConf": [
+                48,
+                52,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineValid": [
+                52,
+                53,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad4": [
+                53,
+                54,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad5": [
+                54,
+                55,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad6": [
+                55,
+                56,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineViewRangeStart": [
+                56,
+                60,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineViewRangeEnd": [
+                60,
+                64,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineColor": [
+                64,
+                65,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineType": [
+                65,
+                66,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad7": [
+                66,
+                67,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad8": [
+                67,
+                68,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineMakerWidth": [
+                68,
+                72,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LinePolyC0": [
+                72,
+                76,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LinePolyC1": [
+                76,
+                80,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LinePolyC2": [
+                80,
+                84,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LinePolyC3": [
+                84,
+                88,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineObjectsRollingCounter": [
+                88,
+                89,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad1": [
+                89,
+                90,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad2": [
+                90,
+                91,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad3": [
+                91,
+                92,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineConf": [
+                92,
+                96,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineValid": [
+                96,
+                97,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad4": [
+                97,
+                98,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad5": [
+                98,
+                99,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad6": [
+                99,
+                100,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineViewRangeStart": [
+                100,
+                104,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineViewRangeEnd": [
+                104,
+                108,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineColor": [
+                108,
+                109,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineType": [
+                109,
+                110,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad7": [
+                110,
+                111,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad8": [
+                111,
+                112,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineMakerWidth": [
+                112,
+                116,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LinePolyC0": [
+                116,
+                120,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LinePolyC1": [
+                120,
+                124,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LinePolyC2": [
+                124,
+                128,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LinePolyC3": [
+                128,
+                132,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineObjectsRollingCounter": [
+                132,
+                133,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad1": [
+                133,
+                134,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad2": [
+                134,
+                135,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad3": [
+                135,
+                136,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineConf": [
+                136,
+                140,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineValid": [
+                140,
+                141,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad4": [
+                141,
+                142,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad5": [
+                142,
+                143,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad6": [
+                143,
+                144,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineViewRangeStart": [
+                144,
+                148,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineViewRangeEnd": [
+                148,
+                152,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineColor": [
+                152,
+                153,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineType": [
+                153,
+                154,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad7": [
+                154,
+                155,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad8": [
+                155,
+                156,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineMakerWidth": [
+                156,
+                160,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LinePolyC0": [
+                160,
+                164,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LinePolyC1": [
+                164,
+                168,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LinePolyC2": [
+                168,
+                172,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LinePolyC3": [
+                172,
+                176,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineObjectsRollingCounter": [
+                176,
+                177,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad1": [
+                177,
+                178,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad2": [
+                178,
+                179,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad3": [
+                179,
+                180,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineConf": [
+                180,
+                184,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineValid": [
+                184,
+                185,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad4": [
+                185,
+                186,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad5": [
+                186,
+                187,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad6": [
+                187,
+                188,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineViewRangeStart": [
+                188,
+                192,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineViewRangeEnd": [
+                192,
+                196,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineColor": [
+                196,
+                197,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineType": [
+                197,
+                198,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad7": [
+                198,
+                199,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad8": [
+                199,
+                200,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineMakerWidth": [
+                200,
+                204,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LinePolyC0": [
+                204,
+                208,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LinePolyC1": [
+                208,
+                212,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LinePolyC2": [
+                212,
+                216,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LinePolyC3": [
+                216,
+                220,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineObjectsRollingCounter": [
+                220,
+                221,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad1": [
+                221,
+                222,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad2": [
+                222,
+                223,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad3": [
+                223,
+                224,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineConf": [
+                224,
+                228,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineValid": [
+                228,
+                229,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad4": [
+                229,
+                230,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad5": [
+                230,
+                231,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad6": [
+                231,
+                232,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineViewRangeStart": [
+                232,
+                236,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineViewRangeEnd": [
+                236,
+                240,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineColor": [
+                240,
+                241,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineType": [
+                241,
+                242,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad7": [
+                242,
+                243,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad8": [
+                243,
+                244,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineMakerWidth": [
+                244,
+                248,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LinePolyC0": [
+                248,
+                252,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LinePolyC1": [
+                252,
+                256,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LinePolyC2": [
+                256,
+                260,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LinePolyC3": [
+                260,
+                264,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineObjectsRollingCounter": [
+                264,
+                265,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad1": [
+                265,
+                266,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad2": [
+                266,
+                267,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad3": [
+                267,
+                268,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineConf": [
+                268,
+                272,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineValid": [
+                272,
+                273,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad4": [
+                273,
+                274,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad5": [
+                274,
+                275,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad6": [
+                275,
+                276,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineViewRangeStart": [
+                276,
+                280,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineViewRangeEnd": [
+                280,
+                284,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineColor": [
+                284,
+                285,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineType": [
+                285,
+                286,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad7": [
+                286,
+                287,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad8": [
+                287,
+                288,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineMakerWidth": [
+                288,
+                292,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LinePolyC0": [
+                292,
+                296,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LinePolyC1": [
+                296,
+                300,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LinePolyC2": [
+                300,
+                304,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LinePolyC3": [
+                304,
+                308,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineObjectsRollingCounter": [
+                308,
+                309,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad1": [
+                309,
+                310,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad2": [
+                310,
+                311,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad3": [
+                311,
+                312,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineConf": [
+                312,
+                316,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineValid": [
+                316,
+                317,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad4": [
+                317,
+                318,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad5": [
+                318,
+                319,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad6": [
+                319,
+                320,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineViewRangeStart": [
+                320,
+                324,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineViewRangeEnd": [
+                324,
+                328,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineColor": [
+                328,
+                329,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineType": [
+                329,
+                330,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad7": [
+                330,
+                331,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad8": [
+                331,
+                332,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineMakerWidth": [
+                332,
+                336,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LinePolyC0": [
+                336,
+                340,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LinePolyC1": [
+                340,
+                344,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LinePolyC2": [
+                344,
+                348,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LinePolyC3": [
+                348,
+                352,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineObjectsRollingCounter": [
+                352,
+                353,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad1": [
+                353,
+                354,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad2": [
+                354,
+                355,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad3": [
+                355,
+                356,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineConf": [
+                356,
+                360,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineValid": [
+                360,
+                361,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad4": [
+                361,
+                362,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad5": [
+                362,
+                363,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad6": [
+                363,
+                364,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineViewRangeStart": [
+                364,
+                368,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineViewRangeEnd": [
+                368,
+                372,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineColor": [
+                372,
+                373,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineType": [
+                373,
+                374,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad7": [
+                374,
+                375,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad8": [
+                375,
+                376,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineMakerWidth": [
+                376,
+                380,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LinePolyC0": [
+                380,
+                384,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LinePolyC1": [
+                384,
+                388,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LinePolyC2": [
+                388,
+                392,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LinePolyC3": [
+                392,
+                396,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineObjectsRollingCounter": [
+                396,
+                397,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad1": [
+                397,
+                398,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad2": [
+                398,
+                399,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad3": [
+                399,
+                400,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineConf": [
+                400,
+                404,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineValid": [
+                404,
+                405,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad4": [
+                405,
+                406,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad5": [
+                406,
+                407,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad6": [
+                407,
+                408,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineViewRangeStart": [
+                408,
+                412,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineViewRangeEnd": [
+                412,
+                416,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineType": [
+                416,
+                417,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad7": [
+                417,
+                418,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad8": [
+                418,
+                419,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad9": [
+                419,
+                420,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineMakerWidth": [
+                420,
+                424,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LinePolyC0": [
+                424,
+                428,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LinePolyC1": [
+                428,
+                432,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LinePolyC2": [
+                432,
+                436,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LinePolyC3": [
+                436,
+                440,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineObjectsRollingCounter": [
+                440,
+                441,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad1": [
+                441,
+                442,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad2": [
+                442,
+                443,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad3": [
+                443,
+                444,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineConf": [
+                444,
+                448,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineValid": [
+                448,
+                449,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad4": [
+                449,
+                450,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad5": [
+                450,
+                451,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad6": [
+                451,
+                452,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineViewRangeStart": [
+                452,
+                456,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineViewRangeEnd": [
+                456,
+                460,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineType": [
+                460,
+                461,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad7": [
+                461,
+                462,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad8": [
+                462,
+                463,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad9": [
+                463,
+                464,
+                "unsigned char"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineMakerWidth": [
+                464,
+                468,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LinePolyC0": [
+                468,
+                472,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LinePolyC1": [
+                472,
+                476,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LinePolyC2": [
+                476,
+                480,
+                "float"
+            ],
+            "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LinePolyC3": [
+                480,
+                484,
+                "float"
+            ]
+        }
+    },
+    "c_struct": {
+        "UDPLaneStream_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UDPLaneStream_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPLaneStream_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "LaneMarkerInfo": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPLaneStream_t.LaneMarkerInfo",
+                    "subnodes": {
+                        "LaneMarkerHeader": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader",
+                            "subnodes": {
+                                "LineObjectsErrorWords": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsErrorWords"
+                                },
+                                "LineObjectsMajorVersion": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsMajorVersion"
+                                },
+                                "LineObjectsMinorVersion": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsMinorVersion"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.pad1"
+                                },
+                                "LineObjectsTimeStampSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsTimeStampSec"
+                                },
+                                "LineObjectsTimeStampNSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsTimeStampNSec"
+                                },
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.LineObjectsRollingCounter"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.pad3"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LaneMarkerHeader.pad4"
+                                }
+                            }
+                        },
+                        "HostLeftLaneMarker": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineViewRangeEnd"
+                                },
+                                "LineColor": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineColor"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.pad8"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostLeftLaneMarker.LinePolyC3"
+                                }
+                            }
+                        },
+                        "HostRightLaneMarker": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineViewRangeEnd"
+                                },
+                                "LineColor": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineColor"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.pad8"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.HostRightLaneMarker.LinePolyC3"
+                                }
+                            }
+                        },
+                        "LeftLaneLeftLaneMarker": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineViewRangeEnd"
+                                },
+                                "LineColor": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineColor"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.pad8"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneLeftLaneMarker.LinePolyC3"
+                                }
+                            }
+                        },
+                        "LeftLaneRightLaneMarker": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineViewRangeEnd"
+                                },
+                                "LineColor": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineColor"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.pad8"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftLaneRightLaneMarker.LinePolyC3"
+                                }
+                            }
+                        },
+                        "RightLaneLeftLaneMarker": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineViewRangeEnd"
+                                },
+                                "LineColor": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineColor"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.pad8"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneLeftLaneMarker.LinePolyC3"
+                                }
+                            }
+                        },
+                        "RightLaneRightLaneMarker": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineViewRangeEnd"
+                                },
+                                "LineColor": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineColor"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.pad8"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightLaneRightLaneMarker.LinePolyC3"
+                                }
+                            }
+                        },
+                        "RearLaneLeftLaneMarker": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineViewRangeEnd"
+                                },
+                                "LineColor": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineColor"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.pad8"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneLeftLaneMarker.LinePolyC3"
+                                }
+                            }
+                        },
+                        "RearLaneRightLaneMarker": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineViewRangeEnd"
+                                },
+                                "LineColor": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineColor"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.pad8"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RearLaneRightLaneMarker.LinePolyC3"
+                                }
+                            }
+                        },
+                        "LeftRoadEdge": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineViewRangeEnd"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad8"
+                                },
+                                "pad9": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.pad9"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.LeftRoadEdge.LinePolyC3"
+                                }
+                            }
+                        },
+                        "RightRoadEdge": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge",
+                            "subnodes": {
+                                "LineObjectsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineObjectsRollingCounter"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad1"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad3"
+                                },
+                                "LineConf": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineConf"
+                                },
+                                "LineValid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineValid"
+                                },
+                                "pad4": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad4"
+                                },
+                                "pad5": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad5"
+                                },
+                                "pad6": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad6"
+                                },
+                                "LineViewRangeStart": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineViewRangeStart"
+                                },
+                                "LineViewRangeEnd": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineViewRangeEnd"
+                                },
+                                "LineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineType"
+                                },
+                                "pad7": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad7"
+                                },
+                                "pad8": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad8"
+                                },
+                                "pad9": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.pad9"
+                                },
+                                "LineMakerWidth": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LineMakerWidth"
+                                },
+                                "LinePolyC0": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LinePolyC0"
+                                },
+                                "LinePolyC1": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LinePolyC1"
+                                },
+                                "LinePolyC2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LinePolyC2"
+                                },
+                                "LinePolyC3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPLaneStream_t.LaneMarkerInfo.RightRoadEdge.LinePolyC3"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}

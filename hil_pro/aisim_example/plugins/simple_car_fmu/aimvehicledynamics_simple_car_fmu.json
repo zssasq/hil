@@ -1,0 +1,171 @@
+{
+    "model_class": "aimvehicledynamics_configurable_fmu",
+    "instance_name": "vehicle_for_fmu",
+    "multiple_reset_accepted_by_fmu": true,
+    "road_transfer": {
+        "class_name": "RoadTransferHandlerNormalAndPoint",
+        "front_left_inputs": {
+            "road_point_xyz": [
+                "RT_WHEEL_FRONT_LEFT_POS_X",
+                "RT_WHEEL_FRONT_LEFT_POS_Y",
+                "RT_WHEEL_FRONT_LEFT_POS_Z"
+            ],
+            "road_normal_xyz": [
+                "RT_WHEEL_FRONT_LEFT_NORM_X",
+                "RT_WHEEL_FRONT_LEFT_NORM_Y",
+                "RT_WHEEL_FRONT_LEFT_NORM_Z"
+            ]
+        },
+        "front_right_inputs": {
+            "road_point_xyz": [
+                "RT_WHEEL_FRONT_RIGHT_POS_X",
+                "RT_WHEEL_FRONT_RIGHT_POS_Y",
+                "RT_WHEEL_FRONT_RIGHT_POS_Z"
+            ],
+            "road_normal_xyz": [
+                "RT_WHEEL_FRONT_RIGHT_NORM_X",
+                "RT_WHEEL_FRONT_RIGHT_NORM_Y",
+                "RT_WHEEL_FRONT_RIGHT_NORM_Z"
+            ]
+        },
+        "rear_left_inputs": {
+            "road_point_xyz": [
+                "RT_WHEEL_REAR_LEFT_POS_X",
+                "RT_WHEEL_REAR_LEFT_POS_Y",
+                "RT_WHEEL_REAR_LEFT_POS_Z"
+            ],
+            "road_normal_xyz": [
+                "RT_WHEEL_REAR_LEFT_NORM_X",
+                "RT_WHEEL_REAR_LEFT_NORM_Y",
+                "RT_WHEEL_REAR_LEFT_NORM_Z"
+            ]
+        },
+        "rear_right_inputs": {
+            "road_point_xyz": [
+                "RT_WHEEL_REAR_RIGHT_POS_X",
+                "RT_WHEEL_REAR_RIGHT_POS_Y",
+                "RT_WHEEL_REAR_RIGHT_POS_Z"
+            ],
+            "road_normal_xyz": [
+                "RT_WHEEL_REAR_RIGHT_NORM_X",
+                "RT_WHEEL_REAR_RIGHT_NORM_Y",
+                "RT_WHEEL_REAR_RIGHT_NORM_Z"
+            ]
+        }
+    },
+    "lateral_control": {
+        "class_name": "LateralControlHandlerWithRate",
+        "LateralCommandInput": "STEERING_ANGLE",
+        "LateralCommandRateInput": "not_used",
+        "LateralCommandAccInput": "not_used",
+        "LateralCommandOutput": "STEERING_ANGLE"
+    },
+    "longitudinal_control": {
+        "class_name": "LongitudinalControlHandlerTwoPedal",
+        "acc_pedal_input": "GAS_PEDAL_POSITION",
+        "brake_pedal_input": "BRAKE_PEDAL_POSITION",
+        "LongitudinalCommandType": 1
+    },
+    "chassis_outputs": {
+        "class_name": "ChassisOutputHandlerEulerAngles",
+        "init_position_xyz": [
+            "CHASSIS_INITIAL_POSITION_X",
+            "CHASSIS_INITIAL_POSITION_Y",
+            "CHASSIS_INITIAL_POSITION_Z"
+        ],
+        "init_yaw_pitch_roll": [
+            "CHASSIS_INITIAL_YAW_ANGLE",
+            "CHASSIS_INITIAL_PITCH_ANGLE",
+            "CHASSIS_INITIAL_ROLL_ANGLE"
+        ],
+        "init_speed": "CHASSIS_INITIAL_SPEED",
+        "position_xyz": [
+            "CHASSIS_POSITION_X",
+            "CHASSIS_POSITION_Y",
+            "CHASSIS_POSITION_Z"
+        ],
+        "yaw_pitch_roll": [
+            "CHASSIS_YAW_ANGLE",
+            "CHASSIS_PITCH_ANGLE",
+            "CHASSIS_ROLL_ANGLE"
+        ],
+        "lateral_acceleration": "CHASSIS_LATERAL_ACCELERATION",
+        "longitudinal_acceleration": "CHASSIS_LONGITUDINAL_ACCELERATION",
+        "signed_speed": "CHASSIS_SPEED"
+    },
+    "wheel_outputs": {
+        "front_left_wheel_outputs": {
+            "class_name": "WheelOutputHandlerNoPom",
+            "position_xyz": [
+                "WHEEL_FRONT_LEFT_X",
+                "WHEEL_FRONT_LEFT_Y",
+                "WHEEL_FRONT_LEFT_Z"
+            ],
+            "angular_speed": "WHEEL_ROTATION_SPEED",
+            "angular_position": "WHEEL_ANGULAR_POSITION",
+            "axle_index": 0,
+            "side": 1,
+            "position": 1
+        },
+        "front_right_wheel_outputs": {
+            "class_name": "WheelOutputHandlerNoPom",
+            "position_xyz": [
+                "WHEEL_FRONT_RIGHT_X",
+                "WHEEL_FRONT_RIGHT_Y",
+                "WHEEL_FRONT_RIGHT_Z"
+            ],
+            "angular_speed": "WHEEL_ROTATION_SPEED",
+            "angular_position": "WHEEL_ANGULAR_POSITION",
+            "axle_index": 0,
+            "side": 2,
+            "position": 1
+        },
+        "rear_left_wheel_outputs": {
+            "class_name": "WheelOutputHandlerNoPom",
+            "position_xyz": [
+                "WHEEL_REAR_LEFT_X",
+                "WHEEL_REAR_LEFT_Y",
+                "WHEEL_REAR_LEFT_Z"
+            ],
+            "angular_speed": "WHEEL_ROTATION_SPEED",
+            "angular_position": "WHEEL_ANGULAR_POSITION",
+            "axle_index": 1,
+            "side": 1,
+            "position": 2
+        },
+        "rear_right_wheel_outputs": {
+            "class_name": "WheelOutputHandlerNoPom",
+            "position_xyz": [
+                "WHEEL_REAR_RIGHT_X",
+                "WHEEL_REAR_RIGHT_Y",
+                "WHEEL_REAR_RIGHT_Z"
+            ],
+            "angular_speed": "WHEEL_ROTATION_SPEED",
+            "angular_position": "WHEEL_ANGULAR_POSITION",
+            "axle_index": 1,
+            "side": 2,
+            "position": 2
+        }
+    },
+    "log_switch": 1,
+    "reference_point_offset": [
+        0,
+        0,
+        0
+    ],
+    "lateral_control_model": {
+        "wheelbase": 2.7,
+        "characteristic_speed": 100,
+        "steering_transmission_ratio": 15
+    },
+    "longitudinal_model": {
+        "class_name": "LongitudinalDynamicsSurfaceHandler",
+        "acc_surface": {
+            "class_name": "ProportionalSurfaceFunctions"
+        },
+        "brake_surface": {
+            "class_name": "ProportionalSurfaceFunctions"
+        }
+    },
+    "fmu_file_name": "aisim_simple_car_fmu.fmu"
+}

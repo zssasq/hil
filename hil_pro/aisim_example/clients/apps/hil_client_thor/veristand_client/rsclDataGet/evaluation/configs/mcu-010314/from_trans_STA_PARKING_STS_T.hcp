@@ -1,0 +1,274 @@
+{
+    "offset": {
+        "STA_PARKING_STS_T": {
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "STA_PARKING_STS_T.STA_Header_Udp_Msg.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "STA_PARKING_STS_T.parking_sts.From_Mcu_Park_STS": [
+                28,
+                29,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.parking_sts.u8_reserve1": [
+                29,
+                30,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.parking_sts.u8_reserve2": [
+                30,
+                31,
+                "unsigned char"
+            ],
+            "STA_PARKING_STS_T.parking_sts.u8_reserve3": [
+                31,
+                32,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "STA_PARKING_STS_T": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "STA_PARKING_STS_T",
+            "subnodes": {
+                "STA_Header_Udp_Msg": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.STA_Header_Udp_Msg.resv"
+                        }
+                    }
+                },
+                "parking_sts": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_PARKING_STS_T.parking_sts",
+                    "subnodes": {
+                        "From_Mcu_Park_STS": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.parking_sts.From_Mcu_Park_STS"
+                        },
+                        "u8_reserve1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.parking_sts.u8_reserve1"
+                        },
+                        "u8_reserve2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.parking_sts.u8_reserve2"
+                        },
+                        "u8_reserve3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_PARKING_STS_T.parking_sts.u8_reserve3"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 32,
+    "hcp_version": "01-03-14"
+}

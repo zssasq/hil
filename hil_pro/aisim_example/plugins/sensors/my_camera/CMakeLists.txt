@@ -1,0 +1,27 @@
+add_toolchain_plugin(
+    udp_communication_sensors_my_camera
+    INTERFACE_HEADERS
+        interface/example/sensors/my_camera/interface/my_camera_sensor_messages.h
+        interface/example/sensors/my_camera/interface/my_camera_sensor_proxy.h
+    INTERFACE_LINK_LIBRARIES
+        aisim::sensors_common_interface
+        aisim::traffic_light_utils_interface
+    LIB_HEADERS
+        include/example/sensors/my_camera/my_camera_sensor.h
+    SOURCES
+        src/my_camera_sensor.cpp
+        src/my_camera_sensor_factory.cpp
+    LINK_LIBRARIES
+        PUBLIC
+            aisim::network
+            aisim::logger
+            aisim::scheduler
+            aisim::sensors_common
+            aisim::sensors_common_internal_interface
+            aisim::resources_camera_interface
+            aisim::simulation_internal_interface
+            aisim::ego_vehicle_internal_interface
+            aisim::utils_formatters_internal_interface
+            aisim::segmentation_settings
+            aisim::traffic_light_utils_internal_interface
+)

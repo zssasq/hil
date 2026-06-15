@@ -1,0 +1,1019 @@
+{
+    "offset": {
+        "UDPTSRStream_t": {
+            "UDPTSRStream_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.StreamHeader.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.StreamHeader.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.StreamHeader.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UDPTSRStream_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UDPTSRStream_t.StreamHeader.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UDPTSRStream_t.StreamHeader.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UDPTSRStream_t.StreamHeader.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UDPTSRStream_t.StreamHeader.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.StreamHeader.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.StreamHeader.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "UDPTSRStream_t.StreamHeader.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsErrorWords": [
+                28,
+                29,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsMajorVersion": [
+                29,
+                30,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsMinorVersion": [
+                30,
+                31,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.pad1": [
+                31,
+                32,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsTimeStampSec": [
+                32,
+                36,
+                "unsigned int"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsTimeStampNSec": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsRollingCounter": [
+                40,
+                41,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsNum": [
+                41,
+                42,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.pad2": [
+                42,
+                43,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.pad3": [
+                43,
+                44,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[0].TrafficSignsRollingCounter": [
+                44,
+                45,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[0].ID": [
+                45,
+                46,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[0].TrackingStatus": [
+                46,
+                47,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[0].Type": [
+                47,
+                48,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[0].Confidence": [
+                48,
+                52,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[0].LongPos": [
+                52,
+                56,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[0].LatPos": [
+                56,
+                60,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[0].Height": [
+                60,
+                64,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[1].TrafficSignsRollingCounter": [
+                64,
+                65,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[1].ID": [
+                65,
+                66,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[1].TrackingStatus": [
+                66,
+                67,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[1].Type": [
+                67,
+                68,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[1].Confidence": [
+                68,
+                72,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[1].LongPos": [
+                72,
+                76,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[1].LatPos": [
+                76,
+                80,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[1].Height": [
+                80,
+                84,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[2].TrafficSignsRollingCounter": [
+                84,
+                85,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[2].ID": [
+                85,
+                86,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[2].TrackingStatus": [
+                86,
+                87,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[2].Type": [
+                87,
+                88,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[2].Confidence": [
+                88,
+                92,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[2].LongPos": [
+                92,
+                96,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[2].LatPos": [
+                96,
+                100,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[2].Height": [
+                100,
+                104,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[3].TrafficSignsRollingCounter": [
+                104,
+                105,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[3].ID": [
+                105,
+                106,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[3].TrackingStatus": [
+                106,
+                107,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[3].Type": [
+                107,
+                108,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[3].Confidence": [
+                108,
+                112,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[3].LongPos": [
+                112,
+                116,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[3].LatPos": [
+                116,
+                120,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[3].Height": [
+                120,
+                124,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[4].TrafficSignsRollingCounter": [
+                124,
+                125,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[4].ID": [
+                125,
+                126,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[4].TrackingStatus": [
+                126,
+                127,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[4].Type": [
+                127,
+                128,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[4].Confidence": [
+                128,
+                132,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[4].LongPos": [
+                132,
+                136,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[4].LatPos": [
+                136,
+                140,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[4].Height": [
+                140,
+                144,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[5].TrafficSignsRollingCounter": [
+                144,
+                145,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[5].ID": [
+                145,
+                146,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[5].TrackingStatus": [
+                146,
+                147,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[5].Type": [
+                147,
+                148,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[5].Confidence": [
+                148,
+                152,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[5].LongPos": [
+                152,
+                156,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[5].LatPos": [
+                156,
+                160,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[5].Height": [
+                160,
+                164,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[6].TrafficSignsRollingCounter": [
+                164,
+                165,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[6].ID": [
+                165,
+                166,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[6].TrackingStatus": [
+                166,
+                167,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[6].Type": [
+                167,
+                168,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[6].Confidence": [
+                168,
+                172,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[6].LongPos": [
+                172,
+                176,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[6].LatPos": [
+                176,
+                180,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[6].Height": [
+                180,
+                184,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[7].TrafficSignsRollingCounter": [
+                184,
+                185,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[7].ID": [
+                185,
+                186,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[7].TrackingStatus": [
+                186,
+                187,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[7].Type": [
+                187,
+                188,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[7].Confidence": [
+                188,
+                192,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[7].LongPos": [
+                192,
+                196,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[7].LatPos": [
+                196,
+                200,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[7].Height": [
+                200,
+                204,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[8].TrafficSignsRollingCounter": [
+                204,
+                205,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[8].ID": [
+                205,
+                206,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[8].TrackingStatus": [
+                206,
+                207,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[8].Type": [
+                207,
+                208,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[8].Confidence": [
+                208,
+                212,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[8].LongPos": [
+                212,
+                216,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[8].LatPos": [
+                216,
+                220,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[8].Height": [
+                220,
+                224,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[9].TrafficSignsRollingCounter": [
+                224,
+                225,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[9].ID": [
+                225,
+                226,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[9].TrackingStatus": [
+                226,
+                227,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[9].Type": [
+                227,
+                228,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[9].Confidence": [
+                228,
+                232,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[9].LongPos": [
+                232,
+                236,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[9].LatPos": [
+                236,
+                240,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[9].Height": [
+                240,
+                244,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[10].TrafficSignsRollingCounter": [
+                244,
+                245,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[10].ID": [
+                245,
+                246,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[10].TrackingStatus": [
+                246,
+                247,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[10].Type": [
+                247,
+                248,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[10].Confidence": [
+                248,
+                252,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[10].LongPos": [
+                252,
+                256,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[10].LatPos": [
+                256,
+                260,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[10].Height": [
+                260,
+                264,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[11].TrafficSignsRollingCounter": [
+                264,
+                265,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[11].ID": [
+                265,
+                266,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[11].TrackingStatus": [
+                266,
+                267,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[11].Type": [
+                267,
+                268,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[11].Confidence": [
+                268,
+                272,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[11].LongPos": [
+                272,
+                276,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[11].LatPos": [
+                276,
+                280,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[11].Height": [
+                280,
+                284,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[12].TrafficSignsRollingCounter": [
+                284,
+                285,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[12].ID": [
+                285,
+                286,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[12].TrackingStatus": [
+                286,
+                287,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[12].Type": [
+                287,
+                288,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[12].Confidence": [
+                288,
+                292,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[12].LongPos": [
+                292,
+                296,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[12].LatPos": [
+                296,
+                300,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[12].Height": [
+                300,
+                304,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[13].TrafficSignsRollingCounter": [
+                304,
+                305,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[13].ID": [
+                305,
+                306,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[13].TrackingStatus": [
+                306,
+                307,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[13].Type": [
+                307,
+                308,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[13].Confidence": [
+                308,
+                312,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[13].LongPos": [
+                312,
+                316,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[13].LatPos": [
+                316,
+                320,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[13].Height": [
+                320,
+                324,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[14].TrafficSignsRollingCounter": [
+                324,
+                325,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[14].ID": [
+                325,
+                326,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[14].TrackingStatus": [
+                326,
+                327,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[14].Type": [
+                327,
+                328,
+                "unsigned char"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[14].Confidence": [
+                328,
+                332,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[14].LongPos": [
+                332,
+                336,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[14].LatPos": [
+                336,
+                340,
+                "float"
+            ],
+            "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj[14].Height": [
+                340,
+                344,
+                "float"
+            ]
+        }
+    },
+    "c_struct": {
+        "UDPTSRStream_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UDPTSRStream_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPTSRStream_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "TrafficSignInfo": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPTSRStream_t.TrafficSignInfo",
+                    "subnodes": {
+                        "TrafficSignHeader": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader",
+                            "subnodes": {
+                                "TrafficSignsErrorWords": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsErrorWords"
+                                },
+                                "TrafficSignsMajorVersion": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsMajorVersion"
+                                },
+                                "TrafficSignsMinorVersion": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsMinorVersion"
+                                },
+                                "pad1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.pad1"
+                                },
+                                "TrafficSignsTimeStampSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsTimeStampSec"
+                                },
+                                "TrafficSignsTimeStampNSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsTimeStampNSec"
+                                },
+                                "TrafficSignsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsRollingCounter"
+                                },
+                                "TrafficSignsNum": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.TrafficSignsNum"
+                                },
+                                "pad2": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.pad2"
+                                },
+                                "pad3": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSignHeader.pad3"
+                                }
+                            }
+                        },
+                        "TrafficSign_Obj": {
+                            "IsArray": true,
+                            "ArrayLength": 15,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj",
+                            "subnodes": {
+                                "TrafficSignsRollingCounter": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj.TrafficSignsRollingCounter"
+                                },
+                                "ID": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj.ID"
+                                },
+                                "TrackingStatus": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj.TrackingStatus"
+                                },
+                                "Type": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj.Type"
+                                },
+                                "Confidence": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj.Confidence"
+                                },
+                                "LongPos": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj.LongPos"
+                                },
+                                "LatPos": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj.LatPos"
+                                },
+                                "Height": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPTSRStream_t.TrafficSignInfo.TrafficSign_Obj.Height"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}
