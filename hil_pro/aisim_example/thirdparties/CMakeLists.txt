@@ -1,0 +1,8 @@
+if (NOT TARGET taywee::args)
+    add_library(taywee::args INTERFACE IMPORTED GLOBAL)
+    target_include_directories(taywee::args INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/args)
+endif()
+if (NOT TARGET fmi2_interface)
+    add_library(fmi2_interface INTERFACE IMPORTED GLOBAL)
+    target_include_directories(fmi2_interface INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/FMI2)
+endif()

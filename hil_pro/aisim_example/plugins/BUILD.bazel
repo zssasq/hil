@@ -1,0 +1,20 @@
+load("@rules_cc//cc:defs.bzl", "cc_library")
+
+"""
+Contains all interface headers added by the current toolchain.
+Since the bazel glob function does not search in subpackages,
+then if a BUILD file is present in any sensor's subfolder, the 
+interface headers need to be added manually.
+For example the minimal_driving_interface library (added by the
+add_toolchain_plugin function) is declared in the dependencies.
+"""
+cc_library(
+    name="interface_lib",
+    hdrs=glob(["**/interface/**/*.h"]),
+    includes=glob(["**/interface"], exclude_directories=0),
+    deps=["//plugins/minimal_driving:minimal_driving_interface",
+          "//plugins/sensors/minimal_radar:minimal_radar_interface",
+          "//plugins/resources/example_radar_raytracer:example_radar_raytracer_interface"
+         ],
+    visibility=["//clients:__subpackages__"],
+)

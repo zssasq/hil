@@ -1,0 +1,482 @@
+{
+    "offset": {
+        "STA_CONTROL2HMI_UDP_T": {
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_selectedSpeed": [
+                28,
+                29,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_selectedTimeHeadway": [
+                29,
+                30,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_system_state": [
+                30,
+                31,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_accSystemStateEnum": [
+                31,
+                32,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_lfpSystemStateEnum": [
+                32,
+                33,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_nopSystemStateEnum": [
+                33,
+                34,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_lcInfo_lcType": [
+                34,
+                35,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_lcInfo_lcDirection": [
+                35,
+                36,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_cipvInfo_hasCipv": [
+                36,
+                37,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_cipvInfo_trackId": [
+                40,
+                44,
+                "unsigned int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_LaneBiasTruckID": [
+                44,
+                48,
+                "unsigned int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_RoadVelLimit": [
+                48,
+                49,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_iLCState": [
+                49,
+                50,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve1": [
+                50,
+                51,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve2": [
+                51,
+                52,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve3": [
+                52,
+                53,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve4": [
+                53,
+                54,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve5": [
+                54,
+                55,
+                "unsigned char"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve6": [
+                56,
+                60,
+                "unsigned int"
+            ],
+            "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve7": [
+                60,
+                64,
+                "unsigned int"
+            ]
+        }
+    },
+    "c_struct": {
+        "STA_CONTROL2HMI_UDP_T": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "STA_CONTROL2HMI_UDP_T",
+            "subnodes": {
+                "STA_Header_Upd_Msg": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.STA_Header_Upd_Msg.resv"
+                        }
+                    }
+                },
+                "Control_to_HMI_Signals": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals",
+                    "subnodes": {
+                        "HMI_selectedSpeed": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_selectedSpeed"
+                        },
+                        "HMI_selectedTimeHeadway": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_selectedTimeHeadway"
+                        },
+                        "HMI_system_state": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_system_state"
+                        },
+                        "HMI_accSystemStateEnum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_accSystemStateEnum"
+                        },
+                        "HMI_lfpSystemStateEnum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_lfpSystemStateEnum"
+                        },
+                        "HMI_nopSystemStateEnum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_nopSystemStateEnum"
+                        },
+                        "HMI_lcInfo_lcType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_lcInfo_lcType"
+                        },
+                        "HMI_lcInfo_lcDirection": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_lcInfo_lcDirection"
+                        },
+                        "HMI_cipvInfo_hasCipv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_cipvInfo_hasCipv"
+                        },
+                        "HMI_cipvInfo_trackId": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_cipvInfo_trackId"
+                        },
+                        "HMI_LaneBiasTruckID": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_LaneBiasTruckID"
+                        },
+                        "HMI_RoadVelLimit": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_RoadVelLimit"
+                        },
+                        "HMI_iLCState": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.HMI_iLCState"
+                        },
+                        "Reserve1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve1"
+                        },
+                        "Reserve2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve2"
+                        },
+                        "Reserve3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve3"
+                        },
+                        "Reserve4": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve4"
+                        },
+                        "Reserve5": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve5"
+                        },
+                        "Reserve6": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve6"
+                        },
+                        "Reserve7": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_CONTROL2HMI_UDP_T.Control_to_HMI_Signals.Reserve7"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 64,
+    "hcp_version": "01-03-14"
+}

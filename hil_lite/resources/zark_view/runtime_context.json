@@ -1,0 +1,545 @@
+{
+  "modules": [
+    {
+      "module_id": "ObjectTracking_001",
+      "class_name": "ObjectTracking",
+      "package": "lib/libObjectTracking.so",
+      "user_config": "apps/perception/vision_fusion_od/tros/config/common/common.yaml",
+      "inputs": [
+        {
+          "port_id": "localization#0",
+          "topic": "/apps/localization/localization_data#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 8878
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "bosch_front_radar#0",
+          "topic": "/apps/sensors/bosch_front_radar#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 9874
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "corner_radar_fl#0",
+          "topic": "/apps/sensors/corner_radar_fl#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 9871
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "corner_radar_fr#0",
+          "topic": "/apps/sensors/corner_radar_fr#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 9871
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "corner_radar_rl#0",
+          "topic": "/apps/sensors/corner_radar_rl#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 9871
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "corner_radar_rr#0",
+          "topic": "/apps/sensors/corner_radar_rr#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 9871
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_front_wide",
+          "topic": "front_wide",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "shm"
+          }
+        },
+        {
+          "port_id": "enc_front_main",
+          "topic": "front_main",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "shm"
+          }
+        },
+        {
+          "port_id": "enc_left_front",
+          "topic": "left_front",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "shm"
+          }
+        },
+        {
+          "port_id": "enc_left_rear",
+          "topic": "left_rear",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "shm"
+          }
+        },
+        {
+          "port_id": "enc_right_front",
+          "topic": "right_front",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "shm"
+          }
+        },
+        {
+          "port_id": "enc_right_rear",
+          "topic": "right_rear",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "shm"
+          }
+        },
+        {
+          "port_id": "enc_rear_main",
+          "topic": "rear_main",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "shm"
+          }
+        },
+        {
+          "port_id": "enc_front_wide",
+          "topic": "enc_front_wide#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38873
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_front_main",
+          "topic": "enc_front_main#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38873
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_rear_main",
+          "topic": "enc_rear_main#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38873
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_fish_front",
+          "topic": "enc_fish_front#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38873
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_fish_rear",
+          "topic": "enc_fish_rear#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38873
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_fish_left",
+          "topic": "enc_fish_left#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38873
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_fish_right",
+          "topic": "enc_fish_right#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38873
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_front_wide",
+          "topic": "enc_front_wide",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38870
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_front_main",
+          "topic": "enc_front_main",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38870
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_rear_main",
+          "topic": "enc_rear_main",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38870
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_fish_front",
+          "topic": "enc_fish_front",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38870
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_fish_rear",
+          "topic": "enc_fish_rear",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38870
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_fish_left",
+          "topic": "enc_fish_left",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38870
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "enc_fish_right",
+          "topic": "enc_fish_right",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 38870
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "veh_can_inputs#0",
+          "topic": "/apps/sensors/veh_can_inputs#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 9876
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "vehicle_state#0",
+          "topic": "/apps/sensors/vehicle_state#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 9875
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "as_input_hmi#0",
+          "topic": "/apps/active_safety/as_input_hmi#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 9883
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "port_id": "perception_objects_out_port",
+          "topic": "/apps/perception/obstacle#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 8879
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "pub_perception_laneline",
+          "topic": "/apps/perception/roadsurface#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 8870
+                }
+              ],
+              "qos": {
+                "ReliabilityQoSPolicy": {
+                  "ReliabilityQosPolicyKind": "RELIABILITY_DISABLED",
+                  "max_blocking_time": 100,
+                  "HistoryQoSPolicy": {
+                    "HistoryQoSPolicyKind": "HISTORY_KEEP_LAST",
+                    "depth": 1
+                  },
+                  "ResourceLimitsQosPolicy": {
+                    "max_samples": -1
+                  }
+                },
+                "TransportPriorityQoSPolicy": {
+                  "TransportPriorityQoSPolicyLevel": "TRANSPORT_PRIORITY_LEVEL_0"
+                }
+              }
+            }
+          }
+        },
+        {
+          "port_id": "pub_can_can_input",
+          "topic": "/apps/perception/camcaninput#0",
+          "communication": {
+            "domain_id": 0,
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 8861
+                }
+              ],
+              "qos": {
+                "ReliabilityQoSPolicy": {
+                  "ReliabilityQosPolicyKind": "RELIABILITY_DISABLED",
+                  "max_blocking_time": 100,
+                  "HistoryQoSPolicy": {
+                    "HistoryQoSPolicyKind": "HISTORY_KEEP_LAST",
+                    "depth": 1
+                  },
+                  "ResourceLimitsQosPolicy": {
+                    "max_samples": -1
+                  }
+                },
+                "TransportPriorityQoSPolicy": {
+                  "TransportPriorityQoSPolicyLevel": "TRANSPORT_PRIORITY_LEVEL_0"
+                }
+              }
+            }
+          }
+        },
+        {
+          "port_id": "active_safety_command",
+          "topic": "/apps/active_safety/active_safety_command#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 8877
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "active_safety_display",
+          "topic": "/apps/active_safety/active_safety_display#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 8877
+                }
+              ]
+            }
+          }
+        },
+        {
+          "port_id": "active_safety_debug",
+          "topic": "/apps/active_safety/active_safety_debug#0",
+          "communication": {
+            "comm_protocol": "zmq_tcp",
+            "comm_attr": {
+              "participants": [
+                {
+                  "id": 8877
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "procs": [
+        {
+          "proc_id": "ObjectTrack",
+          "proc_type": "MsgTimeStampSyncTriggerProc",
+          "disable": false,
+          "schedule_group": {
+            "schedule_name": "threadpool_scheduler"
+          },
+          "proc_option": {
+            "priority": 3,
+            "approximate_time_threshold": 20,
+            "msg_timeout_threshold": 200,
+            "expression": "idl_front30_objects[1] && idl_rear100_objects[1] && idl_front120_objects[1] && idl_bev_objects[1]"
+          }
+        },
+        {
+          "proc_id": "ProcLocalization",
+          "proc_type": "MsgCondTriggerProc",
+          "disable": false
+        }
+      ]
+    }
+  ]
+}

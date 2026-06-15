@@ -1,0 +1,206 @@
+{
+  "discovery_pattern": 1,
+  "loglevel": 5,
+  "tool_switch": 1,
+  "shm_option": {
+    "shm_size": "30M",
+    "block_size": "1M"
+  },
+  "supported_protocols": [
+    {
+      "enable": 1,
+      "protocol_type": 2,
+      "protocol_name": "zmq_tcp",
+      "is_in_hybrid": 1,
+      "plugin_file": "libplugin-zmq"
+    }
+  ],
+  "participants": [
+    {
+      "participant_comment": "Recv from J5 platform, Perception",
+      "id": 8870,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8870",
+      "link_type": ""
+    },
+    {
+      "id": 8871,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:8871",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "Recv from S32G platform, sensor_fusion",
+      "id": 8872,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:8872",
+      "link_comment": "",
+      "link_type": ""
+    },
+    {
+      "id": 8873,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:8873",
+      "link_type": ""
+    },
+    {
+      "id": 8874,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:8874",
+      "link_type": ""
+    },
+    {
+      "id": 8875,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:8875",
+      "link_type": ""
+    },
+    {
+      "id": 8876,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:8876",
+      "link_type": ""
+    },
+    {
+      "id": 8877,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:8877",
+      "link_type": ""
+    },
+    {
+      "id": 8878,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:8878",
+      "link_type": ""
+    },
+    {
+      "id": 8879,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8879",
+      "link_type": ""
+    },
+    {
+      "id": 9870,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9870",
+      "link_type": ""
+    },
+    {
+      "id": 9871,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9871",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "used for driving test groundtruth cameras",
+      "id": 9872,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9872",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "used for localization groundtruth",
+      "id": 9873,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9873",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "used for Camera Image",
+      "id": 9874,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9874",
+      "link_type": ""
+    },
+    {
+      "id": 9875,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9875",
+      "link_type": "connect",
+      "comment_link": "",
+      "participant_comment": "/apps/sensors/vehicle_state#0",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "/apps/sensors/veh_can_inputs#0",
+      "id": 9876,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9876",
+      "link_type": "connect",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "id": 9882,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9882",
+      "link_type": "connect",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "used for Camera Image",
+      "id": 9877,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9877",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "used for perception",
+      "id": 9878,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9878",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "used for system monitor",
+      "id": 9879,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9879",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "Recv from J5 platform, Perception",
+      "id": 38870,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:38870",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "Recv from J5 platform, Perception",
+      "id": 38871,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:38871",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "Recv from J5 platform, system_monitor",
+      "id": 9881,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:9881",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "630, planning",
+      "id": 7875,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:7875",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "630, planning",
+      "id": 7876,
+      "protocol": "zmq_tcp",
+      "link_info": "192.168.2.56:7876",
+      "link_type": ""
+    },
+    {
+      "participant_comment": "/apps/perception/camcaninput#0",
+      "id": 8861,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8861",
+      "link_type": ""
+    }
+  ]
+}

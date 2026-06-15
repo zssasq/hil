@@ -1,0 +1,567 @@
+{
+    "offset": {
+        "UDPRelativeLocalization_t": {
+            "UDPRelativeLocalization_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "UDPRelativeLocalization_t.StreamHeader.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.header.seq": [
+                28,
+                32,
+                "unsigned int"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.header.resv": [
+                32,
+                33,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.header.hour": [
+                33,
+                34,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.header.min": [
+                34,
+                35,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.header.sec": [
+                35,
+                36,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.header.timeNanoSec": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.hdMapStatus": [
+                40,
+                41,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.pad1": [
+                41,
+                42,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.pad2": [
+                42,
+                43,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.pad3": [
+                43,
+                44,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.disToRamp": [
+                44,
+                48,
+                "float"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.disToSplit": [
+                48,
+                52,
+                "float"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.disToMerge": [
+                52,
+                56,
+                "float"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.splitDirection": [
+                56,
+                57,
+                "signed char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.mergeDirection": [
+                57,
+                58,
+                "signed char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.totalLaneNum": [
+                58,
+                59,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.currentLaneIndex": [
+                59,
+                60,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.leftLineType": [
+                60,
+                61,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.rightLineType": [
+                61,
+                62,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.pad4": [
+                62,
+                63,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.pad5": [
+                63,
+                64,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.leftDisToSolid": [
+                64,
+                68,
+                "float"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.rightDisToSolid": [
+                68,
+                72,
+                "float"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.laneType": [
+                72,
+                73,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.pad6": [
+                73,
+                74,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.pad7": [
+                74,
+                75,
+                "unsigned char"
+            ],
+            "UDPRelativeLocalization_t.relativeLocalization.pad8": [
+                75,
+                76,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "UDPRelativeLocalization_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UDPRelativeLocalization_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPRelativeLocalization_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "relativeLocalization": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPRelativeLocalization_t.relativeLocalization",
+                    "subnodes": {
+                        "header": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.header",
+                            "subnodes": {
+                                "seq": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPRelativeLocalization_t.relativeLocalization.header.seq"
+                                },
+                                "resv": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPRelativeLocalization_t.relativeLocalization.header.resv"
+                                },
+                                "hour": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPRelativeLocalization_t.relativeLocalization.header.hour"
+                                },
+                                "min": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPRelativeLocalization_t.relativeLocalization.header.min"
+                                },
+                                "sec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPRelativeLocalization_t.relativeLocalization.header.sec"
+                                },
+                                "timeNanoSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPRelativeLocalization_t.relativeLocalization.header.timeNanoSec"
+                                }
+                            }
+                        },
+                        "hdMapStatus": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.hdMapStatus"
+                        },
+                        "pad1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.pad1"
+                        },
+                        "pad2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.pad2"
+                        },
+                        "pad3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.pad3"
+                        },
+                        "disToRamp": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.disToRamp"
+                        },
+                        "disToSplit": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.disToSplit"
+                        },
+                        "disToMerge": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.disToMerge"
+                        },
+                        "splitDirection": {
+                            "type": "leaf",
+                            "valuetype": "signed char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.splitDirection"
+                        },
+                        "mergeDirection": {
+                            "type": "leaf",
+                            "valuetype": "signed char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.mergeDirection"
+                        },
+                        "totalLaneNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.totalLaneNum"
+                        },
+                        "currentLaneIndex": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.currentLaneIndex"
+                        },
+                        "leftLineType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.leftLineType"
+                        },
+                        "rightLineType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.rightLineType"
+                        },
+                        "pad4": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.pad4"
+                        },
+                        "pad5": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.pad5"
+                        },
+                        "leftDisToSolid": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.leftDisToSolid"
+                        },
+                        "rightDisToSolid": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.rightDisToSolid"
+                        },
+                        "laneType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.laneType"
+                        },
+                        "pad6": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.pad6"
+                        },
+                        "pad7": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.pad7"
+                        },
+                        "pad8": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPRelativeLocalization_t.relativeLocalization.pad8"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}

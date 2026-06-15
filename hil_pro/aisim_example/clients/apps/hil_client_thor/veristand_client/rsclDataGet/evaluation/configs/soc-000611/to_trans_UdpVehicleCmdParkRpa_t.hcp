@@ -1,0 +1,631 @@
+{
+    "offset": {
+        "UdpVehicleCmdParkRpa_t": {
+            "UdpVehicleCmdParkRpa_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkRpa_t.StreamHeader.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_NoticeDisp": [
+                28,
+                29,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_StraightDisp": [
+                29,
+                30,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_RPAStFeedbackSt": [
+                30,
+                31,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPAAPPReqParkFbSt": [
+                31,
+                32,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_StraightSwSt": [
+                32,
+                33,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_ReadyFbSt": [
+                33,
+                34,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_StraightReadyFbSt": [
+                34,
+                35,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_Percentage": [
+                35,
+                36,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_LeaveParkStatus": [
+                36,
+                37,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_PrkgslotType": [
+                37,
+                38,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RemCtrlSts": [
+                38,
+                39,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_SunroofReq": [
+                39,
+                40,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_PEPSReq": [
+                40,
+                41,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_WinReq": [
+                41,
+                42,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_FrontLeftVerticalDirectionSt": [
+                42,
+                43,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_FrontStraightDirectionSt": [
+                43,
+                44,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPG_FrontRightVerticalDirectionSt": [
+                44,
+                45,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RearLeftVerticalDirectionSt": [
+                45,
+                46,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RearStraightDirectionSt": [
+                46,
+                47,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RearRightVerticalDirectionSt": [
+                47,
+                48,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_FrontLeftParrallelDirectionSt": [
+                48,
+                49,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_FrontRightParrallelDirectionSt": [
+                49,
+                50,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_SuggestBestDirSt": [
+                50,
+                51,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_RPAParkDispSt": [
+                51,
+                52,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.LAPARPAExitReq": [
+                52,
+                53,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_DoorloclReq": [
+                53,
+                54,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RearMirrorFoldReq": [
+                54,
+                55,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPAAPPDispstartbuttonReq": [
+                55,
+                56,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_AutomaticParkingPodeSt": [
+                56,
+                57,
+                "unsigned char"
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.reserve[0]": [
+                57,
+                58,
+                [
+                    "unsigned char",
+                    3
+                ]
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.reserve[1]": [
+                58,
+                59,
+                [
+                    "unsigned char",
+                    3
+                ]
+            ],
+            "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.reserve[2]": [
+                59,
+                60,
+                [
+                    "unsigned char",
+                    3
+                ]
+            ]
+        }
+    },
+    "c_struct": {
+        "UdpVehicleCmdParkRpa_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UdpVehicleCmdParkRpa_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UdpVehicleCmdParkRpa_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "rpa_vehicle_cmd": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd",
+                    "subnodes": {
+                        "RPA_NoticeDisp": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_NoticeDisp"
+                        },
+                        "APA_StraightDisp": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_StraightDisp"
+                        },
+                        "APA_RPAStFeedbackSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_RPAStFeedbackSt"
+                        },
+                        "RPAAPPReqParkFbSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPAAPPReqParkFbSt"
+                        },
+                        "APA_StraightSwSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_StraightSwSt"
+                        },
+                        "RPA_ReadyFbSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_ReadyFbSt"
+                        },
+                        "RPA_StraightReadyFbSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_StraightReadyFbSt"
+                        },
+                        "RPA_Percentage": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_Percentage"
+                        },
+                        "RPA_LeaveParkStatus": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_LeaveParkStatus"
+                        },
+                        "RPA_PrkgslotType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_PrkgslotType"
+                        },
+                        "RPA_RemCtrlSts": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RemCtrlSts"
+                        },
+                        "RPA_SunroofReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_SunroofReq"
+                        },
+                        "RPA_PEPSReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_PEPSReq"
+                        },
+                        "RPA_WinReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_WinReq"
+                        },
+                        "RPA_FrontLeftVerticalDirectionSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_FrontLeftVerticalDirectionSt"
+                        },
+                        "RPA_FrontStraightDirectionSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_FrontStraightDirectionSt"
+                        },
+                        "RPG_FrontRightVerticalDirectionSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPG_FrontRightVerticalDirectionSt"
+                        },
+                        "RPA_RearLeftVerticalDirectionSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RearLeftVerticalDirectionSt"
+                        },
+                        "RPA_RearStraightDirectionSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RearStraightDirectionSt"
+                        },
+                        "RPA_RearRightVerticalDirectionSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RearRightVerticalDirectionSt"
+                        },
+                        "RPA_FrontLeftParrallelDirectionSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_FrontLeftParrallelDirectionSt"
+                        },
+                        "RPA_FrontRightParrallelDirectionSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_FrontRightParrallelDirectionSt"
+                        },
+                        "RPA_SuggestBestDirSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_SuggestBestDirSt"
+                        },
+                        "APA_RPAParkDispSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_RPAParkDispSt"
+                        },
+                        "LAPARPAExitReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.LAPARPAExitReq"
+                        },
+                        "RPA_DoorloclReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_DoorloclReq"
+                        },
+                        "RPA_RearMirrorFoldReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPA_RearMirrorFoldReq"
+                        },
+                        "RPAAPPDispstartbuttonReq": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.RPAAPPDispstartbuttonReq"
+                        },
+                        "APA_AutomaticParkingPodeSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.APA_AutomaticParkingPodeSt"
+                        },
+                        "reserve": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": true,
+                            "ArrayLength": 3,
+                            "startaddress": 0,
+                            "path": "UdpVehicleCmdParkRpa_t.rpa_vehicle_cmd.reserve[3]"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 60,
+    "hcp_version": "00-06-11"
+}

@@ -1,0 +1,83 @@
+{
+    "collect_hardware_info": false,
+    "engine": {
+        "fbx_pom_scale_validation": false,
+        "object_map_dump_uri": "",
+        "performance_settings": {
+            "allow_shader_execution_reorder": true,
+            "allow_sv_ao_maps": true,
+            "cascaded_shadow_blend": true,
+            "cascaded_shadow_resolution": 2048,
+            "enable_float32_distortion_direction": false,
+            "enable_float32_distortion_solid_angle": false,
+            "enable_float32_hdr": false,
+            "enable_reflection_planes": false,
+            "encode_gbuffer_normals": false,
+            "max_bindless_texture_resources": 65536,
+            "max_bloom_depth": 4,
+            "max_precipitation_particle_count": 6000000,
+            "shadow_pool_best_resolution_group_count": 8,
+            "shadow_pool_resolution": 4096,
+            "single_vs_cube_cam_pixel_count_ratio_threshold": 1.0,
+            "texture_mip_bias_config": []
+        },
+        "raytrace_backend": "dummy",
+        "render_backend": "vulkan",
+        "render_list_dump_filter": "none",
+        "render_validation_mode": "off"
+    },
+    "performance_data_collecting": false,
+    "world": {
+        "environment_config": {
+            "post_process": {
+                "ao_intensity": 0.5,
+                "ao_radius": 0.25
+            },
+            "road_surface": {
+                "bitumen_line_visibility": 0.0,
+                "crack_visibility": 0.0,
+                "lane_decal_visibility": 0.0,
+                "old_roadmarking_visibility": 0.0,
+                "patch_visibility": 0.0,
+                "pothole_visibility": 0.0,
+                "roadmark_brdf": "Unchanged",
+                "roadmark_deterioration": 0.0
+            },
+            "version": 2,
+            "weather": {
+                "enabled_light_control_groups": [],
+                "global_camera_exposure_parameters": {
+                    "f_stop": 1.7999999523162842,
+                    "sensitivity": 100.0,
+                    "shutter_speed": 0.0010000000474974513
+                },
+                "global_reflected_illuminance": 0.0,
+                "precipitation": {
+                    "environment_coverage": 0.0,
+                    "environment_coverage_opacity": 1.0,
+                    "environment_coverage_sharpness": 16.0,
+                    "exposure_time_factor": 0.609499990940094,
+                    "intensity": 0.0,
+                    "raindrop_radius": 0.0020000000949949026,
+                    "simulation_base_bias": -1.0,
+                    "simulation_base_slope_scale": 10.0,
+                    "simulation_horizontal_range": 32.0,
+                    "simulation_vertical_range": 18.0,
+                    "snowflake_radius": 0.0010779999429360032,
+                    "type": "Rain"
+                },
+                "sky_glow": {
+                    "color_temperature": 2700.0,
+                    "illuminance": 0.00019999999494757503
+                },
+                "sky_model": "ClearSky",
+                "sun_position": {
+                    "elevation": 45.0,
+                    "heading": 0.0
+                }
+            }
+        },
+        "map_name": "Highway_Synth_Loop",
+        "update_interval": 40000
+    }
+}

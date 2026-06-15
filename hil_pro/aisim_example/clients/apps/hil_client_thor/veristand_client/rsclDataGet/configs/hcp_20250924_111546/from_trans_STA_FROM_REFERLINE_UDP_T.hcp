@@ -1,0 +1,1297 @@
+{
+    "offset": {
+        "STA_FROM_REFERLINE_UDP_T": {
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.disToRamp": [
+                28,
+                32,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.disToSplit": [
+                32,
+                36,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.disToMerge": [
+                36,
+                40,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.leftDisToSolid": [
+                40,
+                44,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.rightDisToSolid": [
+                44,
+                48,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.hdMapStatus": [
+                48,
+                49,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.totalLaneNum": [
+                49,
+                50,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.currentLaneIndex": [
+                50,
+                51,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.leftLineType": [
+                51,
+                52,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.rightLineType": [
+                52,
+                53,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.splitDirection": [
+                53,
+                54,
+                "signed char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.mergeDirection": [
+                54,
+                55,
+                "signed char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.laneType": [
+                55,
+                56,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lanesSize": [
+                56,
+                60,
+                "signed int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.c0": [
+                60,
+                64,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.c1": [
+                64,
+                68,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.c2": [
+                68,
+                72,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.c3": [
+                72,
+                76,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.curvature_cur": [
+                76,
+                80,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.curvature_end": [
+                80,
+                84,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.speedlimit_kph_cur": [
+                84,
+                86,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.speedlimit_kph_end": [
+                86,
+                88,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.id": [
+                88,
+                89,
+                "signed char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.isTargetLane": [
+                89,
+                90,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.jointed": [
+                90,
+                91,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.source": [
+                91,
+                92,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.refPointsSize": [
+                92,
+                96,
+                "signed int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.c0": [
+                96,
+                100,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.c1": [
+                100,
+                104,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.c2": [
+                104,
+                108,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.c3": [
+                108,
+                112,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.curvature_cur": [
+                112,
+                116,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.curvature_end": [
+                116,
+                120,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.speedlimit_kph_cur": [
+                120,
+                122,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.speedlimit_kph_end": [
+                122,
+                124,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.id": [
+                124,
+                125,
+                "signed char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.isTargetLane": [
+                125,
+                126,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.jointed": [
+                126,
+                127,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.source": [
+                127,
+                128,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.refPointsSize": [
+                128,
+                132,
+                "signed int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.c0": [
+                132,
+                136,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.c1": [
+                136,
+                140,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.c2": [
+                140,
+                144,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.c3": [
+                144,
+                148,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.curvature_cur": [
+                148,
+                152,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.curvature_end": [
+                152,
+                156,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.speedlimit_kph_cur": [
+                156,
+                158,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.speedlimit_kph_end": [
+                158,
+                160,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.id": [
+                160,
+                161,
+                "signed char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.isTargetLane": [
+                161,
+                162,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.jointed": [
+                162,
+                163,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.source": [
+                163,
+                164,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.refPointsSize": [
+                164,
+                168,
+                "signed int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.c0": [
+                168,
+                172,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.c1": [
+                172,
+                176,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.c2": [
+                176,
+                180,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.c3": [
+                180,
+                184,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.curvature_cur": [
+                184,
+                188,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.curvature_end": [
+                188,
+                192,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.speedlimit_kph_cur": [
+                192,
+                194,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.speedlimit_kph_end": [
+                194,
+                196,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.id": [
+                196,
+                197,
+                "signed char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.isTargetLane": [
+                197,
+                198,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.jointed": [
+                198,
+                199,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.source": [
+                199,
+                200,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.refPointsSize": [
+                200,
+                204,
+                "signed int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.c0": [
+                204,
+                208,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.c1": [
+                208,
+                212,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.c2": [
+                212,
+                216,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.c3": [
+                216,
+                220,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.curvature_cur": [
+                220,
+                224,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.curvature_end": [
+                224,
+                228,
+                "float"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.speedlimit_kph_cur": [
+                228,
+                230,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.speedlimit_kph_end": [
+                230,
+                232,
+                "signed short int"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.id": [
+                232,
+                233,
+                "signed char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.isTargetLane": [
+                233,
+                234,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.jointed": [
+                234,
+                235,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.source": [
+                235,
+                236,
+                "unsigned char"
+            ],
+            "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.refPointsSize": [
+                236,
+                240,
+                "signed int"
+            ]
+        }
+    },
+    "c_struct": {
+        "STA_FROM_REFERLINE_UDP_T": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "STA_FROM_REFERLINE_UDP_T",
+            "subnodes": {
+                "STA_Header_Upd_Msg": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.STA_Header_Upd_Msg.resv"
+                        }
+                    }
+                },
+                "ReferLine": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine",
+                    "subnodes": {
+                        "RelativeLocalizationInfo": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo",
+                            "subnodes": {
+                                "disToRamp": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.disToRamp"
+                                },
+                                "disToSplit": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.disToSplit"
+                                },
+                                "disToMerge": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.disToMerge"
+                                },
+                                "leftDisToSolid": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.leftDisToSolid"
+                                },
+                                "rightDisToSolid": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.rightDisToSolid"
+                                },
+                                "hdMapStatus": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.hdMapStatus"
+                                },
+                                "totalLaneNum": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.totalLaneNum"
+                                },
+                                "currentLaneIndex": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.currentLaneIndex"
+                                },
+                                "leftLineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.leftLineType"
+                                },
+                                "rightLineType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.rightLineType"
+                                },
+                                "splitDirection": {
+                                    "type": "leaf",
+                                    "valuetype": "signed char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.splitDirection"
+                                },
+                                "mergeDirection": {
+                                    "type": "leaf",
+                                    "valuetype": "signed char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.mergeDirection"
+                                },
+                                "laneType": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RelativeLocalizationInfo.laneType"
+                                }
+                            }
+                        },
+                        "RF_ReferenceLanesInfo": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo",
+                            "subnodes": {
+                                "lanesSize": {
+                                    "type": "leaf",
+                                    "valuetype": "signed int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lanesSize"
+                                },
+                                "lane1": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1",
+                                    "subnodes": {
+                                        "c0": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.c0"
+                                        },
+                                        "c1": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.c1"
+                                        },
+                                        "c2": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.c2"
+                                        },
+                                        "c3": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.c3"
+                                        },
+                                        "curvature_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.curvature_cur"
+                                        },
+                                        "curvature_end": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.curvature_end"
+                                        },
+                                        "speedlimit_kph_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.speedlimit_kph_cur"
+                                        },
+                                        "speedlimit_kph_end": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.speedlimit_kph_end"
+                                        },
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "signed char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.id"
+                                        },
+                                        "isTargetLane": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.isTargetLane"
+                                        },
+                                        "jointed": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.jointed"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.source"
+                                        },
+                                        "refPointsSize": {
+                                            "type": "leaf",
+                                            "valuetype": "signed int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane1.refPointsSize"
+                                        }
+                                    }
+                                },
+                                "lane2": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2",
+                                    "subnodes": {
+                                        "c0": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.c0"
+                                        },
+                                        "c1": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.c1"
+                                        },
+                                        "c2": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.c2"
+                                        },
+                                        "c3": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.c3"
+                                        },
+                                        "curvature_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.curvature_cur"
+                                        },
+                                        "curvature_end": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.curvature_end"
+                                        },
+                                        "speedlimit_kph_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.speedlimit_kph_cur"
+                                        },
+                                        "speedlimit_kph_end": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.speedlimit_kph_end"
+                                        },
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "signed char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.id"
+                                        },
+                                        "isTargetLane": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.isTargetLane"
+                                        },
+                                        "jointed": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.jointed"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.source"
+                                        },
+                                        "refPointsSize": {
+                                            "type": "leaf",
+                                            "valuetype": "signed int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane2.refPointsSize"
+                                        }
+                                    }
+                                },
+                                "lane3": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3",
+                                    "subnodes": {
+                                        "c0": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.c0"
+                                        },
+                                        "c1": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.c1"
+                                        },
+                                        "c2": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.c2"
+                                        },
+                                        "c3": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.c3"
+                                        },
+                                        "curvature_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.curvature_cur"
+                                        },
+                                        "curvature_end": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.curvature_end"
+                                        },
+                                        "speedlimit_kph_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.speedlimit_kph_cur"
+                                        },
+                                        "speedlimit_kph_end": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.speedlimit_kph_end"
+                                        },
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "signed char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.id"
+                                        },
+                                        "isTargetLane": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.isTargetLane"
+                                        },
+                                        "jointed": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.jointed"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.source"
+                                        },
+                                        "refPointsSize": {
+                                            "type": "leaf",
+                                            "valuetype": "signed int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane3.refPointsSize"
+                                        }
+                                    }
+                                },
+                                "lane4": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4",
+                                    "subnodes": {
+                                        "c0": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.c0"
+                                        },
+                                        "c1": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.c1"
+                                        },
+                                        "c2": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.c2"
+                                        },
+                                        "c3": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.c3"
+                                        },
+                                        "curvature_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.curvature_cur"
+                                        },
+                                        "curvature_end": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.curvature_end"
+                                        },
+                                        "speedlimit_kph_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.speedlimit_kph_cur"
+                                        },
+                                        "speedlimit_kph_end": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.speedlimit_kph_end"
+                                        },
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "signed char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.id"
+                                        },
+                                        "isTargetLane": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.isTargetLane"
+                                        },
+                                        "jointed": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.jointed"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.source"
+                                        },
+                                        "refPointsSize": {
+                                            "type": "leaf",
+                                            "valuetype": "signed int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane4.refPointsSize"
+                                        }
+                                    }
+                                },
+                                "lane5": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5",
+                                    "subnodes": {
+                                        "c0": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.c0"
+                                        },
+                                        "c1": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.c1"
+                                        },
+                                        "c2": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.c2"
+                                        },
+                                        "c3": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.c3"
+                                        },
+                                        "curvature_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.curvature_cur"
+                                        },
+                                        "curvature_end": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.curvature_end"
+                                        },
+                                        "speedlimit_kph_cur": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.speedlimit_kph_cur"
+                                        },
+                                        "speedlimit_kph_end": {
+                                            "type": "leaf",
+                                            "valuetype": "signed short int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.speedlimit_kph_end"
+                                        },
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "signed char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.id"
+                                        },
+                                        "isTargetLane": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.isTargetLane"
+                                        },
+                                        "jointed": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.jointed"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned char",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.source"
+                                        },
+                                        "refPointsSize": {
+                                            "type": "leaf",
+                                            "valuetype": "signed int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "STA_FROM_REFERLINE_UDP_T.ReferLine.RF_ReferenceLanesInfo.lane5.refPointsSize"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}

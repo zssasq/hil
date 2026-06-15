@@ -1,0 +1,39 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Manual Control-With-SOC",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/sim_control/manual_control.py",
+            "args": [],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "AEB-test-With-SOC",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/sim_control/AEBTest_PNC.py",
+            "args": ["--xosc","/home/stit21/ws/xosc/AEBCases/AEB-CCFT-10kph.xosc"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Manual Control-No-SOC",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/sim_control/manual_control.py",
+            "args": ["--no-soc"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+    ]
+}

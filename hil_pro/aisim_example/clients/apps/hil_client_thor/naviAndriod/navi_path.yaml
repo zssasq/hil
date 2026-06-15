@@ -1,0 +1,20 @@
+routes:
+  changqingToll_hancai:
+    comment: "长青收费站：汉蔡高速"
+    destPoi:
+      poiId: "000001"
+      name: "长青收费站"
+      lon: 114.079843
+      lat: 30.565914
+    viaPois:
+      - poiId: "90001"
+        name: "长青收费站南"
+        lon: 114.113483
+        lat: 30.601317
+
+  changqingToll_exist_ramp:
+    destPoi:
+      poiId: "000002"
+      name: "长青收费站"
+      lon: 114.107701
+      lat: 30.610289

@@ -1,0 +1,19 @@
+[Unit]
+Description=SenseOS Tools HTTP bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@USER@
+Group=@USER@
+WorkingDirectory=@SERVICE_DIR@
+Restart=on-failure
+RestartSec=3
+
+ExecStart=/bin/bash --login -c 'set -a; source /opt/senseauto_active/senseauto-config/launcher_resource/env/env.bash; set +a; exec /usr/bin/env python3 senseos_service.py'
+Environment=SENSEOS_HTTP_HOST=0.0.0.0
+Environment=SENSEOS_HTTP_PORT=8765
+
+[Install]
+WantedBy=multi-user.target

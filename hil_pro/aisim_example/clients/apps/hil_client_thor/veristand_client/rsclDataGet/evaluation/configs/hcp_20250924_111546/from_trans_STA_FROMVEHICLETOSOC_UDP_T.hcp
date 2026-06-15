@@ -1,0 +1,727 @@
+{
+    "offset": {
+        "STA_FROMVEHICLETOSOC_UDP_T": {
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_Timestamp_High": [
+                28,
+                32,
+                "unsigned int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_Timestamp_Low": [
+                32,
+                36,
+                "unsigned int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_VehSpdDrvnAvg": [
+                36,
+                40,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_MstrIMULongAcc": [
+                40,
+                44,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_MstrIMULatAcc": [
+                44,
+                48,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_MstrIMUYawRate": [
+                48,
+                52,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_FrontWhlAng": [
+                52,
+                56,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_ACCTargetSpeed_mps": [
+                56,
+                60,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_FLWheelSpd_mps": [
+                60,
+                64,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_FRWheelSpd_mps": [
+                64,
+                68,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RLWheelSpd_mps": [
+                68,
+                72,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RRWheelSpd_mps": [
+                72,
+                76,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LDWheelSpd_kph": [
+                76,
+                80,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RDWheelSpd_kph": [
+                80,
+                84,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LNDWheelSpd_kph": [
+                84,
+                88,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RNDWheelSpd_kph": [
+                88,
+                92,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_StrWhlAng": [
+                92,
+                96,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_AEBDecelReq": [
+                96,
+                100,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_YawRate_timestamp_ms": [
+                100,
+                104,
+                "unsigned int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_StrWhlAngSpd": [
+                104,
+                106,
+                "signed short int"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_TurnLmpSwPos": [
+                106,
+                107,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_TimeGapSet": [
+                107,
+                108,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LNDWheelRotDir": [
+                108,
+                109,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RNDWheelRotDir": [
+                109,
+                110,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LDWheelRotDir": [
+                110,
+                111,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RDWheelRotDir": [
+                111,
+                112,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_TransEstdGear": [
+                112,
+                113,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LonEngaged": [
+                113,
+                114,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LatEngaged": [
+                114,
+                115,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_ABSActive": [
+                115,
+                116,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_AutoBrkSysAtvMask": [
+                116,
+                117,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LgSfBrkMode": [
+                117,
+                118,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding7_uint8": [
+                118,
+                119,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding8_uint8": [
+                119,
+                120,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding1_single": [
+                120,
+                124,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding2_single": [
+                124,
+                128,
+                "float"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding3_uint8": [
+                128,
+                129,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding4_uint8": [
+                129,
+                130,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding5_uint8": [
+                130,
+                131,
+                "unsigned char"
+            ],
+            "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding6_uint8": [
+                131,
+                132,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "STA_FROMVEHICLETOSOC_UDP_T": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "STA_FROMVEHICLETOSOC_UDP_T",
+            "subnodes": {
+                "STA_Header_Upd_Msg": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.STA_Header_Upd_Msg.resv"
+                        }
+                    }
+                },
+                "From_VehicleToSOC": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC",
+                    "subnodes": {
+                        "MCU_Timestamp_High": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_Timestamp_High"
+                        },
+                        "MCU_Timestamp_Low": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_Timestamp_Low"
+                        },
+                        "MCU_VehSpdDrvnAvg": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_VehSpdDrvnAvg"
+                        },
+                        "MCU_MstrIMULongAcc": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_MstrIMULongAcc"
+                        },
+                        "MCU_MstrIMULatAcc": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_MstrIMULatAcc"
+                        },
+                        "MCU_MstrIMUYawRate": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_MstrIMUYawRate"
+                        },
+                        "MCU_FrontWhlAng": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_FrontWhlAng"
+                        },
+                        "MCU_ACCTargetSpeed_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_ACCTargetSpeed_mps"
+                        },
+                        "MCU_FLWheelSpd_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_FLWheelSpd_mps"
+                        },
+                        "MCU_FRWheelSpd_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_FRWheelSpd_mps"
+                        },
+                        "MCU_RLWheelSpd_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RLWheelSpd_mps"
+                        },
+                        "MCU_RRWheelSpd_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RRWheelSpd_mps"
+                        },
+                        "MCU_LDWheelSpd_kph": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LDWheelSpd_kph"
+                        },
+                        "MCU_RDWheelSpd_kph": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RDWheelSpd_kph"
+                        },
+                        "MCU_LNDWheelSpd_kph": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LNDWheelSpd_kph"
+                        },
+                        "MCU_RNDWheelSpd_kph": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RNDWheelSpd_kph"
+                        },
+                        "MCU_StrWhlAng": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_StrWhlAng"
+                        },
+                        "MCU_AEBDecelReq": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_AEBDecelReq"
+                        },
+                        "MCU_YawRate_timestamp_ms": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_YawRate_timestamp_ms"
+                        },
+                        "MCU_StrWhlAngSpd": {
+                            "type": "leaf",
+                            "valuetype": "signed short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_StrWhlAngSpd"
+                        },
+                        "MCU_TurnLmpSwPos": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_TurnLmpSwPos"
+                        },
+                        "MCU_TimeGapSet": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_TimeGapSet"
+                        },
+                        "MCU_LNDWheelRotDir": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LNDWheelRotDir"
+                        },
+                        "MCU_RNDWheelRotDir": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RNDWheelRotDir"
+                        },
+                        "MCU_LDWheelRotDir": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LDWheelRotDir"
+                        },
+                        "MCU_RDWheelRotDir": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_RDWheelRotDir"
+                        },
+                        "MCU_TransEstdGear": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_TransEstdGear"
+                        },
+                        "MCU_LonEngaged": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LonEngaged"
+                        },
+                        "MCU_LatEngaged": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LatEngaged"
+                        },
+                        "MCU_ABSActive": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_ABSActive"
+                        },
+                        "MCU_AutoBrkSysAtvMask": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_AutoBrkSysAtvMask"
+                        },
+                        "MCU_LgSfBrkMode": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.MCU_LgSfBrkMode"
+                        },
+                        "padding7_uint8": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding7_uint8"
+                        },
+                        "padding8_uint8": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding8_uint8"
+                        },
+                        "padding1_single": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding1_single"
+                        },
+                        "padding2_single": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding2_single"
+                        },
+                        "padding3_uint8": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding3_uint8"
+                        },
+                        "padding4_uint8": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding4_uint8"
+                        },
+                        "padding5_uint8": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding5_uint8"
+                        },
+                        "padding6_uint8": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "STA_FROMVEHICLETOSOC_UDP_T.From_VehicleToSOC.padding6_uint8"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}

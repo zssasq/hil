@@ -1,0 +1,12 @@
+add_toolchain_plugin(
+    custom_lidar
+    INTERFACE_HEADERS
+        interface/example/sensors/custom_lidar/interface/custom_lidar_sensor_proxy.h
+    LIB_HEADERS
+        include/example/sensors/custom_lidar/custom_lidar_sensor.h
+    SOURCES
+        src/custom_lidar_sensor.cpp
+        src/custom_lidar_sensor_factory.cpp
+    LINK_LIBRARIES
+         tc_core::lidar_sensor
+    )

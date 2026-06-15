@@ -1,0 +1,113 @@
+{
+    "camera_sensehubx8_25.0": {
+        "sensor_name": "camera_mdc_offline",
+        "target_sensor_name": "camera_mdc_offline",
+        "device_type": "camera",
+        "param_type": "hardware",
+        "param": {
+            "type": "CameraBypass",
+            "property": {
+                "framerate_in": 20.0,
+                "cameras": [
+                    {
+                        "id": 0,
+                        "description": "LIJING IMX390;center_camera_fov30",
+                        "width": 3840,
+                        "height": 2160,
+                        "publish_ip": "10.159.26.3",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 1,
+                        "description": "LIJING IMX390;center_camera_fov60",
+                        "width": 3840,
+                        "height": 2160,
+                        "publish_ip": "10.159.26.3",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 2,
+                        "description": "LIJING IMX390;center_camera_fov120",
+                        "width": 3840,
+                        "height": 2160,
+                        "publish_ip": "10.159.26.3",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 3,
+                        "description": "LIJING IMX390;rear_fov60",
+                        "width": 1920,
+                        "height": 1080,
+                        "publish_ip": "10.159.26.3",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 4,
+                        "description": "LIJING IMX390;left_front_fov120",
+                        "width": 3840,
+                        "height": 2160,
+                        "publish_ip": "10.159.26.3",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 5,
+                        "description": "LIJING IMX390;left_rear_fov120",
+                        "width": 3840,
+                        "height": 2160,
+                        "publish_ip": "10.159.26.3",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 6,
+                        "description": "LIJING IMX390;right_front_fov120",
+                        "width": 3840,
+                        "height": 2160,
+                        "publish_ip": "10.159.26.3",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 7,
+                        "description": "LIJING IMX390;right_rear_fov120",
+                        "width": 3840,
+                        "height": 2160,
+                        "publish_ip": "10.159.26.3",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 8,
+                        "description": "LIJING IMX390;front_camera_fov195",
+                        "width": 1280,
+                        "height": 800,
+                        "publish_ip": "192.168.5.102",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 9,
+                        "description": "LIJING IMX390;left_camera_fov195",
+                        "width": 1280,
+                        "height": 800,
+                        "publish_ip": "192.168.5.102",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 10,
+                        "description": "LIJING IMX390;rear_camera_fov195",
+                        "width": 1280,
+                        "height": 800,
+                        "publish_ip": "192.168.5.102",
+                        "publish_port": 64560
+                    },
+                    {
+                        "id": 11,
+                        "description": "LIJING IMX390;right_camera_fov195",
+                        "width": 1280,
+                        "height": 800,
+                        "publish_ip": "192.168.5.102",
+                        "publish_port": 64560
+                    }
+                ],
+                "number": 12
+            }
+        }
+    }
+}

@@ -1,0 +1,977 @@
+{
+    "offset": {
+        "UdpASCmd": {
+            "UdpASCmd.header.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UdpASCmd.header.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UdpASCmd.header.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UdpASCmd.header.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UdpASCmd.header.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UdpASCmd.header.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UdpASCmd.header.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UdpASCmd.header.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UdpASCmd.header.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UdpASCmd.header.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "UdpASCmd.header.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "UdpASCmd.header.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "UdpASCmd.header.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "UdpASCmd.header.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.id": [
+                28,
+                32,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.type": [
+                32,
+                36,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.source": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.pos_x": [
+                40,
+                44,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.pos_y": [
+                44,
+                48,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.spd_x": [
+                48,
+                52,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.spd_y": [
+                52,
+                56,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.accel_x": [
+                56,
+                60,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.accel_y": [
+                60,
+                64,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.heading": [
+                64,
+                68,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.lgsf_target.ttc": [
+                68,
+                72,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.aeb_tar_dec": [
+                72,
+                76,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.hold_type": [
+                76,
+                80,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.lgsf.aeb_req": [
+                80,
+                81,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.awb_req": [
+                81,
+                82,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.pre_fill_req": [
+                82,
+                83,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.aba_req": [
+                83,
+                84,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.belt_req": [
+                84,
+                85,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.aeb_status": [
+                85,
+                86,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.fcw_level": [
+                86,
+                87,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.fcw_mode": [
+                87,
+                88,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.aba_level": [
+                88,
+                89,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.awb_level": [
+                89,
+                90,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.aeb_req_valid": [
+                90,
+                91,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.shadow_mode": [
+                91,
+                92,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.lgsf.resv1": [
+                92,
+                96,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.lgsf.resv7": [
+                96,
+                100,
+                "float"
+            ],
+            "UdpASCmd.cmd.lgsf.resv8": [
+                100,
+                104,
+                "float"
+            ],
+            "UdpASCmd.cmd.ctb.rctb_req": [
+                104,
+                105,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.ctb.rctb_valid": [
+                105,
+                106,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.ctb.fctb_req": [
+                106,
+                107,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.ctb.fctb_valid": [
+                107,
+                108,
+                "unsigned char"
+            ],
+            "UdpASCmd.cmd.ctb.rctb_dec_req": [
+                108,
+                112,
+                "float"
+            ],
+            "UdpASCmd.cmd.ctb.fctb_dec_req": [
+                112,
+                116,
+                "float"
+            ],
+            "UdpASCmd.cmd.ctb.rctb_collision_dir": [
+                116,
+                120,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.ctb.fctb_collision_dir": [
+                120,
+                124,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.ctb.shadow_mode": [
+                124,
+                128,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.ctb.resv1": [
+                128,
+                132,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.ctb.resv2": [
+                132,
+                136,
+                "float"
+            ],
+            "UdpASCmd.cmd.ctb.resv3": [
+                136,
+                140,
+                "float"
+            ],
+            "UdpASCmd.cmd.shadow_mode": [
+                140,
+                144,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.resv1": [
+                144,
+                148,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.resv2": [
+                148,
+                152,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.resv3": [
+                152,
+                156,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.resv4": [
+                156,
+                160,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.resv5": [
+                160,
+                164,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.resv6": [
+                164,
+                168,
+                "unsigned int"
+            ],
+            "UdpASCmd.cmd.resv7": [
+                168,
+                172,
+                "float"
+            ],
+            "UdpASCmd.cmd.resv8": [
+                172,
+                176,
+                "float"
+            ],
+            "UdpASCmd.cmd.resv9": [
+                176,
+                180,
+                "float"
+            ],
+            "UdpASCmd.cmd.resv10": [
+                180,
+                184,
+                "float"
+            ],
+            "UdpASCmd.cmd.resv11": [
+                184,
+                188,
+                "float"
+            ],
+            "UdpASCmd.cmd.resv12": [
+                188,
+                192,
+                "float"
+            ],
+            "UdpASCmd.cmd.resv13": [
+                192,
+                196,
+                "float"
+            ],
+            "UdpASCmd.cmd.resv14": [
+                196,
+                200,
+                "float"
+            ],
+            "UdpASCmd.cmd.resv15": [
+                200,
+                204,
+                "float"
+            ]
+        }
+    },
+    "c_struct": {
+        "UdpASCmd": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UdpASCmd",
+            "subnodes": {
+                "header": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UdpASCmd.header",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.header.resv"
+                        }
+                    }
+                },
+                "cmd": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UdpASCmd.cmd",
+                    "subnodes": {
+                        "lgsf": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.lgsf",
+                            "subnodes": {
+                                "lgsf_target": {
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "type": "node",
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.lgsf_target",
+                                    "subnodes": {
+                                        "id": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.id"
+                                        },
+                                        "type": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.type"
+                                        },
+                                        "source": {
+                                            "type": "leaf",
+                                            "valuetype": "unsigned int",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.source"
+                                        },
+                                        "pos_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.pos_x"
+                                        },
+                                        "pos_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.pos_y"
+                                        },
+                                        "spd_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.spd_x"
+                                        },
+                                        "spd_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.spd_y"
+                                        },
+                                        "accel_x": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.accel_x"
+                                        },
+                                        "accel_y": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.accel_y"
+                                        },
+                                        "heading": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.heading"
+                                        },
+                                        "ttc": {
+                                            "type": "leaf",
+                                            "valuetype": "float",
+                                            "IsArray": false,
+                                            "ArrayLength": 0,
+                                            "startaddress": 0,
+                                            "path": "UdpASCmd.cmd.lgsf.lgsf_target.ttc"
+                                        }
+                                    }
+                                },
+                                "aeb_tar_dec": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.aeb_tar_dec"
+                                },
+                                "hold_type": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.hold_type"
+                                },
+                                "aeb_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.aeb_req"
+                                },
+                                "awb_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.awb_req"
+                                },
+                                "pre_fill_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.pre_fill_req"
+                                },
+                                "aba_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.aba_req"
+                                },
+                                "belt_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.belt_req"
+                                },
+                                "aeb_status": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.aeb_status"
+                                },
+                                "fcw_level": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.fcw_level"
+                                },
+                                "fcw_mode": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.fcw_mode"
+                                },
+                                "aba_level": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.aba_level"
+                                },
+                                "awb_level": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.awb_level"
+                                },
+                                "aeb_req_valid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.aeb_req_valid"
+                                },
+                                "shadow_mode": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.shadow_mode"
+                                },
+                                "resv1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.resv1"
+                                },
+                                "resv7": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.resv7"
+                                },
+                                "resv8": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.lgsf.resv8"
+                                }
+                            }
+                        },
+                        "ctb": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.ctb",
+                            "subnodes": {
+                                "rctb_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.rctb_req"
+                                },
+                                "rctb_valid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.rctb_valid"
+                                },
+                                "fctb_req": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.fctb_req"
+                                },
+                                "fctb_valid": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.fctb_valid"
+                                },
+                                "rctb_dec_req": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.rctb_dec_req"
+                                },
+                                "fctb_dec_req": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.fctb_dec_req"
+                                },
+                                "rctb_collision_dir": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.rctb_collision_dir"
+                                },
+                                "fctb_collision_dir": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.fctb_collision_dir"
+                                },
+                                "shadow_mode": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.shadow_mode"
+                                },
+                                "resv1": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.resv1"
+                                },
+                                "resv2": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.resv2"
+                                },
+                                "resv3": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UdpASCmd.cmd.ctb.resv3"
+                                }
+                            }
+                        },
+                        "shadow_mode": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.shadow_mode"
+                        },
+                        "resv1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv1"
+                        },
+                        "resv2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv2"
+                        },
+                        "resv3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv3"
+                        },
+                        "resv4": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv4"
+                        },
+                        "resv5": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv5"
+                        },
+                        "resv6": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv6"
+                        },
+                        "resv7": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv7"
+                        },
+                        "resv8": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv8"
+                        },
+                        "resv9": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv9"
+                        },
+                        "resv10": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv10"
+                        },
+                        "resv11": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv11"
+                        },
+                        "resv12": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv12"
+                        },
+                        "resv13": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv13"
+                        },
+                        "resv14": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv14"
+                        },
+                        "resv15": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UdpASCmd.cmd.resv15"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 204,
+    "hcp_version": "00-06-11"
+}

@@ -1,0 +1,42 @@
+system_setting:
+  online: false
+  replay: true
+  camera_status: 'bypass'
+  data_machine: 'master'
+  use_soft_sensor: 'true'
+node_setting:
+- rscl_polyfill_core:
+    rscl_polyfill_core: "rscl_polyfill_core"
+    soc: "master"
+# - rec_replayer:
+#     rscl_rec_replayer: "rscl_rec_replayer.dag"
+- camera_bypass:
+    rscl_camera_bypass: "rscl_camera_bypass.dag"
+
+- sim_perception:
+    rscl_sim_perception: "rscl_sim_perception.dag"
+# - pilot_perception:
+    # pilot_perception: "pilot_perception_agg_from_topic_offine.dag"
+- pilot_tap:
+    pilot_tap: "rscl_tap_no_bridge.dag"
+# VISUALIZER
+- scene_mapping_visualizer:
+    rscl_scene_mapping_visualizer: 'rscl_scene_mapping_visualizer.dag'
+- localization_visualizer:
+    rscl_localization_visualizer: 'rscl_localization_visualizer.dag'
+- perception_camera_visualizer:
+    rscl_perception_camera_visualizer: 'rscl_perception_camera_visualizer.dag'
+- monitor_visualizer:
+    rscl_monitor_visualizer: 'rscl_monitor_visualizer.dag'
+- sensor_visualizer:
+    rscl_sensor_visualizer: 'rscl_sensor_visualizer.dag'
+- dpc_visualizer:
+    rscl_dpc_visualizer: 'rscl_dpc_visualizer.dag'
+- camera_visualizer:
+    rscl_camera_visualizer: "rscl_camera_visualizer.dag"
+- pilothmi_visualizer:
+    rscl_pilothmi_visualizer: "rscl_pilothmi_visualizer.dag"
+
+# monitor
+- monitor_new:
+    rscl_monitor_new: "rscl_monitor_new.dag"

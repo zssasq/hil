@@ -1,0 +1,11 @@
+add_toolchain_plugin(
+    example_sensors_simple_camera
+    INTERFACE_HEADERS
+        interface/example/sensors/simple_camera/interface/simple_camera_sensor_proxy.h
+        interface/example/sensors/simple_camera/interface/simple_camera_sensor_messages.h
+    LIB_HEADERS
+        include/example/sensors/simple_camera/simple_camera_sensor.h
+    SOURCES
+        src/simple_camera_sensor.cpp
+        src/simple_camera_sensor_factory.cpp
+    )

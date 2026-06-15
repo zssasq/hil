@@ -1,0 +1,24 @@
+SN: P010016023180000911
+date: 2024-11-25
+cal_method: factory
+child_frame_id: camera_front_main
+rms_error: 0.0
+frame_id: vehicle_ground
+transform:
+  rotation:
+    w: 0.49828184087943284
+    x: -0.5016852263505334
+    y: 0.5040549501983785
+    z: -0.49593925826851804
+  translation:
+    x: 1.9575500000000003
+    y: 0.03204199999999966
+    z: 1.301006000000001
+Euler_angles:
+  pitch: 0.0
+  yaw: 0.0
+  roll: 0.0
+result_status: True
+calibration_result:
+  status_code: 0
+  failure_code: 0

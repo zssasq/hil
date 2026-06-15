@@ -1,0 +1,32 @@
+{
+  "center_camera_fov30": {
+    "sensor_name": "center_camera_fov30",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "center_camera_fov120": {
+    "sensor_name": "center_camera_fov120",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  },
+  "rear_camera": {
+    "sensor_name": "rear_camera",
+    "driver_type": "Socket",
+    "sensor_type": null,
+    "sender_type": "CameraZMQSender",
+    "param": {
+      "ip": "0.0.0.0",
+      "port": 0
+    }
+  }
+}

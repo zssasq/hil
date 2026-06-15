@@ -1,0 +1,15 @@
+add_toolchain_plugin(
+    minimal_driving
+    LIB_HEADERS
+        include/example/driving/minimal_driving/minimal_driving.h
+    INTERFACE_HEADERS
+        interface/example/driving/minimal_driving/interface/minimal_driving_proxy.h
+        interface/example/driving/minimal_driving/interface/minimal_driving_messages.h
+    SOURCES
+        src/minimal_driving.cpp
+    LINK_LIBRARIES
+        PUBLIC
+            aisim::sensors_common_internal_interface
+            aisim::simulation_internal_interface
+            aisim::ego_vehicle_internal_interface
+)

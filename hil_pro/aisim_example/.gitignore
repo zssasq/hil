@@ -1,0 +1,12 @@
+.idea/
+build/
+_build/
+CMakeLists.txt.user
+bazel-bin*
+bazel-example_toolchain*
+bazel-out*
+bazel-testlogs*
+
+.vscode
+clients/data/chery_config/communication.json
+clients/data/scenarios/

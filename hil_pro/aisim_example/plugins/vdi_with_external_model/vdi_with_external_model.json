@@ -1,0 +1,32 @@
+{
+	"model_class" : "vdi_with_external_model",
+	"instance_name" : "vdi_with_external_model",
+
+	"multiple_reset_accepted_by_fmu" : true,
+
+    "log_switch": 1,
+    "reference_point_offset": [
+        0,
+        0,
+        0
+    ],
+    "lateral_control_model": {
+        "wheelbase": 2.7,
+        "characteristic_speed": 100,
+        "steering_transmission_ratio": 15
+    },
+    "longitudinal_model": {
+        "class_name": "LongitudinalDynamicsSurfaceHandler",
+        "acc_surface": {
+            "class_name": "ProportionalSurfaceFunctions"
+        },
+        "brake_surface": {
+            "class_name": "ProportionalSurfaceFunctions"
+        }
+    }
+
+}
+
+
+
+

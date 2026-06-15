@@ -1,0 +1,740 @@
+{
+    "offset": {
+        "UDPOdomStateInfo_t": {
+            "UDPOdomStateInfo_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "UDPOdomStateInfo_t.StreamHeader.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.header.seq": [
+                28,
+                32,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.header.resv": [
+                32,
+                33,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.header.hour": [
+                33,
+                34,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.header.min": [
+                34,
+                35,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.header.sec": [
+                35,
+                36,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.header.timeNanoSec": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.measurementTimeNsHigh": [
+                40,
+                44,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.measurementTimeNsLow": [
+                44,
+                48,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.positionFlu.x": [
+                48,
+                52,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.positionFlu.y": [
+                52,
+                56,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.positionFlu.z": [
+                56,
+                60,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.positionFluStdDev.x": [
+                60,
+                64,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.positionFluStdDev.y": [
+                64,
+                68,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.positionFluStdDev.z": [
+                68,
+                72,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.roll": [
+                72,
+                76,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.pitch": [
+                76,
+                80,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.yaw": [
+                80,
+                84,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.attitudeStdDev.x": [
+                84,
+                88,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.attitudeStdDev.y": [
+                88,
+                92,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.attitudeStdDev.z": [
+                92,
+                96,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.linearVelocity.x": [
+                96,
+                100,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.linearVelocity.y": [
+                100,
+                104,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.linearVelocity.z": [
+                104,
+                108,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.linearAcceleration.x": [
+                108,
+                112,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.linearAcceleration.y": [
+                112,
+                116,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.linearAcceleration.z": [
+                116,
+                120,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.angularVelocity.x": [
+                120,
+                124,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.angularVelocity.y": [
+                124,
+                128,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.angularVelocity.z": [
+                128,
+                132,
+                "float"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.originIdHigh": [
+                132,
+                136,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.originIdLow": [
+                136,
+                140,
+                "unsigned int"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.statusInfo": [
+                140,
+                141,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.pad1": [
+                141,
+                142,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.pad2": [
+                142,
+                143,
+                "unsigned char"
+            ],
+            "UDPOdomStateInfo_t.odomStateInfo.pad3": [
+                143,
+                144,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "UDPOdomStateInfo_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UDPOdomStateInfo_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPOdomStateInfo_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "odomStateInfo": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPOdomStateInfo_t.odomStateInfo",
+                    "subnodes": {
+                        "header": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.header",
+                            "subnodes": {
+                                "seq": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.header.seq"
+                                },
+                                "resv": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.header.resv"
+                                },
+                                "hour": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.header.hour"
+                                },
+                                "min": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.header.min"
+                                },
+                                "sec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.header.sec"
+                                },
+                                "timeNanoSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.header.timeNanoSec"
+                                }
+                            }
+                        },
+                        "measurementTimeNsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.measurementTimeNsHigh"
+                        },
+                        "measurementTimeNsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.measurementTimeNsLow"
+                        },
+                        "positionFlu": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.positionFlu",
+                            "subnodes": {
+                                "x": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.positionFlu.x"
+                                },
+                                "y": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.positionFlu.y"
+                                },
+                                "z": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.positionFlu.z"
+                                }
+                            }
+                        },
+                        "positionFluStdDev": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.positionFluStdDev",
+                            "subnodes": {
+                                "x": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.positionFluStdDev.x"
+                                },
+                                "y": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.positionFluStdDev.y"
+                                },
+                                "z": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.positionFluStdDev.z"
+                                }
+                            }
+                        },
+                        "roll": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.roll"
+                        },
+                        "pitch": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.pitch"
+                        },
+                        "yaw": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.yaw"
+                        },
+                        "attitudeStdDev": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.attitudeStdDev",
+                            "subnodes": {
+                                "x": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.attitudeStdDev.x"
+                                },
+                                "y": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.attitudeStdDev.y"
+                                },
+                                "z": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.attitudeStdDev.z"
+                                }
+                            }
+                        },
+                        "linearVelocity": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.linearVelocity",
+                            "subnodes": {
+                                "x": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.linearVelocity.x"
+                                },
+                                "y": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.linearVelocity.y"
+                                },
+                                "z": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.linearVelocity.z"
+                                }
+                            }
+                        },
+                        "linearAcceleration": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.linearAcceleration",
+                            "subnodes": {
+                                "x": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.linearAcceleration.x"
+                                },
+                                "y": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.linearAcceleration.y"
+                                },
+                                "z": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.linearAcceleration.z"
+                                }
+                            }
+                        },
+                        "angularVelocity": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.angularVelocity",
+                            "subnodes": {
+                                "x": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.angularVelocity.x"
+                                },
+                                "y": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.angularVelocity.y"
+                                },
+                                "z": {
+                                    "type": "leaf",
+                                    "valuetype": "float",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPOdomStateInfo_t.odomStateInfo.angularVelocity.z"
+                                }
+                            }
+                        },
+                        "originIdHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.originIdHigh"
+                        },
+                        "originIdLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.originIdLow"
+                        },
+                        "statusInfo": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.statusInfo"
+                        },
+                        "pad1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.pad1"
+                        },
+                        "pad2": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.pad2"
+                        },
+                        "pad3": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPOdomStateInfo_t.odomStateInfo.pad3"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 144,
+    "hcp_version": "00-06-11"
+}

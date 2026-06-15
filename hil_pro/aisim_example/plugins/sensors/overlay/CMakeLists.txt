@@ -1,0 +1,14 @@
+add_toolchain_plugin(
+    overlay_sensor
+    INTERFACE_HEADERS
+        interface/example/sensors/overlay/interface/overlay_messages.h
+        interface/example/sensors/overlay/interface/overlay_sensor_proxy.h
+    LIB_HEADERS
+        include/example/sensors/overlay/overlay_sensor.h
+    SOURCES
+        src/overlay_sensor.cpp
+        src/overlay_sensor_factory.cpp
+    LINK_LIBRARIES
+        PUBLIC
+            aisim::sdk
+)

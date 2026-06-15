@@ -1,0 +1,899 @@
+{
+  "discovery_option": {
+    "discovery_enable": 0,
+    "cross_different_subnets": 0,
+    "default_eth": "",
+    "port_range": "10100-10200",
+    "multicast_domain": ""
+  },
+  "shm_option": {
+    "shm_size": "100M",
+    "block_size": "1M",
+    "hbmem_hold_timout_ms": 10
+  },
+  "dds_option": {
+    "dds_qos_profiles_file": "./hb_dds_qos_profiles.xml",
+    "ros2_compatible": false
+  },
+  "msg_extend_info_keylist": [],
+  "protocol_to_subidl_map": [
+    {
+      "protocol_type": 2,
+      "sub_idl_type": "protobuf"
+    }
+  ],
+  "supported_protocols": [
+    {
+      "enable": 1,
+      "protocol_type": 2,
+      "protocol_name": "zmq_tcp",
+      "is_in_hybrid": 1,
+      "plugin_file": "libplugin-zmq"
+    },
+    {
+      "enable": 1,
+      "protocol_type": 3,
+      "protocol_name": "zmq_epgm",
+      "is_in_hybrid": 0,
+      "plugin_file": "libplugin-zmq"
+    },
+    {
+      "enable": 1,
+      "protocol_type": 4,
+      "protocol_name": "zmq_ipc",
+      "is_in_hybrid": 0,
+      "plugin_file": "libplugin-zmq"
+    }
+  ],
+  "tool_switch": 0,
+  "log_level": "info",
+  "participants": [
+    {
+      "id": 1110,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:1110",
+      "link_type": "",
+      "comment_link": "temp routing",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 2111,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:2111",
+      "link_type": "",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 3344,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:3344",
+      "link_type": "connect",
+      "link_options": {
+        "read_failed_times_to_reconnect": -1
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 5560,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:5560",
+      "link_type": "",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": "",
+      "link_options": {
+        "read_failed_times_to_reconnect": -1
+      }
+    },
+    {
+      "id": 5906,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:5906",
+      "link_type": "bind",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 6784,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:6784",
+      "link_type": "",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "",
+      "id": 6788,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:6788",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "for tf_msg",
+      "id": 6789,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:6789",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "for static transform code",
+      "id": 6790,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:6790",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "lidar track output",
+      "id": 6791,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:6791",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "630, planning",
+      "id": 7875,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:7875",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "630, planning",
+      "id": 7876,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:7876",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8735,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8735",
+      "link_type": "bind",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8736,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8736",
+      "link_type": "bind",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8737,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8737",
+      "link_type": "bind",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8740,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8740",
+      "link_type": "bind",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8741,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8741",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8771,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8771",
+      "link_type": "connect",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8820,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8820",
+      "link_type": "connect",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50
+      },
+      "comment_link": "",
+      "participant_comment": "/horizon/perception/obstacles#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8821,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8821",
+      "link_type": "connect",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50
+      },
+      "comment_link": "",
+      "participant_comment": "/horizon/perception/lane_lines#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8860,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8860",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8862,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8862",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8868,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8868",
+      "link_type": "",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8861,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8861",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/perception/camcaninput#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8870,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8870",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/perception/roadsurface#0, /topic/Bev7v/Bev7v_005/objects#0 etc.",
+      "link_comment": ""
+    },
+    {
+      "id": 8871,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8871",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/mapfusion/perception_l2#0, /apps/mapfusion/maplocalization_data#0, /apps/mapfusion/local_hdmap_data_new#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8872,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8872",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/sensor_fusion/fusion#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8873,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8873",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 1,
+        "ZMQ_RCVHWM": 1,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/prediction/prediction_objects#0, /apps/prediction/vis_predicted_obstacles#0, /apps/module/heartbeat#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8874,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8874",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/planning/plan#0, /apps/planning/planningstatus#0, /apps/module/heartbeat#0, /apps/planning/reference_line#0, /apps/planning/debug_info#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8875,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8875",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "participant_comment": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8876,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8876",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 8877,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8877",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/active_safety/active_safety_command#0, /apps/active_safety/active_safety_display#0, /apps/active_safety/active_safety_debug#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8878,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:8878",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/localization/localization_data#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8879,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8879",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/perception/obstacle#0",
+      "link_comment": ""
+    },
+    {
+      "id": 8978,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:8978",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 9870,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9870",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/sensors/vehicleio_upstream#0",
+      "link_comment": ""
+    },
+    {
+      "id": 9871,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9871",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/sensors/corner_radar_rl#0, /apps/sensors/corner_radar_fl#0 etc.",
+      "link_comment": ""
+    },
+    {
+      "id": 9872,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9872",
+      "link_type": "",
+      "comment_link": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 9873,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9873",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/sensors/state_management#0",
+      "link_comment": ""
+    },
+    {
+      "id": 9874,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9874",
+      "link_type": "",
+      "comment_link": "",
+      "participant_comment": "/apps/sensors/bosch_front_radar#0",
+      "link_comment": ""
+    },
+    {
+      "id": 9875,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9875",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/apps/sensors/vehicle_state#0",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "/apps/sensors/veh_can_inputs#0",
+      "id": 9876,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9876",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "used for Camera Image",
+      "id": 9877,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:9877",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "used for perception",
+      "id": 9878,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:9878",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "participant_comment": "used for system monitor",
+      "id": 9879,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:9879",
+      "link_type": "",
+      "comment_link": "",
+      "link_comment": ""
+    },
+    {
+      "id": 9881,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:9881",
+      "link_type": "",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      }
+    },
+    {
+      "id": 9883,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:9883",
+      "link_type": "",
+      "comment_link": "",
+      "participant_comment": "/apps/active_safety/as_input_hmi#0",
+      "link_comment": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      }
+    },
+    {
+      "id": 10001,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:10001",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 11001,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:11001",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 11002,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:11002",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 11112,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:11112",
+      "link_type": "",
+      "comment_link": "/topic/SimdataModule/SimdataModule_wf7kt1/roadsurface_data",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 12112,
+      "protocol": "zmq_tcp",
+      "link_info": "10.151.187.52:12112",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "not used",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 18870,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:18870",
+      "link_type": "bind",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 23344,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:23344",
+      "link_type": "connect",
+      "link_options": {
+        "read_failed_times_to_reconnect": -1
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 25560,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:25560",
+      "link_type": "bind",
+      "link_options": {
+        "read_failed_times_to_reconnect": -1
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 25906,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:25906",
+      "link_type": "connect",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 28870,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:28870",
+      "link_type": "",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 28871,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:28871",
+      "link_type": "bind",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 28872,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:28872",
+      "link_type": "connect",
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 35570,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:35570",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 15,
+        "ZMQ_RCVHWM": 15
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 38870,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:38870",
+      "link_type": "connect",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 38873,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:38873",
+      "link_type": "bind",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 38871,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:38871",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    },
+    {
+      "id": 38872,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:38872",
+      "link_type": "",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "/zark/lidar_obstacles#0",
+      "link_comment": ""
+    },
+    {
+      "id": 38878,
+      "protocol": "zmq_tcp",
+      "link_info": "0.0.0.0:38878",
+      "link_type": "bind",
+      "link_options": {
+        "ZMQ_SNDHWM": 50,
+        "ZMQ_RCVHWM": 50,
+        "ZMQ_HEARTBEAT_IVL": 1000,
+        "ZMQ_HEARTBEAT_TIMEOUT": 2000
+      },
+      "comment_link": "",
+      "participant_comment": "",
+      "link_comment": ""
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSCENARIO>
+   <FileHeader revMajor="1" revMinor="0" date="2023-09-04T10:00:00" description="2753 scenario Highway_Synth_Straight5km map" author="aiMotive" />
+   <CatalogLocations>
+   </CatalogLocations>
+   <RoadNetwork>
+   </RoadNetwork>
+   <Entities>
+      <ScenarioObject name="ego">
+         <Vehicle name="car_blue" vehicleCategory="car">
+            <BoundingBox>
+               <Center x="1.45" y="0.0" z="0.75" />
+               <Dimensions width="2.0" length="5.04" height="1.5" />
+            </BoundingBox>
+            <Performance maxSpeed="70" maxDeceleration="10" maxAcceleration="5" />
+            <Axles>
+               <FrontAxle maxSteering="0.523598775598" wheelDiameter="0.8" trackWidth="1.68" positionX="2.98" positionZ="0.4" />
+               <RearAxle maxSteering="0.523598775598" wheelDiameter="0.8" trackWidth="1.68" positionX="0" positionZ="0.4" />
+            </Axles>
+            <Properties>
+               <Property name="model_id" value="2" />
+            </Properties>
+         </Vehicle>
+      </ScenarioObject>
+      <ScenarioObject name="Exo1">
+         <Vehicle name="car_red" vehicleCategory="car">
+            <BoundingBox>
+               <Center x="1.45" y="0.0" z="0.75" />
+               <Dimensions width="2.0" length="5.04" height="1.5" />
+            </BoundingBox>
+            <Performance maxSpeed="70" maxDeceleration="10" maxAcceleration="5" />
+            <Axles>
+               <FrontAxle maxSteering="0.523598775598" wheelDiameter="0.8" trackWidth="1.68" positionX="2.98" positionZ="0.4" />
+               <RearAxle maxSteering="0.523598775598" wheelDiameter="0.8" trackWidth="1.68" positionX="0" positionZ="0.4" />
+            </Axles>
+            <Properties>
+               <Property name="model_id" value="2" />
+            </Properties>
+         </Vehicle>
+      </ScenarioObject>
+      <ScenarioObject name="Exo2">
+         <Vehicle name="car_red" vehicleCategory="car">
+            <BoundingBox>
+               <Center x="1.45" y="0.0" z="0.75" />
+               <Dimensions width="2.0" length="5.04" height="1.5" />
+            </BoundingBox>
+            <Performance maxSpeed="70" maxDeceleration="10" maxAcceleration="5" />
+            <Axles>
+               <FrontAxle maxSteering="0.523598775598" wheelDiameter="0.8" trackWidth="1.68" positionX="2.98" positionZ="0.4" />
+               <RearAxle maxSteering="0.523598775598" wheelDiameter="0.8" trackWidth="1.68" positionX="0" positionZ="0.4" />
+            </Axles>
+            <Properties>
+               <Property name="model_id" value="2" />
+            </Properties>
+         </Vehicle>
+      </ScenarioObject>
+   </Entities>
+   <Storyboard>
+      <Init>
+         <Actions>
+            <Private entityRef="ego">
+               <PrivateAction>
+                  <TeleportAction>
+                     <Position>
+                        <WorldPosition x="2136.04" y="7.62" z="1.22" h="-3.1590459461097367" p="0" r="0" />
+                     </Position>
+                  </TeleportAction>
+               </PrivateAction>
+               <PrivateAction>
+                  <LongitudinalAction>
+                     <SpeedAction>
+                        <SpeedActionDynamics dynamicsShape="step" dynamicsDimension="time" value="0.0" />
+                        <SpeedActionTarget>
+                           <AbsoluteTargetSpeed value="30.78" />
+                        </SpeedActionTarget>
+                     </SpeedAction>
+                  </LongitudinalAction>
+               </PrivateAction>
+            </Private>
+            <Private entityRef="Exo1">
+               <PrivateAction>
+                  <TeleportAction>
+                     <Position>
+                        <WorldPosition x="2075.87" y="3.87" z="1.22" h="-3.1590459461097367" p="0" r="0" />
+                     </Position>
+                  </TeleportAction>
+               </PrivateAction>
+               <PrivateAction>
+                  <LongitudinalAction>
+                     <SpeedAction>
+                        <SpeedActionDynamics dynamicsShape="step" dynamicsDimension="time" value="0.0" />
+                        <SpeedActionTarget>
+                           <AbsoluteTargetSpeed value="25.00" />
+                        </SpeedActionTarget>
+                     </SpeedAction>
+                  </LongitudinalAction>
+               </PrivateAction>
+            </Private>
+            <Private entityRef="Exo2">
+               <PrivateAction>
+                  <TeleportAction>
+                     <Position>
+                        <WorldPosition x="2067.87" y="7.62" z="1.22" h="-3.1590459461097367" p="0" r="0" />
+                     </Position>
+                  </TeleportAction>
+               </PrivateAction>
+               <PrivateAction>
+                  <LongitudinalAction>
+                     <SpeedAction>
+                        <SpeedActionDynamics dynamicsShape="step" dynamicsDimension="time" value="0.0" />
+                        <SpeedActionTarget>
+                           <AbsoluteTargetSpeed value="22.22" />
+                        </SpeedActionTarget>
+                     </SpeedAction>
+                  </LongitudinalAction>
+               </PrivateAction>
+            </Private>
+         </Actions>
+      </Init>
+      <StopTrigger>
+         <ConditionGroup>
+            <Condition name="StoryboardEndCondition" delay="0" conditionEdge="none">
+               <ByValueCondition>
+                     <SimulationTimeCondition value="75" rule="greaterThan" />
+               </ByValueCondition>
+            </Condition>
+         </ConditionGroup>
+      </StopTrigger>
+   </Storyboard>
+</OpenSCENARIO>

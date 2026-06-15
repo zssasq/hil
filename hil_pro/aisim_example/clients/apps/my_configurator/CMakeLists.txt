@@ -1,0 +1,9 @@
+add_toolchain_client(
+        my_configurator
+    SOURCES
+        my_configurator.cpp
+    LINK_LIBRARIES
+        taywee::args
+        tc_core::configurator_application
+        toolchain_example::client_sdk
+)

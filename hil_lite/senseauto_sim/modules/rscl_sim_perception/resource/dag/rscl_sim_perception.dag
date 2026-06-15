@@ -1,0 +1,51 @@
+module_config:
+  module_library: "/opt/senseauto/senseauto-sim/active/components/rscl_sim_perception/lib/librscl_sim_perception_component_so.so"
+  timer_components:
+    class_name: "SimPerceptionComponent"
+    config:
+      name: "sim_perception"
+      interval_ms: 50
+      config_param:
+        arg:
+          vehicle_id: "$(optenv launcher_vehicle_id|A02-433)"
+
+        node_param:
+          peer_host: "$(optenv launcher_carla_ip|127.0.0.1)"
+          topics:
+            - name: "/perception/fusion/object"
+              port: 48190
+            - name: "/perception/nv_cameras/object"
+              port: 48191
+            - name: "/perception/fusionlane"
+              port: 48192
+
+        ext_param_file:
+          arg:
+            vehicle_config_dir: "$(optenv launcher_senseauto_vehicle_config_dir|/opt/senseauto_active/senseauto-vehicle-config)"
+            perception_config_dir: "$(optenv launcher_senseauto_perception_config_dir|/opt/senseauto_active/senseauto-perception/rscl_perception_config)"
+          sensor_scheme:
+            arg:
+              scheme_name: "$(getscheme $(arg vehicle_config_dir)/sensor_scheme/vehicle_list.yaml,$(arg vehicle_id)|LINCOLNMKZ_FMT_7C5R3LN)"
+              primary_dir: "$(arg vehicle_config_dir)/sensor_scheme/$(arg scheme_name)/config"
+              override_dir: "$(arg vehicle_config_dir)/special_config"
+              default_control_primary: "$(arg primary_dir)/control_config.yaml"
+              default_control_override: "$(arg override_dir)/control_config/$(arg vehicle_id).yaml"
+              default_localization_primary: "$(arg primary_dir)/localization_config.yaml"
+              default_localization_override: "$(arg override_dir)/localization_config/$(arg vehicle_id).yaml"
+              default_sensor_primary: "$(arg primary_dir)/sensor_config.yaml"
+              default_sensor_override: "$(arg override_dir)/sensor_config/$(arg vehicle_id).yaml"
+            control:
+              primary: "$(arg default_control_primary)"
+              override: "$(arg default_control_override)"
+            localization:
+              primary: "$(arg default_localization_primary)"
+              override: "$(arg default_localization_override)"
+            sensor:
+              primary: "$(arg default_sensor_primary)"
+              override: "$(arg default_sensor_override)"
+          vehicle_node_config:
+            arg:
+              default_vehicle_node_config: "$(arg perception_config_dir)/vehicle_node_config/$(arg vehicle_id).yaml"
+            config_path: "$(arg default_vehicle_node_config)"
+          
+

@@ -1,0 +1,12 @@
+add_toolchain_plugin(
+    minimal_arbitration
+    INTERFACE_HEADERS
+        interface/example/arbitration/minimal_arbitration/interface/minimal_arbitration_messages.h
+        interface/example/arbitration/minimal_arbitration/interface/minimal_arbitration_proxy.h
+    LIB_HEADERS
+        include/example/arbitration/minimal_arbitration/minimal_arbitration.h
+    SOURCES
+        src/minimal_arbitration.cpp
+    TESTS
+        test/minimal_arbitration_test.cpp
+)

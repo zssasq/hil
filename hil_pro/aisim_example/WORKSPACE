@@ -1,0 +1,107 @@
+workspace(name = "toolchain_example")
+
+load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
+
+# adding custom asio version for client
+http_archive(
+    name = "asio-1.21.0",
+    build_file_content = """
+package(default_visibility = ["//visibility:public"])
+
+cc_library(
+    name = "asio",
+    hdrs = glob([
+        "**/*.hpp",
+        "**/*.ipp"],
+    ),
+    defines = ["ASIO_STANDALONE"],
+    includes = ["asio/include"],
+)
+""",
+    sha256 = "5d2d2dcb7bfb39bff941cabbfc8c27ee322a495470bf0f3a7c5238648cf5e6a9",
+    strip_prefix = "asio-asio-1-21-0",
+    url = "https://github.com/chriskohlhoff/asio/archive/refs/tags/asio-1-21-0.tar.gz",
+)
+
+# adding custom nlohmann version for client
+http_archive(
+    name = "nlohmann-3.11.2",
+    build_file_content = """
+package(default_visibility = ["//visibility:public"])
+
+cc_library(
+    name = "nlohmann_json",
+    srcs = glob(
+        ["include/nlohmann/**/*.hpp"],
+        exclude = ["include/nlohmann/json.hpp"],
+    ),
+    hdrs = ["include/nlohmann/json.hpp"],
+    includes = ["include"],
+)
+""",
+    sha256 = "d69f9deb6a75e2580465c6c4c5111b89c4dc2fa94e3a85fcd2ffcd9a143d9273",
+    strip_prefix = "json-3.11.2",
+    url = "https://github.com/nlohmann/json/archive/refs/tags/v3.11.2.tar.gz",
+)
+
+# adding custom json-schema-validator
+#
+# even if it is the same version that aisim sdk uses, we need to build it again
+# in case a different nlohmann-json version is used for the clients
+#
+# use the previously added nlohmann-json library in deps
+http_archive(
+    name = "json-schema-validator-2.0.0",
+    build_file_content = """
+package(default_visibility = ["//visibility:public"])
+
+cc_library(
+    name = "json_schema_validator",
+    srcs = glob([
+        "src/**",
+        "src/nlohmann/**",
+    ]),
+    hdrs = ["src/nlohmann/json-schema.hpp"],
+    includes = ["src"],
+    local_defines = ["JSON_SCHEMA_VALIDATOR_EXPORTS"],
+    deps = [
+        "@nlohmann-3.11.2//:nlohmann_json",
+    ],
+)
+""",
+    sha256 = "03897867bd757ecac1db7545babf0c6c128859655b496582a9cea4809c2260aa",
+    strip_prefix = "json-schema-validator-2.2.0",
+    url = "https://github.com/pboettch/json-schema-validator/archive/refs/tags/2.2.0.tar.gz",
+)
+
+# adding taywee args, needed for tc_core_libs_config
+http_archive(
+    name = "taywee_args-6.2.7",
+    build_file_content = """
+package(default_visibility = ["//visibility:public"])
+
+cc_library(
+    name = "taywee_args",
+    hdrs = [
+        "args.hxx",
+    ],
+    includes = ["."],
+)
+    """,
+    sha256 = "3600e0a82a547d230d193683316c5cedfc9a59adf59ce89b3b5c95ce478a12b3",
+    strip_prefix = "args-6.2.7",
+    url = "https://github.com/Taywee/args/archive/refs/tags/6.2.7.tar.gz",
+)
+
+http_archive(
+    name = "aisim_sdk",
+    repo_mapping = {
+        "@client_asio_library": "@asio-1.21.0",
+        "@client_nlohmann_json_library": "@nlohmann-3.11.2",
+        "@client_json_schema_validator_library": "@json-schema-validator-2.0.0",
+        "@client_taywee_args_library": "@taywee_args-6.2.7",
+    },
+    sha256 = "<sha256sum of archive>",
+    strip_prefix = "<prefix to strip, must end with /opt/aiMotive>",
+    url = "<uri of archive>",
+)

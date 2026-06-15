@@ -1,0 +1,11 @@
+add_toolchain_plugin(
+    example_sensors_multi_message_camera
+    INTERFACE_HEADERS
+        interface/example/sensors/multi_message_camera/interface/multi_message_camera_sensor_proxy.h
+        interface/example/sensors/multi_message_camera/interface/multi_message_camera_sensor_messages.h
+    LIB_HEADERS
+        include/example/sensors/multi_message_camera/multi_message_camera_sensor.h
+    SOURCES
+        src/multi_message_camera_sensor.cpp
+        src/multi_message_camera_sensor_factory.cpp
+    )

@@ -1,0 +1,1587 @@
+{
+    "offset": {
+        "UDPAsFromVehicle_t": {
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.ver_major": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.ver_mid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.ver_minor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.tx_cnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.nanoseconds": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.seconds": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.seconds_high": [
+                20,
+                22,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.frame_cnt": [
+                22,
+                23,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.frame_num": [
+                23,
+                24,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.frame_size": [
+                24,
+                26,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.STA_Header_Upd_Msg.resv": [
+                26,
+                28,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_AccelPedPos": [
+                28,
+                32,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LongAccel": [
+                32,
+                36,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehicleDisplaySpd": [
+                36,
+                40,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedalPos": [
+                40,
+                44,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWheelSpd": [
+                44,
+                48,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWheelSpd": [
+                48,
+                52,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULatAcc": [
+                52,
+                56,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULongAcc": [
+                56,
+                60,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMUYawRate": [
+                60,
+                64,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWheelSpd": [
+                64,
+                68,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWheelSpd": [
+                68,
+                72,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_StrWhlAng": [
+                72,
+                76,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_StrWhlAngleComp": [
+                76,
+                80,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubStrWhlAng": [
+                80,
+                84,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubIMUYawRate": [
+                84,
+                88,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubIMULatAcc": [
+                88,
+                92,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubIMULongAcc": [
+                92,
+                96,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TorsionBarTrq": [
+                96,
+                100,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehSpdDrvnAvg": [
+                100,
+                104,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehSpdNDrvnAvg": [
+                104,
+                108,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_FLWheelSpd_mps": [
+                108,
+                112,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_FRWheelSpd_mps": [
+                112,
+                116,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RLWheelSpd_mps": [
+                116,
+                120,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RRWheelSpd_mps": [
+                120,
+                124,
+                "float"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_FunctionDIDConfig": [
+                124,
+                128,
+                "unsigned int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_YawRate_timestamp_ms": [
+                128,
+                132,
+                "unsigned int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPdlDrvrApldPrs": [
+                132,
+                134,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_StrWhlAngSpd": [
+                134,
+                136,
+                "signed short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehMass_kg": [
+                136,
+                138,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWhlDistPlsCntr": [
+                138,
+                140,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWhlDistPCntr": [
+                140,
+                142,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWhlDistPlsCntr": [
+                142,
+                144,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWhlDistPCntr": [
+                144,
+                146,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubRDWhlDistPlsCntr": [
+                146,
+                148,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubLDWhlDistPlsCntr": [
+                148,
+                150,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubRNDWhlDistPCntr": [
+                150,
+                152,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubLNDWhlDistPCntr": [
+                152,
+                154,
+                "unsigned short int"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_AccelPedPosV": [
+                154,
+                155,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_ABSActive": [
+                155,
+                156,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_AccPdlOvrdAct": [
+                156,
+                157,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LongAccelV": [
+                157,
+                158,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedDrvrApldPrsDetcd": [
+                158,
+                159,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedDrvrApldPrsDetcdV": [
+                159,
+                160,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedalPrsd": [
+                160,
+                161,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedalPrsdV": [
+                161,
+                162,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_AutoBrkSysFail": [
+                162,
+                163,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_DrvrDoorOpenM": [
+                163,
+                164,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_DrvrDoorOpen": [
+                164,
+                165,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_DrvrSBFastenV": [
+                165,
+                166,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_EPBStat": [
+                166,
+                167,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_HDCStat": [
+                167,
+                168,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_PTBrkPedApld": [
+                168,
+                169,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_PTBrkPedApldV": [
+                169,
+                170,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehCrashTrig": [
+                170,
+                171,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_StrWhlAngSpdV": [
+                171,
+                172,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_SysPwrMod": [
+                172,
+                173,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TCSAct": [
+                173,
+                174,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TCSMod": [
+                174,
+                175,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TCSStat": [
+                175,
+                176,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TransEstdGear": [
+                176,
+                177,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TurnLmpSwPos": [
+                177,
+                178,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehSpdDrvnAvgV": [
+                178,
+                179,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehSpdNDrvnAvgV": [
+                179,
+                180,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VSEMod": [
+                180,
+                181,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VSEStat": [
+                181,
+                182,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VSEAct": [
+                182,
+                183,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWheelSpdV": [
+                183,
+                184,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWheelSpdV": [
+                184,
+                185,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWheelSpdV": [
+                185,
+                186,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWheelSpdV": [
+                186,
+                187,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWheelRotDir": [
+                187,
+                188,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWheelRotDir": [
+                188,
+                189,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWheelRotDir": [
+                189,
+                190,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWheelRotDir": [
+                190,
+                191,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWhlDistVal": [
+                191,
+                192,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWhlDistVal": [
+                192,
+                193,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWhlDistVal": [
+                193,
+                194,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWhlDistVal": [
+                194,
+                195,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_WasherWprAct": [
+                195,
+                196,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_WasherWprSwAct": [
+                196,
+                197,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULatAccV": [
+                197,
+                198,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULongAccV": [
+                198,
+                199,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULongAccAvl": [
+                199,
+                200,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMUYawRateV": [
+                200,
+                201,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehMovementStat": [
+                201,
+                202,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_GearLeverPosn": [
+                202,
+                203,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_WindShieldWprAct": [
+                203,
+                204,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_FrntFogLmpStat": [
+                204,
+                205,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_PsngrDoorAjarSt": [
+                205,
+                206,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RLDoorAjarSt": [
+                206,
+                207,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_RRDoorAjarSt": [
+                207,
+                208,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_DriverDoorLockSt": [
+                208,
+                209,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_PsngrDoorLockSt": [
+                209,
+                210,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TruckAjarSt": [
+                210,
+                211,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_DrvrSBFasten": [
+                211,
+                212,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPdlType": [
+                212,
+                213,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TurnlgtSwSt": [
+                213,
+                214,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_HazLightStat": [
+                214,
+                215,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_TirePresrFault": [
+                215,
+                216,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LgCtrlBrakeAct": [
+                216,
+                217,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_FCWSnvtySet": [
+                217,
+                218,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_LongSafeCusSet": [
+                218,
+                219,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_FCAClnWarnCustSet": [
+                219,
+                220,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_AutoBrkSysAvailMask": [
+                220,
+                221,
+                "unsigned char"
+            ],
+            "UDPAsFromVehicle_t.From_Vehicle_In.WI_AutoBrkSysAtvMask": [
+                221,
+                222,
+                "unsigned char"
+            ]
+        }
+    },
+    "c_struct": {
+        "UDPAsFromVehicle_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UDPAsFromVehicle_t",
+            "subnodes": {
+                "STA_Header_Upd_Msg": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.streamNum"
+                        },
+                        "ver_major": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.ver_major"
+                        },
+                        "ver_mid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.ver_mid"
+                        },
+                        "ver_minor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.ver_minor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.source"
+                        },
+                        "tx_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.tx_cnt"
+                        },
+                        "nanoseconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.nanoseconds"
+                        },
+                        "seconds": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.seconds"
+                        },
+                        "seconds_high": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.seconds_high"
+                        },
+                        "frame_cnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.frame_cnt"
+                        },
+                        "frame_num": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.frame_num"
+                        },
+                        "frame_size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.frame_size"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.STA_Header_Upd_Msg.resv"
+                        }
+                    }
+                },
+                "From_Vehicle_In": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPAsFromVehicle_t.From_Vehicle_In",
+                    "subnodes": {
+                        "WI_AccelPedPos": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_AccelPedPos"
+                        },
+                        "WI_LongAccel": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LongAccel"
+                        },
+                        "WI_VehicleDisplaySpd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehicleDisplaySpd"
+                        },
+                        "WI_BrkPedalPos": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedalPos"
+                        },
+                        "WI_LDWheelSpd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWheelSpd"
+                        },
+                        "WI_LNDWheelSpd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWheelSpd"
+                        },
+                        "WI_MstrIMULatAcc": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULatAcc"
+                        },
+                        "WI_MstrIMULongAcc": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULongAcc"
+                        },
+                        "WI_MstrIMUYawRate": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMUYawRate"
+                        },
+                        "WI_RDWheelSpd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWheelSpd"
+                        },
+                        "WI_RNDWheelSpd": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWheelSpd"
+                        },
+                        "WI_StrWhlAng": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_StrWhlAng"
+                        },
+                        "WI_StrWhlAngleComp": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_StrWhlAngleComp"
+                        },
+                        "WI_SubStrWhlAng": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubStrWhlAng"
+                        },
+                        "WI_SubIMUYawRate": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubIMUYawRate"
+                        },
+                        "WI_SubIMULatAcc": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubIMULatAcc"
+                        },
+                        "WI_SubIMULongAcc": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubIMULongAcc"
+                        },
+                        "WI_TorsionBarTrq": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TorsionBarTrq"
+                        },
+                        "WI_VehSpdDrvnAvg": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehSpdDrvnAvg"
+                        },
+                        "WI_VehSpdNDrvnAvg": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehSpdNDrvnAvg"
+                        },
+                        "WI_FLWheelSpd_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_FLWheelSpd_mps"
+                        },
+                        "WI_FRWheelSpd_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_FRWheelSpd_mps"
+                        },
+                        "WI_RLWheelSpd_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RLWheelSpd_mps"
+                        },
+                        "WI_RRWheelSpd_mps": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RRWheelSpd_mps"
+                        },
+                        "WI_FunctionDIDConfig": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_FunctionDIDConfig"
+                        },
+                        "WI_YawRate_timestamp_ms": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_YawRate_timestamp_ms"
+                        },
+                        "WI_BrkPdlDrvrApldPrs": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPdlDrvrApldPrs"
+                        },
+                        "WI_StrWhlAngSpd": {
+                            "type": "leaf",
+                            "valuetype": "signed short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_StrWhlAngSpd"
+                        },
+                        "WI_VehMass_kg": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehMass_kg"
+                        },
+                        "WI_LDWhlDistPlsCntr": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWhlDistPlsCntr"
+                        },
+                        "WI_LNDWhlDistPCntr": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWhlDistPCntr"
+                        },
+                        "WI_RDWhlDistPlsCntr": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWhlDistPlsCntr"
+                        },
+                        "WI_RNDWhlDistPCntr": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWhlDistPCntr"
+                        },
+                        "WI_SubRDWhlDistPlsCntr": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubRDWhlDistPlsCntr"
+                        },
+                        "WI_SubLDWhlDistPlsCntr": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubLDWhlDistPlsCntr"
+                        },
+                        "WI_SubRNDWhlDistPCntr": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubRNDWhlDistPCntr"
+                        },
+                        "WI_SubLNDWhlDistPCntr": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SubLNDWhlDistPCntr"
+                        },
+                        "WI_AccelPedPosV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_AccelPedPosV"
+                        },
+                        "WI_ABSActive": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_ABSActive"
+                        },
+                        "WI_AccPdlOvrdAct": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_AccPdlOvrdAct"
+                        },
+                        "WI_LongAccelV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LongAccelV"
+                        },
+                        "WI_BrkPedDrvrApldPrsDetcd": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedDrvrApldPrsDetcd"
+                        },
+                        "WI_BrkPedDrvrApldPrsDetcdV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedDrvrApldPrsDetcdV"
+                        },
+                        "WI_BrkPedalPrsd": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedalPrsd"
+                        },
+                        "WI_BrkPedalPrsdV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPedalPrsdV"
+                        },
+                        "WI_AutoBrkSysFail": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_AutoBrkSysFail"
+                        },
+                        "WI_DrvrDoorOpenM": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_DrvrDoorOpenM"
+                        },
+                        "WI_DrvrDoorOpen": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_DrvrDoorOpen"
+                        },
+                        "WI_DrvrSBFastenV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_DrvrSBFastenV"
+                        },
+                        "WI_EPBStat": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_EPBStat"
+                        },
+                        "WI_HDCStat": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_HDCStat"
+                        },
+                        "WI_PTBrkPedApld": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_PTBrkPedApld"
+                        },
+                        "WI_PTBrkPedApldV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_PTBrkPedApldV"
+                        },
+                        "WI_VehCrashTrig": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehCrashTrig"
+                        },
+                        "WI_StrWhlAngSpdV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_StrWhlAngSpdV"
+                        },
+                        "WI_SysPwrMod": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_SysPwrMod"
+                        },
+                        "WI_TCSAct": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TCSAct"
+                        },
+                        "WI_TCSMod": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TCSMod"
+                        },
+                        "WI_TCSStat": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TCSStat"
+                        },
+                        "WI_TransEstdGear": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TransEstdGear"
+                        },
+                        "WI_TurnLmpSwPos": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TurnLmpSwPos"
+                        },
+                        "WI_VehSpdDrvnAvgV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehSpdDrvnAvgV"
+                        },
+                        "WI_VehSpdNDrvnAvgV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehSpdNDrvnAvgV"
+                        },
+                        "WI_VSEMod": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VSEMod"
+                        },
+                        "WI_VSEStat": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VSEStat"
+                        },
+                        "WI_VSEAct": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VSEAct"
+                        },
+                        "WI_LDWheelSpdV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWheelSpdV"
+                        },
+                        "WI_LNDWheelSpdV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWheelSpdV"
+                        },
+                        "WI_RDWheelSpdV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWheelSpdV"
+                        },
+                        "WI_RNDWheelSpdV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWheelSpdV"
+                        },
+                        "WI_LDWheelRotDir": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWheelRotDir"
+                        },
+                        "WI_LNDWheelRotDir": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWheelRotDir"
+                        },
+                        "WI_RDWheelRotDir": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWheelRotDir"
+                        },
+                        "WI_RNDWheelRotDir": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWheelRotDir"
+                        },
+                        "WI_LDWhlDistVal": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LDWhlDistVal"
+                        },
+                        "WI_LNDWhlDistVal": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LNDWhlDistVal"
+                        },
+                        "WI_RDWhlDistVal": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RDWhlDistVal"
+                        },
+                        "WI_RNDWhlDistVal": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RNDWhlDistVal"
+                        },
+                        "WI_WasherWprAct": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_WasherWprAct"
+                        },
+                        "WI_WasherWprSwAct": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_WasherWprSwAct"
+                        },
+                        "WI_MstrIMULatAccV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULatAccV"
+                        },
+                        "WI_MstrIMULongAccV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULongAccV"
+                        },
+                        "WI_MstrIMULongAccAvl": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMULongAccAvl"
+                        },
+                        "WI_MstrIMUYawRateV": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_MstrIMUYawRateV"
+                        },
+                        "WI_VehMovementStat": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_VehMovementStat"
+                        },
+                        "WI_GearLeverPosn": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_GearLeverPosn"
+                        },
+                        "WI_WindShieldWprAct": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_WindShieldWprAct"
+                        },
+                        "WI_FrntFogLmpStat": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_FrntFogLmpStat"
+                        },
+                        "WI_PsngrDoorAjarSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_PsngrDoorAjarSt"
+                        },
+                        "WI_RLDoorAjarSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RLDoorAjarSt"
+                        },
+                        "WI_RRDoorAjarSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_RRDoorAjarSt"
+                        },
+                        "WI_DriverDoorLockSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_DriverDoorLockSt"
+                        },
+                        "WI_PsngrDoorLockSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_PsngrDoorLockSt"
+                        },
+                        "WI_TruckAjarSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TruckAjarSt"
+                        },
+                        "WI_DrvrSBFasten": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_DrvrSBFasten"
+                        },
+                        "WI_BrkPdlType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_BrkPdlType"
+                        },
+                        "WI_TurnlgtSwSt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TurnlgtSwSt"
+                        },
+                        "WI_HazLightStat": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_HazLightStat"
+                        },
+                        "WI_TirePresrFault": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_TirePresrFault"
+                        },
+                        "WI_LgCtrlBrakeAct": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LgCtrlBrakeAct"
+                        },
+                        "WI_FCWSnvtySet": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_FCWSnvtySet"
+                        },
+                        "WI_LongSafeCusSet": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_LongSafeCusSet"
+                        },
+                        "WI_FCAClnWarnCustSet": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_FCAClnWarnCustSet"
+                        },
+                        "WI_AutoBrkSysAvailMask": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_AutoBrkSysAvailMask"
+                        },
+                        "WI_AutoBrkSysAtvMask": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPAsFromVehicle_t.From_Vehicle_In.WI_AutoBrkSysAtvMask"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    },
+    "max_offset": 224,
+    "hcp_version": "00-06-11"
+}

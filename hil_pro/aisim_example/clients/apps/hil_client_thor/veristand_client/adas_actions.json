@@ -1,0 +1,258 @@
+{
+    "ACC": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "IBC_BrakePedalSt",
+                    "signal_value": "1.0",
+                    "duration": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_ACCSt",
+                            "signal_value": "2",
+                            "delay": 1.0,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "CWB_GearPosSt",
+                    "signal_value": "5.0",
+                    "duration": "0.6"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_ACCSt",
+                            "signal_value": "3",
+                            "delay": 3.0,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "HNOP": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "IBC_BrakePedalSt",
+                    "signal_value": "1.0",
+                    "duration": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_ACCSt",
+                            "signal_value": "2",
+                            "delay": 3.5,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "IBC_BrakePedalSt",
+                    "signal_value": "0.0",
+                    "duration": "0.1"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_ACCSt",
+                            "signal_value": "3",
+                            "delay": 1.0,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "CWB_GearPosSt",
+                    "signal_value": "5.0",
+                    "duration": "0.2"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_NOASt",
+                            "signal_value": "2",
+                            "delay": 0.4,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "CWB_GearPosSt",
+                    "signal_value": "5.0",
+                    "duration": "0.2"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_NOASt",
+                            "signal_value": "2",
+                            "delay": 0.4,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "LFP": [
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "IBC_BrakePedalSt",
+                    "signal_value": "1.0",
+                    "duration": "1.0"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_ACCSt",
+                            "signal_value": "2",
+                            "delay": 3.5,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "IBC_BrakePedalSt",
+                    "signal_value": "0.0",
+                    "duration": "0.1"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_ACCSt",
+                            "signal_value": "3",
+                            "delay": 1.0,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "CWB_GearPosSt",
+                    "signal_value": "5.0",
+                    "duration": "0.3"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_ICAStIconDisp",
+                            "signal_value": "1",
+                            "delay": 0.3,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "owner": "ego",
+            "mode": "DefinitionAction",
+            "action_details": {
+                "action_type": "DefinitionAction",
+                "parameters": {
+                    "signal_name": "CWB_GearPosSt",
+                    "signal_value": "5.0",
+                    "duration": "0.3"
+                }
+            },
+            "trigger_details": {
+                "trigger_type": "DefinitionTrigger",
+                "parameters": {
+                    "signals_group": [
+                        {
+                            "signal_name": "HAD_CAMERA_ICAStIconDisp",
+                            "signal_value": "1",
+                            "delay": 0.3,
+                            "rule": "equalTo"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

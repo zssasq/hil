@@ -1,0 +1,20 @@
+.venv/
+
+**/input/
+**/output/
+
+**/dist/
+**/build/
+**/logs/
+
+# python
+**/__pycache__/
+
+*.out
+*.hevc
+
+esminiRM_log.txt
+
+*.log
+
+_out/

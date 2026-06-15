@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<fmiModelDescription
+   fmiVersion="2.0"
+   modelName="aisim_simple_car_fmu"
+   generationTool="aiSim"
+   description="simple car model"
+   guid="SimpleCar"
+   numberOfEventIndicators="0">
+   <CoSimulation
+      modelIdentifier="aisim_simple_car_fmu"
+      canHandleVariableCommunicationStepSize="true"
+   />
+
+   <LogCategories>
+      <Category name="logAll" />
+      <Category name="logError" />
+      <Category name="logFmiCall" />
+   </LogCategories>
+   <DefaultExperiment startTime="0.0" stepSize="0.001" />
+
+   <ModelVariables>
+      <ScalarVariable name="BRAKE_PEDAL_POSITION" valueReference="0" causality="input" variability="discrete">
+         <Real start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="GAS_PEDAL_POSITION" valueReference="1" causality="input" variability="discrete">
+         <Real start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="STEERING_ANGLE" valueReference="2" causality="input"
+         variability="discrete">
+         <Real start="0.0"  />
+      </ScalarVariable>
+
+      <ScalarVariable name="CHASSIS_DISTANCE" valueReference="3" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_SPEED" valueReference="4" causality="output" variability="discrete"
+         initial="exact">
+         <Real start="0.0"/>
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_LONGITUDINAL_ACCELERATION" valueReference="5" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"/>
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_LATERAL_ACCELERATION" valueReference="6" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"/>
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_ROLL_ANGLE" valueReference="7" causality="output" variability="discrete"
+         initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_PITCH_ANGLE" valueReference="8" causality="output" variability="discrete"
+         initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_YAW_ANGLE" valueReference="9" causality="output" variability="discrete"
+         initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_POSITION_X" valueReference="10" causality="output" variability="discrete"
+         initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_POSITION_Y" valueReference="11" causality="output" variability="discrete"
+         initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_POSITION_Z" valueReference="12" causality="output" variability="discrete"
+         initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+
+      <ScalarVariable name="WHEEL_ROTATION_SPEED" valueReference="13" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"/>
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_ANGULAR_POSITION" valueReference="14" causality="input">
+         <Real  start="0.0" />
+      </ScalarVariable>
+
+      <ScalarVariable name="WHEEL_FRONT_LEFT_X" valueReference="15" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_FRONT_LEFT_Y" valueReference="16" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_FRONT_LEFT_Z" valueReference="17" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+
+      <ScalarVariable name="WHEEL_FRONT_RIGHT_X" valueReference="18" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_FRONT_RIGHT_Y" valueReference="19" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_FRONT_RIGHT_Z" valueReference="20" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+
+      <ScalarVariable name="WHEEL_REAR_LEFT_X" valueReference="21" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_REAR_LEFT_Y" valueReference="22" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_REAR_LEFT_Z" valueReference="23" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+
+      <ScalarVariable name="WHEEL_REAR_RIGHT_X" valueReference="24" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_REAR_RIGHT_Y" valueReference="25" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+      <ScalarVariable name="WHEEL_REAR_RIGHT_Z" valueReference="26" causality="output"
+         variability="discrete" initial="exact">
+         <Real start="0.0"  />
+      </ScalarVariable>
+
+      <ScalarVariable name="CHASSIS_INITIAL_POSITION_X" valueReference="27" causality="input"
+         description="initial chassis x position">
+         <Real start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_INITIAL_POSITION_Y" valueReference="28" causality="input"
+         description="initial chassis y position">
+         <Real start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_INITIAL_POSITION_Z" valueReference="29" causality="input"
+         description="initial chassis z position">
+         <Real start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_INITIAL_YAW_ANGLE" valueReference="30" causality="input"
+         description="initial chassis yaw value">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_INITIAL_PITCH_ANGLE" valueReference="31" causality="input"
+         description="initial chassis yaw value">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_INITIAL_ROLL_ANGLE" valueReference="32" causality="input"
+         description="initial chassis yaw value">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="CHASSIS_INITIAL_SPEED" valueReference="33" causality="input"
+         description="initial speed">
+         <Real  start="0.0" />
+      </ScalarVariable>
+
+      <ScalarVariable name="RT_WHEEL_FRONT_LEFT_POS_X" valueReference="34" causality="input"
+         description="road transfer front left wheel point x">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_LEFT_POS_Y" valueReference="35" causality="input"
+         description="road transfer front left wheel point y">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_LEFT_POS_Z" valueReference="36" causality="input"
+         description="road transfer front left wheel point z">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_LEFT_NORM_X" valueReference="37" causality="input"
+         description="road transfer front left wheel normal vector x">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_LEFT_NORM_Y" valueReference="38" causality="input"
+         description="road transfer front left wheel normal vector y">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_LEFT_NORM_Z" valueReference="39" causality="input"
+         description="road transfer front left wheel normal vector z">
+         <Real  start="0.0" />
+      </ScalarVariable>
+
+      <ScalarVariable name="RT_WHEEL_FRONT_RIGHT_POS_X" valueReference="40" causality="input"
+         description="road transfer front right wheel point x">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_RIGHT_POS_Y" valueReference="41" causality="input"
+         description="road transfer front right wheel point y">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_RIGHT_POS_Z" valueReference="42" causality="input"
+         description="road transfer front right wheel point z">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_RIGHT_NORM_X" valueReference="43" causality="input"
+         description="road transfer front right wheel normal vector x">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_RIGHT_NORM_Y" valueReference="44" causality="input"
+         description="road transfer front right wheel normal vector y">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_FRONT_RIGHT_NORM_Z" valueReference="45" causality="input"
+         description="road transfer front right wheel normal vector z">
+         <Real  start="0.0" />
+      </ScalarVariable>
+
+      <ScalarVariable name="RT_WHEEL_REAR_LEFT_POS_X" valueReference="46" causality="input"
+         description="road transfer rear left wheel point x">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_LEFT_POS_Y" valueReference="47" causality="input"
+         description="road transfer rear left wheel point y">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_LEFT_POS_Z" valueReference="48" causality="input"
+         description="road transfer rear left wheel point z">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_LEFT_NORM_X" valueReference="49" causality="input"
+         description="road transfer rear left wheel normal vector x">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_LEFT_NORM_Y" valueReference="50" causality="input"
+         description="road transfer rear left wheel normal vector y">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_LEFT_NORM_Z" valueReference="51" causality="input"
+         description="road transfer rear left wheel normal vector z">
+         <Real  start="0.0" />
+      </ScalarVariable>
+
+      <ScalarVariable name="RT_WHEEL_REAR_RIGHT_POS_X" valueReference="52" causality="input"
+         description="road transfer rear right wheel point x">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_RIGHT_POS_Y" valueReference="53" causality="input"
+         description="road transfer rear right wheel point y">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_RIGHT_POS_Z" valueReference="54" causality="input"
+         description="road transfer rear right wheel point z">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_RIGHT_NORM_X" valueReference="55" causality="input"
+         description="road transfer rear right wheel normal vector x">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_RIGHT_NORM_Y" valueReference="56" causality="input"
+         description="road transfer rear right wheel normal vector y">
+         <Real  start="0.0" />
+      </ScalarVariable>
+      <ScalarVariable name="RT_WHEEL_REAR_RIGHT_NORM_Z" valueReference="57" causality="input"
+         description="road transfer rear right wheel normal vector z">
+         <Real  start="0.0" />
+      </ScalarVariable>
+
+      <ScalarVariable name="not_used" valueReference="99" causality="input"
+         description="not used value reference, for mapping">
+         <Real  start="0.0" />
+      </ScalarVariable>
+
+   </ModelVariables>
+   <ModelStructure />
+</fmiModelDescription>

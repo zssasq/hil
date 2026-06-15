@@ -1,0 +1,372 @@
+{
+    "offset": {
+        "UDPNOPSOC2MCU_t": {
+            "UDPNOPSOC2MCU_t.StreamHeader.streamNum": [
+                0,
+                1,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.verMajor": [
+                1,
+                2,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.verMid": [
+                2,
+                3,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.verMinor": [
+                3,
+                4,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.size": [
+                4,
+                6,
+                "unsigned short int"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.source": [
+                6,
+                8,
+                "unsigned short int"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.txCnt": [
+                8,
+                12,
+                "unsigned int"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.tsHigh": [
+                12,
+                16,
+                "unsigned int"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.tsLow": [
+                16,
+                20,
+                "unsigned int"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.frameCnt": [
+                20,
+                21,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.frameNum": [
+                21,
+                22,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.frameSize": [
+                22,
+                24,
+                "unsigned short int"
+            ],
+            "UDPNOPSOC2MCU_t.StreamHeader.resv": [
+                24,
+                28,
+                "unsigned int"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.seq": [
+                28,
+                32,
+                "unsigned int"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.resv": [
+                32,
+                33,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.hour": [
+                33,
+                34,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.min": [
+                34,
+                35,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.sec": [
+                35,
+                36,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.timeNanoSec": [
+                36,
+                40,
+                "unsigned int"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.NOPActive": [
+                40,
+                41,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.pilotUnavailableReason": [
+                41,
+                42,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.uint8_padding_1": [
+                42,
+                43,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.turnType": [
+                43,
+                44,
+                "unsigned char"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.plannerStateMachie": [
+                44,
+                48,
+                "unsigned int"
+            ],
+            "UDPNOPSOC2MCU_t.NOPSoc2Mcu.float_padding_1": [
+                48,
+                52,
+                "float"
+            ]
+        }
+    },
+    "c_struct": {
+        "UDPNOPSOC2MCU_t": {
+            "IsArray": false,
+            "ArrayLength": 0,
+            "type": "node",
+            "startaddress": 0,
+            "path": "UDPNOPSOC2MCU_t",
+            "subnodes": {
+                "StreamHeader": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPNOPSOC2MCU_t.StreamHeader",
+                    "subnodes": {
+                        "streamNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.streamNum"
+                        },
+                        "verMajor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.verMajor"
+                        },
+                        "verMid": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.verMid"
+                        },
+                        "verMinor": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.verMinor"
+                        },
+                        "size": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.size"
+                        },
+                        "source": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.source"
+                        },
+                        "txCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.txCnt"
+                        },
+                        "tsHigh": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.tsHigh"
+                        },
+                        "tsLow": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.tsLow"
+                        },
+                        "frameCnt": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.frameCnt"
+                        },
+                        "frameNum": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.frameNum"
+                        },
+                        "frameSize": {
+                            "type": "leaf",
+                            "valuetype": "unsigned short int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.frameSize"
+                        },
+                        "resv": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.StreamHeader.resv"
+                        }
+                    }
+                },
+                "NOPSoc2Mcu": {
+                    "IsArray": false,
+                    "ArrayLength": 0,
+                    "type": "node",
+                    "startaddress": 0,
+                    "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu",
+                    "subnodes": {
+                        "header": {
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "type": "node",
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header",
+                            "subnodes": {
+                                "seq": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.seq"
+                                },
+                                "resv": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.resv"
+                                },
+                                "hour": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.hour"
+                                },
+                                "min": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.min"
+                                },
+                                "sec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned char",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.sec"
+                                },
+                                "timeNanoSec": {
+                                    "type": "leaf",
+                                    "valuetype": "unsigned int",
+                                    "IsArray": false,
+                                    "ArrayLength": 0,
+                                    "startaddress": 0,
+                                    "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.header.timeNanoSec"
+                                }
+                            }
+                        },
+                        "NOPActive": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.NOPActive"
+                        },
+                        "pilotUnavailableReason": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.pilotUnavailableReason"
+                        },
+                        "uint8_padding_1": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.uint8_padding_1"
+                        },
+                        "turnType": {
+                            "type": "leaf",
+                            "valuetype": "unsigned char",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.turnType"
+                        },
+                        "plannerStateMachie": {
+                            "type": "leaf",
+                            "valuetype": "unsigned int",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.plannerStateMachie"
+                        },
+                        "float_padding_1": {
+                            "type": "leaf",
+                            "valuetype": "float",
+                            "IsArray": false,
+                            "ArrayLength": 0,
+                            "startaddress": 0,
+                            "path": "UDPNOPSOC2MCU_t.NOPSoc2Mcu.float_padding_1"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "property": {
+        "version": 1
+    }
+}

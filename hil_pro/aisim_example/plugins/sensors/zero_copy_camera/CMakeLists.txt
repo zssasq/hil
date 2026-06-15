@@ -1,0 +1,11 @@
+add_toolchain_plugin(
+    example_sensors_zero_copy_camera
+    INTERFACE_HEADERS
+        interface/example/sensors/zero_copy_camera/interface/zero_copy_camera_sensor_proxy.h
+        interface/example/sensors/zero_copy_camera/interface/zero_copy_camera_sensor_messages.h
+    LIB_HEADERS
+        include/example/sensors/zero_copy_camera/zero_copy_camera_sensor.h
+    SOURCES
+        src/zero_copy_camera_sensor.cpp
+        src/zero_copy_camera_sensor_factory.cpp
+    )
